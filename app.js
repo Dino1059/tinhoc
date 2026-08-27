@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
         isFullscreen: false,
 
         // Backend Integration & Chat History State
-        backendUrl: 'http://localhost:8000',
+        backendUrl: '',
         backendOnline: false,
         currentSessionId: null,
         chatSessions: [],
@@ -103,13 +103,36 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 1. BACKEND AUTO DETECTION & HEALTH CHECK
+    // 1. BACKEND AUTO DETECTION & HEALTH CHECK (DYNAMIC HOSTING)
     // ==========================================
     async function checkBackendHealth() {
         const statusEl = document.getElementById('backend-status-indicator');
-        const ports = ['8000', '8001'];
         state.backendOnline = false;
 
+        // 1. Try relative path / same origin (Works on Render, Cloud, and relative hosting)
+        try {
+            const relativeUrl = window.location.origin;
+            const res = await fetch(`${relativeUrl}/api/v1/health`, { method: 'GET' });
+            if (res.ok) {
+                const data = await res.json();
+                state.backendUrl = relativeUrl;
+                state.backendOnline = true;
+
+                if (statusEl) {
+                    if (data.openai_key_configured) {
+                        statusEl.className = 'status-indicator online';
+                        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (${data.model} Key OK)`;
+                    } else {
+                        statusEl.className = 'status-indicator online';
+                        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (Chế độ Demo - Chưa nhập OpenAI Key)`;
+                    }
+                }
+                return;
+            }
+        } catch (e) {}
+
+        // 2. Fallback to Localhost ports for local development
+        const ports = ['8000', '8001', '8002'];
         for (const p of ports) {
             try {
                 const url = `http://localhost:${p}`;
@@ -124,7 +147,7 @@ document.addEventListener('DOMContentLoaded', () => {
                             statusEl.className = 'status-indicator online';
                             statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (${url} | ${data.model} Key OK)`;
                         } else {
-                            statusEl.className = 'status-indicator offline';
+                            statusEl.className = 'status-indicator online';
                             statusEl.innerHTML = `<i class="fa-solid fa-triangle-exclamation"></i> Backend Online (${url} | Chế độ Demo - Chưa nhập OpenAI Key)`;
                         }
                     }
@@ -1257,7 +1280,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="text-center" style="padding: 20px; color: var(--danger-color);">
                     <i class="fa-solid fa-circle-exclamation" style="font-size: 32px;"></i>
                     <p style="margin-top: 10px;">Lỗi: ${err.message}</p>
-                    <p style="font-size: 12px; color: var(--text-muted);">Hãy kiểm tra lệnh ` + "`python3 server.py`" + ` đã được chạy chưa.</p>
+                    <p style="font-size: 12px; color: var(--text-muted);">Hãy kiểm tra xem Backend đã nhận API chưa.</p>
                 </div>
             `;
         }
