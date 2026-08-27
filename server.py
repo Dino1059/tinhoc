@@ -432,83 +432,113 @@ async def upload_pdf_file(file: UploadFile = File(...), category: Optional[str] 
         "message": f"Đã bóc tách & tích hợp thành công {added_count} câu hỏi mới vào toàn bộ hệ thống web!"
     }
 
+def normalize_question_key(text: str) -> str:
+    if not text:
+        return ""
+    # Strip punctuation, accents/special chars, extra spaces, and lowercase
+    s = re.sub(r'[^\w\s]', '', str(text).lower())
+    return re.sub(r'\s+', ' ', s).strip()
+
 def parse_text_into_questions(text: str, default_cat: str) -> List[Dict]:
     parsed = []
-    
-    # Check if OpenAI is available to parse via LLM
-    if client:
-        try:
-            prompt = f"""Hãy đọc kỹ đoạn văn bản sau trích từ tài liệu/đề thi và bóc tách thành các câu hỏi trắc nghiệm.
-Mảng kiến thức: {default_cat}.
-Trả về định dạng JSON thuần túy (Array of Objects), mỗi Object gồm:
-- question: Nối dung câu hỏi
-- answer: Đáp án đúng chính xác
-- options: Mảng 4 lựa chọn [A, B, C, D]
-- category: "{default_cat}"
-- category_title: Tiêu đề mảng
-- explanation: Giải thích bản chất ngắn gọn
-- memory_hook: Mẹo nhớ nhanh (bắt đầu bằng 💡)
-
-Văn bản:
-{text[:4000]}
-"""
-            response = client.chat.completions.create(
-                model="gpt-4o-mini",
-                messages=[{"role": "user", "content": prompt}],
-                response_format={"type": "json_object"},
-                temperature=0.3
-            )
-            res_json = json.loads(response.choices[0].message.content)
-            parsed = res_json.get("questions", res_json.get("data", []))
-            if parsed:
-                return parsed
-        except Exception as e:
-            print(f"LLM Parsing Warning: {e}")
-
-    # Fallback Smart Regex Extractor
     cat_titles = {
         "web": "🌐 Thiết kế Web & HTML/CSS",
         "photoshop": "🎨 Thiết kế Đồ họa (Photoshop)",
         "gis": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
         "ict_agri": "🌾 ICT trong Nông nghiệp"
     }
+    
+    # 1. If OpenAI is available, process in 3,500-char chunks to cover full long PDFs
+    if client:
+        chunk_size = 3500
+        overlap = 300
+        total_len = len(text)
+        start = 0
+        chunks = []
+        
+        while start < total_len:
+            end = min(start + chunk_size, total_len)
+            chunks.append(text[start:end])
+            if end == total_len:
+                break
+            start += (chunk_size - overlap)
+            
+        print(f"📄 Processing long document in {len(chunks)} chunks...")
+        
+        for i, chunk in enumerate(chunks):
+            try:
+                prompt = f"""Hãy đọc kỹ đoạn văn bản sau (Phần {i+1}/{len(chunks)} trích từ tài liệu/đề thi) và bóc tách thành TẤT CẢ các câu hỏi.
+Mảng kiến thức: {default_cat}.
+Trả về định dạng JSON thuần túy (Array of Objects), mỗi Object gồm:
+- question: Nội dung câu hỏi
+- answer: Đáp án đúng chính xác
+- options: Mảng các lựa chọn [A, B, C, D] (Nếu là câu tự luận/điền đáp án không có A/B/C/D thì để mảng rỗng [])
+- type: "multiple_choice" nếu có đủ A/B/C/D, hoặc "short_answer" nếu chỉ có đáp án đúng
+- category: "{default_cat}"
+- category_title: "{cat_titles.get(default_cat, 'KIẾN THỨC MỚI')}"
+- explanation: Giải thích bản chất ngắn gọn
+- memory_hook: Mẹo nhớ nhanh (bắt đầu bằng 💡)
 
-    # Split by "Câu" or numbered items
-    blocks = re.split(r'(?i)(?=Câu\s+\d+[:.]|\d+[\.\)]\s+)', text)
+Văn bản:
+{chunk}
+"""
+                response = client.chat.completions.create(
+                    model="gpt-4o-mini",
+                    messages=[{"role": "user", "content": prompt}],
+                    response_format={"type": "json_object"},
+                    temperature=0.3
+                )
+                res_json = json.loads(response.choices[0].message.content)
+                chunk_qs = res_json.get("questions", res_json.get("data", []))
+                if chunk_qs:
+                    parsed.extend(chunk_qs)
+            except Exception as e:
+                print(f"LLM Chunk {i+1} Parsing Warning: {e}")
+                
+        if parsed:
+            return parsed
+
+    # 2. Fallback Smart Regex Extractor for Full Text
+    blocks = re.split(r'(?i)(?=Câu\s*\d+[:.]|\b\d+[\.\)]\s+)', text)
     for block in blocks:
         block = block.strip()
         if len(block) < 15:
             continue
         
-        # Try to find question text
         lines = [l.strip() for l in block.split('\n') if l.strip()]
         if not lines:
             continue
         
         q_text = lines[0]
-        # Clean question prefix
-        q_text = re.sub(r'^(?i)(Câu\s+\d+[:.]|\d+[\.\)]\s+)', '', q_text).strip()
+        q_text = re.sub(r'^(?i)(Câu\s*\d+[:.]|\b\d+[\.\)]\s+)', '', q_text).strip()
         
         if len(q_text) < 5:
             continue
 
-        # Extract options if any
         opts = []
         ans = "Đang cập nhật"
         for line in lines[1:]:
-            if re.match(r'^[A-D][\.\)]', line, re.I):
-                opts.append(line)
-            if re.search(r'(?i)(Đáp án|Đáp án đúng|Key)[:.]?\s*([A-D]|.+)', line):
-                m = re.search(r'(?i)(Đáp án|Đáp án đúng|Key)[:.]?\s*([A-D]|.+)', line)
+            # Check for options
+            if re.match(r'^([A-D][\.\)]|[\u2022\u25cf\u25cb\u25a0\u25a1\u25ca\u2724\u203a\uf0b7])', line, re.I):
+                cleaned_line = re.sub(r'^[\u2022\u25cf\u25cb\u25a0\u25a1\u25ca\u2724\u203a\uf0b7]\s*', '', line).strip()
+                opts.append(cleaned_line)
+            if re.search(r'(?i)(Đáp án|Đáp án đúng|Key|Đúng)[:.]?\s*([A-D]|.+)', line):
+                m = re.search(r'(?i)(Đáp án|Đáp án đúng|Key|Đúng)[:.]?\s*([A-D]|.+)', line)
                 ans = m.group(2).strip()
 
-        if not opts:
-            opts = [ans, "Phương án B", "Phương án C", "Phương án D"]
+        # Deduce type: short_answer if no options found or fewer than 2
+        q_type = "multiple_choice"
+        if len(opts) < 2:
+            q_type = "short_answer"
+            opts = []
+            if ans == "Đang cập nhật" and len(lines) > 1:
+                ans = lines[1]  # Take second line as answer if present
 
         parsed.append({
             "question": q_text,
             "answer": ans if ans != "Đang cập nhật" else (opts[0] if opts else "Đang cập nhật"),
-            "options": opts[:4],
+            "options": opts[:4] if q_type == "multiple_choice" else [],
+            "type": q_type,
             "category": default_cat,
             "category_title": cat_titles.get(default_cat, "KIẾN THỨC MỚI"),
             "explanation": f"Kiến thức bóc tách từ tài liệu mới: {q_text}",
@@ -526,27 +556,44 @@ def append_parsed_questions(new_qs: List[Dict], default_cat: str) -> int:
         "ict_agri": "🌾 ICT trong Nông nghiệp"
     }
 
+    # Build existing questions set for deduplication
+    existing_keys = {normalize_question_key(q.get("question", "")) for q in QUESTIONS_DB}
+
     start_id = len(QUESTIONS_DB) + 1
     count = 0
+    
     for item in new_qs:
-        if not item.get("question"):
+        q_str = item.get("question", "").strip()
+        if not q_str:
             continue
         
+        q_key = normalize_question_key(q_str)
+        # Skip if question is duplicate
+        if q_key in existing_keys:
+            continue
+
+        existing_keys.add(q_key)
+
+        opts = item.get("options", [])
+        q_type = item.get("type", "multiple_choice" if len(opts) >= 2 else "short_answer")
+
         q_obj = {
             "id": start_id + count,
             "category": item.get("category", default_cat),
             "category_title": item.get("category_title", cat_titles.get(default_cat, "KIẾN THỨC MỚI")),
-            "question": item["question"],
+            "question": q_str,
             "answer": item.get("answer", "Đang cập nhật"),
-            "options": item.get("options", [item.get("answer", "Đáp án A"), "Lựa chọn B", "Lựa chọn C", "Lựa chọn D"]),
-            "explanation": item.get("explanation", f"Bản chất kỹ thuật của {item['question'][:30]}..."),
-            "memory_hook": item.get("memory_hook", f"💡 Mẹo nhớ: {item['question'][:30]}...")
+            "options": opts if q_type == "multiple_choice" else [],
+            "type": q_type,
+            "explanation": item.get("explanation", f"Bản chất kỹ thuật của {q_str[:30]}..."),
+            "memory_hook": item.get("memory_hook", f"💡 Mẹo nhớ: {q_str[:30]}...")
         }
         QUESTIONS_DB.append(q_obj)
         count += 1
 
     save_questions_data(QUESTIONS_DB)
     return count
+
 
 @app.get("/api/v1/mindmap")
 def get_mindmap(category: Optional[str] = "all"):

@@ -734,56 +734,123 @@ document.addEventListener('DOMContentLoaded', () => {
         const expBox = document.getElementById('quiz-explanation-box');
         expBox.classList.add('hidden');
 
-        const selectedIndex = state.quizUserAnswers[current.id];
-        const prefixes = ['A', 'B', 'C', 'D'];
+        const submittedAnswer = state.quizUserAnswers[current.id];
+        const isShortAnswer = (!current.options || current.options.length < 2 || current.type === 'short_answer');
 
-        optionsContainer.innerHTML = current.options.map((opt, i) => {
-            let extraClass = '';
-            if (selectedIndex !== undefined) {
-                if (opt === current.answer) {
-                    extraClass = 'correct';
-                } else if (i === selectedIndex) {
-                    extraClass = 'incorrect';
-                }
+        if (isShortAnswer) {
+            // Short Answer / Direct Text Input Mode
+            const hasAnswered = (submittedAnswer !== undefined);
+            optionsContainer.innerHTML = `
+                <div class="short-answer-box" style="padding: 16px; background: var(--bg-main); border: 1px solid var(--border-color); border-radius: var(--radius-md); display: flex; flex-direction: column; gap: 12px;">
+                    <label style="font-weight: 700; font-size: 14px; color: var(--text-main);">
+                        <i class="fa-solid fa-pen-to-square"></i> Nhập câu trả lời hoặc đáp án của bạn:
+                    </label>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <input type="text" id="short-answer-input" placeholder="Gõ đáp án của bạn tại đây (ví dụ: A, Layer, 120 múi, #FFFFFF)..." 
+                               value="${escapeHtml(submittedAnswer || '')}" 
+                               ${hasAnswered ? 'disabled' : ''}
+                               style="flex: 1; min-width: 240px; padding: 12px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-main); font-size: 14px; outline: none;">
+                        <button class="btn btn-primary" id="submit-short-answer-btn" ${hasAnswered ? 'disabled' : ''}>
+                            <i class="fa-solid fa-paper-plane"></i> Nộp câu trả lời
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            if (!hasAnswered) {
+                const submitBtn = document.getElementById('submit-short-answer-btn');
+                const inputEl = document.getElementById('short-answer-input');
+
+                const processSubmission = () => {
+                    const val = inputEl.value.trim();
+                    if (!val) {
+                        alert('Vui lòng gõ câu trả lời trước khi nộp!');
+                        return;
+                    }
+
+                    state.quizUserAnswers[current.id] = val;
+
+                    // Evaluate correctness (fuzzy string match)
+                    const normUser = val.toLowerCase().replace(/[^\w\s]/g, '').trim();
+                    const normAns = (current.answer || '').toLowerCase().replace(/[^\w\s]/g, '').trim();
+                    const isCorrect = normUser === normAns || (normAns.length > 2 && normUser.includes(normAns)) || (normUser.length > 2 && normAns.includes(normUser));
+
+                    if (!isCorrect) {
+                        if (!state.userProgress.wrongIds.includes(current.id)) {
+                            state.userProgress.wrongIds.push(current.id);
+                        }
+                    } else {
+                        if (!state.userProgress.masteredIds.includes(current.id)) {
+                            state.userProgress.masteredIds.push(current.id);
+                        }
+                    }
+                    saveProgress();
+                    renderQuizQuestion();
+                };
+
+                submitBtn.addEventListener('click', processSubmission);
+                inputEl.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter') processSubmission();
+                });
+            } else {
+                const normUser = submittedAnswer.toLowerCase().replace(/[^\w\s]/g, '').trim();
+                const normAns = (current.answer || '').toLowerCase().replace(/[^\w\s]/g, '').trim();
+                const isCorrect = normUser === normAns || (normAns.length > 2 && normUser.includes(normAns)) || (normUser.length > 2 && normAns.includes(normUser));
+                showQuizExplanation(isCorrect, current);
             }
 
-            return `
-                <button class="option-btn ${extraClass}" data-index="${i}">
-                    <span class="option-prefix">${prefixes[i]}</span>
-                    <span>${escapeHtml(opt)}</span>
-                </button>
-            `;
-        }).join('');
+        } else {
+            // Multiple Choice Options Mode (A/B/C/D)
+            const prefixes = ['A', 'B', 'C', 'D'];
+            const selectedIndex = submittedAnswer;
 
-        optionsContainer.querySelectorAll('.option-btn').forEach(btn => {
-            btn.addEventListener('click', (e) => {
-                if (state.quizUserAnswers[current.id] !== undefined) return;
-
-                const idx = parseInt(e.currentTarget.getAttribute('data-index'));
-                state.quizUserAnswers[current.id] = idx;
-
-                const selectedOption = current.options[idx];
-                const isCorrect = (selectedOption === current.answer);
-
-                if (!isCorrect) {
-                    if (!state.userProgress.wrongIds.includes(current.id)) {
-                        state.userProgress.wrongIds.push(current.id);
-                    }
-                } else {
-                    if (!state.userProgress.masteredIds.includes(current.id)) {
-                        state.userProgress.masteredIds.push(current.id);
+            optionsContainer.innerHTML = current.options.map((opt, i) => {
+                let extraClass = '';
+                if (selectedIndex !== undefined) {
+                    if (opt === current.answer) {
+                        extraClass = 'correct';
+                    } else if (i === selectedIndex) {
+                        extraClass = 'incorrect';
                     }
                 }
-                saveProgress();
 
-                renderQuizQuestion();
-                showQuizExplanation(isCorrect, current);
+                return `
+                    <button class="option-btn ${extraClass}" data-index="${i}">
+                        <span class="option-prefix">${prefixes[i]}</span>
+                        <span>${escapeHtml(opt)}</span>
+                    </button>
+                `;
+            }).join('');
+
+            optionsContainer.querySelectorAll('.option-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    if (state.quizUserAnswers[current.id] !== undefined) return;
+
+                    const idx = parseInt(e.currentTarget.getAttribute('data-index'));
+                    state.quizUserAnswers[current.id] = idx;
+
+                    const selectedOption = current.options[idx];
+                    const isCorrect = (selectedOption === current.answer);
+
+                    if (!isCorrect) {
+                        if (!state.userProgress.wrongIds.includes(current.id)) {
+                            state.userProgress.wrongIds.push(current.id);
+                        }
+                    } else {
+                        if (!state.userProgress.masteredIds.includes(current.id)) {
+                            state.userProgress.masteredIds.push(current.id);
+                        }
+                    }
+                    saveProgress();
+
+                    renderQuizQuestion();
+                });
             });
-        });
 
-        if (selectedIndex !== undefined) {
-            const isCorrect = (current.options[selectedIndex] === current.answer);
-            showQuizExplanation(isCorrect, current);
+            if (selectedIndex !== undefined) {
+                const isCorrect = (current.options[selectedIndex] === current.answer);
+                showQuizExplanation(isCorrect, current);
+            }
         }
 
         document.getElementById('quiz-prev-btn').disabled = (state.quizCurrentIndex === 0);
@@ -793,6 +860,7 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('quiz-next-btn').innerHTML = 'Câu tiếp theo <i class="fa-solid fa-chevron-right"></i>';
         }
     }
+
 
     function showQuizExplanation(isCorrect, item) {
         const expBox = document.getElementById('quiz-explanation-box');
