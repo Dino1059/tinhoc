@@ -128,6 +128,16 @@ def get_data_js():
 def get_mindmap_img():
     return FileResponse(os.path.join(BASE_DIR, "NotebookLM Mind Map-3.png"))
 
+@app.get("/Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.txt")
+def get_theory_txt():
+    txt_path = os.path.join(BASE_DIR, "Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.txt")
+    return FileResponse(txt_path, media_type="text/plain", filename="Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.txt")
+
+@app.get("/Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md")
+def get_theory_md():
+    md_path = os.path.join(BASE_DIR, "Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md")
+    return FileResponse(md_path, media_type="text/markdown", filename="Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md")
+
 # ==========================================
 # REST API ENDPOINTS
 # ==========================================

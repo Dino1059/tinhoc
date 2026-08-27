@@ -261,6 +261,7 @@ body {
     justify-content: center;
     gap: 8px;
     transition: var(--transition);
+    text-decoration: none;
 }
 
 .btn-primary {
@@ -325,6 +326,50 @@ body {
 
 .margin-top {
     margin-top: 14px;
+}
+
+/* Theory Download Banner */
+.theory-download-banner {
+    background: linear-gradient(135deg, var(--bg-card), var(--primary-light));
+    border: 1px solid var(--primary-color);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin-top: 14px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    box-shadow: var(--shadow-sm);
+}
+
+.banner-text {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.banner-icon {
+    font-size: 32px;
+    color: var(--primary-color);
+}
+
+.banner-text strong {
+    font-size: 15px;
+    color: var(--text-main);
+}
+
+.banner-text p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.banner-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 /* Search & Filter Bar */
