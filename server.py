@@ -145,9 +145,174 @@ class QuizSubmitRequest(BaseModel):
     session_id: str
     answers: Dict[int, str]
 
+class EvalQuestionRequest(BaseModel):
+    questions: List[Dict]              # list of generated question dicts to evaluate
+    auto_fix: Optional[bool] = True   # auto-fix answer length imbalance
+
+class EvalChatRequest(BaseModel):
+    user_message: str
+    ai_reply: str
+    expected_keywords: Optional[List[str]] = []
+
 # In-memory Quiz & User Storage
 QUIZ_SESSIONS: Dict[str, Dict] = {}
 WRONG_BANK: List[int] = []
+EVAL_LOG: List[Dict] = []             # running eval history log
+
+
+# ==========================================
+# EVAL HELPER FUNCTIONS (định nghĩa trước endpoints)
+# ==========================================
+
+def run_eval_on_questions(questions: List[Dict], auto_fix: bool = True) -> Dict:
+    """Chấm điểm và tự động sửa bộ câu hỏi từ LLM. Quy tắc cứng: độ dài đáp án ≤30%."""
+    report: Dict = {"total": len(questions), "passed": 0, "fixed": 0, "issues": []}
+    fixed_questions = []
+    answer_letters: List[str] = []
+
+    for i, q in enumerate(questions):
+        q_issues: List[str] = []
+        q = dict(q)
+        options = q.get("options", [])
+
+        # 1. Completeness
+        for field in ["question", "answer", "explanation"]:
+            if not q.get(field):
+                q_issues.append(f"Thiếu trường '{field}'")
+        if len(options) < 4:
+            q_issues.append(f"Chỉ có {len(options)}/4 lựa chọn")
+
+        # 2. Answer length imbalance ≤30% rule
+        if len(options) >= 2:
+            lengths = [len(str(o)) for o in options]
+            max_len, min_len = max(lengths), min(lengths)
+            if min_len > 0 and (max_len - min_len) / min_len > 0.30:
+                q_issues.append(
+                    f"Độ dài đáp án lệch {round((max_len-min_len)/min_len*100)}% (vượt 30%) "
+                    f"— max:{max_len}c min:{min_len}c"
+                )
+                if auto_fix:
+                    target_max = int(min_len * 1.30)
+                    q["options"] = [
+                        (str(o)[:target_max].rstrip() + "…") if len(str(o)) > target_max else str(o)
+                        for o in options
+                    ]
+                    q_issues.append("→ Đã tự động cắt ngắn (auto_fix=True)")
+                    report["fixed"] += 1
+
+        # 3. Clarity
+        question_text = str(q.get("question", ""))
+        if question_text and not ("?" in question_text or any(
+            v in question_text.lower() for v in ["là", "nào", "gì", "được", "có", "khi", "dùng"]
+        )):
+            q_issues.append("Câu hỏi thiếu dấu '?' hoặc từ khóa rõ ràng")
+
+        # 4. Distribution tracking
+        av = str(q.get("answer", "")).strip().upper()
+        if av in ["A", "B", "C", "D"]:
+            answer_letters.append(av)
+
+        if not q_issues:
+            report["passed"] += 1
+        else:
+            report["issues"].append({
+                "index": i + 1,
+                "question_preview": question_text[:60],
+                "details": q_issues
+            })
+        fixed_questions.append(q)
+
+    # 5. Distribution check
+    if answer_letters:
+        from collections import Counter
+        dist = Counter(answer_letters)
+        report["answer_distribution"] = dict(dist)
+        for letter, count in dist.items():
+            if count / len(answer_letters) > 0.60:
+                report["issues"].append({
+                    "index": "batch",
+                    "question_preview": "Phân phối đáp án",
+                    "details": [f"Đáp án '{letter}' chiếm {round(count/len(answer_letters)*100)}% (> 60%)"]
+                })
+
+    report["pass_rate"] = f"{round(report['passed'] / max(report['total'], 1) * 100)}%"
+    EVAL_LOG.append({
+        "timestamp": datetime.datetime.now().isoformat(),
+        "type": "question_eval",
+        "total": report["total"], "passed": report["passed"],
+        "fixed": report["fixed"], "pass_rate": report["pass_rate"],
+        "issue_count": len(report["issues"])
+    })
+    return {"questions": fixed_questions, "report": report}
+
+
+def run_eval_on_chat(user_message: str, ai_reply: str, expected_keywords: List[str] = []) -> Dict:
+    """Đánh giá chất lượng câu trả lời AI theo 5 tiêu chí."""
+    report: Dict = {"passed": [], "warnings": [], "score": 0}
+    reply_lower = ai_reply.lower()
+    score = 0
+
+    # 1. Keyword coverage
+    if expected_keywords:
+        found = [kw for kw in expected_keywords if kw.lower() in reply_lower]
+        cov = len(found) / len(expected_keywords)
+        if cov >= 0.7:
+            report["passed"].append(f"✅ Keyword coverage {round(cov*100)}%")
+            score += 25
+        else:
+            missing = [kw for kw in expected_keywords if kw.lower() not in reply_lower]
+            report["warnings"].append(f"⚠️ Coverage thấp {round(cov*100)}% — thiếu: {missing[:5]}")
+    else:
+        score += 25
+
+    # 2. Hallucination signals
+    hall_patterns = [
+        (r"\b100%\b", "Tuyên bố '100%' tuyệt đối"),
+        (r"luôn luôn|không bao giờ", "Ngôn ngữ tuyệt đối"),
+        (r"theo tôi biết|tôi không chắc", "Biểu hiện không tự tin"),
+    ]
+    hall_found = [label for pat, label in hall_patterns if re.search(pat, reply_lower)]
+    if hall_found:
+        report["warnings"].append(f"⚠️ Tín hiệu hallucination: {'; '.join(hall_found)}")
+    else:
+        report["passed"].append("✅ Không phát hiện hallucination")
+        score += 25
+
+    # 3. Length
+    rlen = len(ai_reply)
+    if rlen < 50:
+        report["warnings"].append(f"⚠️ Quá ngắn ({rlen}c)")
+    elif rlen > 1500:
+        report["warnings"].append(f"⚠️ Quá dài ({rlen}c)")
+    else:
+        report["passed"].append(f"✅ Độ dài phù hợp ({rlen}c)")
+        score += 25
+
+    # 4. Markdown structure
+    if any(m in ai_reply for m in ["##", "- ", "* ", "1.", "```"]):
+        report["passed"].append("✅ Có cấu trúc Markdown")
+        score += 15
+    else:
+        report["warnings"].append("⚠️ Thiếu cấu trúc Markdown")
+
+    # 5. Memory hook
+    if "💡" in ai_reply or "mẹo" in reply_lower:
+        report["passed"].append("✅ Có mẹo nhớ 💡")
+        score += 10
+    else:
+        report["warnings"].append("⚠️ Thiếu mẹo nhớ 💡")
+
+    report["score"] = min(score, 100)
+    report["grade"] = "EXCELLENT" if score >= 80 else ("GOOD" if score >= 60 else "NEEDS_IMPROVEMENT")
+    EVAL_LOG.append({
+        "timestamp": datetime.datetime.now().isoformat(),
+        "type": "chat_eval",
+        "score": report["score"], "grade": report["grade"],
+        "user_message_preview": user_message[:60],
+        "warning_count": len(report["warnings"])
+    })
+    return report
+
 
 # ==========================================
 # STATIC FILES & HOMEPAGE (ALL-IN-ONE HOSTING)
@@ -589,11 +754,19 @@ def ai_chat(req: ChatRequest):
     target_session["messages"].append({"role": "assistant", "content": reply})
     save_chat_sessions(CHAT_SESSIONS_DB)
 
+    # Auto-eval mỗi lượt trả lời AI (ghi vào EVAL_LOG)
+    eval_report = run_eval_on_chat(user_msg, reply)
+
     return {
         "reply": reply,
         "session_id": target_session["id"],
         "session_title": target_session["title"],
-        "history_count": len(target_session["messages"])
+        "history_count": len(target_session["messages"]),
+        "eval": {
+            "score": eval_report["score"],
+            "grade": eval_report["grade"],
+            "warnings": eval_report["warnings"]
+        }
     }
 
 def generate_smart_local_reply(query: str) -> str:
@@ -621,10 +794,13 @@ def ai_generate_questions(req: QuestionGenRequest):
         import random
         pool = [q for q in QUESTIONS_DB if q.get("category") == req.category]
         sample = random.sample(pool, min(req.count, len(pool)))
+        # Run eval on sampled questions before returning
+        eval_result = run_eval_on_questions(sample, auto_fix=True)
         return {
             "topic": req.topic,
             "category": req.category,
-            "questions": sample,
+            "questions": eval_result["questions"],
+            "eval_report": eval_result["report"],
             "note": "Chế độ Demo (Chưa nhập OpenAI Key). Đã trích xuất ngẫu nhiên từ bộ ngân hàng 286 câu."
         }
 
@@ -639,6 +815,7 @@ Trả về định dạng JSON thuần túy (Array of Objects), mỗi Object g�
 - category_title: Tiêu đề mảng
 - explanation: Giải thích bản chất ngắn gọn
 - memory_hook: Mẹo nhớ nhanh (bắt đầu bằng 💡)
+YÊU CẦU QUAN TRỌNG: Độ dài các lựa chọn A/B/C/D KHÔNG được lệch nhau quá 30%.
 """
         response = client.chat.completions.create(
             model="gpt-4o-mini",
@@ -648,10 +825,221 @@ Trả về định dạng JSON thuần túy (Array of Objects), mỗi Object g�
         )
         data = json.loads(response.choices[0].message.content)
         questions = data.get("questions", data.get("data", []))
-        return {"topic": req.topic, "questions": questions}
+        # Auto-eval & auto-fix after LLM generation
+        eval_result = run_eval_on_questions(questions, auto_fix=True)
+        return {
+            "topic": req.topic,
+            "questions": eval_result["questions"],
+            "eval_report": eval_result["report"]
+        }
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Lỗi sinh câu hỏi LLM: {str(e)}")
+
+
+# ==========================================
+# EVAL ENGINE — ĐÁNH GIÁ CHẤT LƯỢNG ĐẦU RA LLM
+# ==========================================
+
+def run_eval_on_questions(questions: List[Dict], auto_fix: bool = True) -> Dict:
+    """
+    Chấm điểm và tự động sửa bộ câu hỏi trắc nghiệm sinh ra từ LLM.
+    Tiêu chí:
+      1. Độ dài đáp án A/B/C/D không lệch nhau quá 30% (ràng buộc cứng)
+      2. Tính đầy đủ: question, answer, options (≥4), explanation
+      3. Tính rõ ràng: câu hỏi phải có dấu ? hoặc từ khóa câu hỏi
+      4. Phân phối đáp án: không có 1 letter chiếm >60% trong batch
+    """
+    report = {"total": len(questions), "passed": 0, "fixed": 0, "issues": []}
+    fixed_questions = []
+    answer_letters = []
+
+    for i, q in enumerate(questions):
+        q_issues = []
+        q = dict(q)
+
+        # 1. Completeness
+        if not q.get("question"):
+            q_issues.append("Thiếu trường 'question'")
+        if not q.get("answer"):
+            q_issues.append("Thiếu trường 'answer'")
+        options = q.get("options", [])
+        if len(options) < 4:
+            q_issues.append(f"Chỉ có {len(options)}/4 lựa chọn")
+        if not q.get("explanation"):
+            q_issues.append("Thiếu trường 'explanation'")
+
+        # 2. Answer length imbalance (≤30% rule)
+        if len(options) >= 2:
+            lengths = [len(str(opt)) for opt in options]
+            max_len, min_len = max(lengths), min(lengths)
+            if min_len > 0:
+                imbalance = (max_len - min_len) / min_len
+                if imbalance > 0.30:
+                    q_issues.append(
+                        f"Độ dài đáp án lệch {round(imbalance*100)}% (vượt 30%) — max:{max_len}c min:{min_len}c"
+                    )
+                    if auto_fix:
+                        target_max = int(min_len * 1.30)
+                        fixed_opts = []
+                        for opt in options:
+                            s = str(opt)
+                            if len(s) > target_max:
+                                s = s[:target_max].rstrip() + "…"
+                            fixed_opts.append(s)
+                        q["options"] = fixed_opts
+                        q_issues.append("→ Đã tự động cắt ngắn (auto_fix=True)")
+                        report["fixed"] += 1
+
+        # 3. Clarity
+        question_text = str(q.get("question", ""))
+        if question_text and not ("?" in question_text or any(
+            v in question_text.lower() for v in ["là", "nào", "gì", "được", "có", "khi", "dùng"]
+        )):
+            q_issues.append("Câu hỏi thiếu dấu '?' hoặc từ khóa rõ ràng")
+
+        # 4. Track answer distribution
+        answer_val = str(q.get("answer", "")).strip().upper()
+        if answer_val in ["A", "B", "C", "D"]:
+            answer_letters.append(answer_val)
+
+        if not q_issues:
+            report["passed"] += 1
+        else:
+            report["issues"].append({
+                "index": i + 1,
+                "question_preview": question_text[:60],
+                "details": q_issues
+            })
+
+        fixed_questions.append(q)
+
+    # 5. Answer distribution check (batch-level)
+    if answer_letters:
+        from collections import Counter
+        dist = Counter(answer_letters)
+        for letter, count in dist.items():
+            pct = count / len(answer_letters)
+            if pct > 0.60:
+                report["issues"].append({
+                    "index": "batch",
+                    "question_preview": "Phân phối đáp án",
+                    "details": [f"Đáp án '{letter}' chiếm {round(pct*100)}% (> 60%) — khả năng bị lệch!"]
+                })
+        report["answer_distribution"] = dict(dist)
+
+    report["pass_rate"] = f"{round(report['passed'] / max(report['total'], 1) * 100)}%"
+
+    EVAL_LOG.append({
+        "timestamp": datetime.datetime.now().isoformat(),
+        "type": "question_eval",
+        "total": report["total"],
+        "passed": report["passed"],
+        "fixed": report["fixed"],
+        "pass_rate": report["pass_rate"],
+        "issue_count": len(report["issues"])
+    })
+    return {"questions": fixed_questions, "report": report}
+
+
+def run_eval_on_chat(user_message: str, ai_reply: str, expected_keywords: List[str] = []) -> Dict:
+    """
+    Đánh giá chất lượng câu trả lời AI Chatbot.
+    Tiêu chí:
+      1. Keyword coverage — bao phủ từ khóa kỳ vọng
+      2. Hallucination signals — phát hiện dấu hiệu bịa đặt
+      3. Độ dài phù hợp (50–1500 ký tự)
+      4. Cấu trúc Markdown
+      5. Có mẹo nhớ (💡)
+    """
+    report: Dict = {"passed": [], "warnings": [], "score": 0}
+    reply_lower = ai_reply.lower()
+    score = 0
+
+    # 1. Keyword coverage
+    if expected_keywords:
+        found = [kw for kw in expected_keywords if kw.lower() in reply_lower]
+        coverage = len(found) / len(expected_keywords)
+        if coverage >= 0.7:
+            report["passed"].append(f"✅ Keyword coverage: {round(coverage*100)}% ({len(found)}/{len(expected_keywords)} từ khóa)")
+            score += 25
+        else:
+            missing = [kw for kw in expected_keywords if kw.lower() not in reply_lower]
+            report["warnings"].append(f"⚠️ Coverage thấp {round(coverage*100)}% — thiếu: {missing[:5]}")
+    else:
+        score += 25  # no keywords expected → pass by default
+
+    # 2. Hallucination signals
+    hall_patterns = [
+        (r"\b100%\b", "Tuyên bố '100%' tuyệt đối"),
+        (r"luôn luôn|không bao giờ", "Ngôn ngữ tuyệt đối"),
+        (r"theo tôi biết|tôi không chắc", "Biểu hiện không tự tin của mô hình"),
+    ]
+    hall_found = [label for pattern, label in hall_patterns if re.search(pattern, reply_lower)]
+    if hall_found:
+        report["warnings"].append(f"⚠️ Tín hiệu hallucination: {'; '.join(hall_found)}")
+    else:
+        report["passed"].append("✅ Không phát hiện hallucination rõ ràng")
+        score += 25
+
+    # 3. Length adequacy
+    reply_len = len(ai_reply)
+    if reply_len < 50:
+        report["warnings"].append(f"⚠️ Câu trả lời quá ngắn ({reply_len} ký tự)")
+    elif reply_len > 1500:
+        report["warnings"].append(f"⚠️ Câu trả lời quá dài ({reply_len} ký tự)")
+    else:
+        report["passed"].append(f"✅ Độ dài phù hợp ({reply_len} ký tự)")
+        score += 25
+
+    # 4. Markdown structure
+    if any(m in ai_reply for m in ["##", "###", "- ", "* ", "1.", "```"]):
+        report["passed"].append("✅ Có cấu trúc Markdown")
+        score += 15
+    else:
+        report["warnings"].append("⚠️ Thiếu cấu trúc Markdown")
+
+    # 5. Memory hook
+    if "💡" in ai_reply or "mẹo" in reply_lower:
+        report["passed"].append("✅ Có mẹo nhớ 💡")
+        score += 10
+    else:
+        report["warnings"].append("⚠️ Thiếu mẹo nhớ (💡)")
+
+    report["score"] = min(score, 100)
+    report["grade"] = "EXCELLENT" if score >= 80 else ("GOOD" if score >= 60 else "NEEDS_IMPROVEMENT")
+
+    EVAL_LOG.append({
+        "timestamp": datetime.datetime.now().isoformat(),
+        "type": "chat_eval",
+        "score": report["score"],
+        "grade": report["grade"],
+        "user_message_preview": user_message[:60],
+        "warning_count": len(report["warnings"])
+    })
+    return report
+
+
+@app.post("/api/v1/eval/questions")
+def eval_questions_endpoint(req: EvalQuestionRequest):
+    """Đánh giá & tự động sửa bộ câu hỏi sinh từ LLM."""
+    result = run_eval_on_questions(req.questions, auto_fix=req.auto_fix)
+    return {"status": "evaluated", "questions": result["questions"], "report": result["report"]}
+
+
+@app.post("/api/v1/eval/chat")
+def eval_chat_endpoint(req: EvalChatRequest):
+    """Đánh giá chất lượng câu trả lời AI Chatbot."""
+    report = run_eval_on_chat(req.user_message, req.ai_reply, req.expected_keywords)
+    return {"status": "evaluated", "report": report}
+
+
+@app.get("/api/v1/eval/log")
+def get_eval_log(limit: int = 50):
+    """Lịch sử eval gần nhất (mới nhất trước)."""
+    return {"total": len(EVAL_LOG), "entries": EVAL_LOG[-limit:][::-1]}
+
+
 
 def find_available_port(start_port=8000):
     for p in range(start_port, start_port + 10):
