@@ -1254,6 +1254,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 const data = await res.json();
                 updateChatMessage(loadingMsgId, formatMarkdown(data.reply));
+
+                // Hiển thị Eval Score badge nếu backend trả về
+                if (data.eval && data.eval.score !== undefined) {
+                    const evalEl = document.getElementById(loadingMsgId);
+                    if (evalEl) {
+                        const gradeColor = data.eval.grade === 'EXCELLENT' ? '#2dc653'
+                            : data.eval.grade === 'GOOD' ? '#f4a261' : '#e74c3c';
+                        const warningHtml = (data.eval.warnings || []).length > 0
+                            ? `<span style="color:#e74c3c;font-size:11px;margin-left:8px;">
+                               ⚠️ ${data.eval.warnings[0]}</span>` : '';
+                        const badge = document.createElement('div');
+                        badge.style.cssText = 'font-size:11px;margin-top:6px;opacity:0.7;display:flex;align-items:center;gap:4px;';
+                        badge.innerHTML = `<span style="background:${gradeColor};color:#fff;border-radius:4px;padding:1px 7px;font-weight:700;">
+                            Eval ${data.eval.score}/100</span>${warningHtml}`;
+                        evalEl.querySelector('.msg-content')?.appendChild(badge);
+                    }
+                }
                 
                 // Refresh session sidebar title without wiping DOM messages
                 const sessionsRes = await fetch(`${state.backendUrl}/api/v1/ai/sessions`);
@@ -1266,6 +1283,7 @@ document.addEventListener('DOMContentLoaded', () => {
             } catch (err) {
                 updateChatMessage(loadingMsgId, `⚠️ **Lỗi kết nối Backend:** ${err.message}`);
             }
+
         } else {
             // Local fallback persistence
             setTimeout(() => {
@@ -1361,6 +1379,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const data = await res.json();
             const questions = data.questions || [];
+            const evalReport = data.eval_report;
 
             resultsContainer.innerHTML = questions.map((q, idx) => `
                 <div class="theory-item" style="border-left: 4px solid var(--accent-color);">
@@ -1369,10 +1388,39 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>
                     <div class="theory-question">Câu ${idx + 1}: ${escapeHtml(q.question)}</div>
                     <div class="theory-answer">➜ Đáp án đúng: ${escapeHtml(q.answer)}</div>
+                    ${q.options && q.options.length ? `<div style="font-size:12px;color:var(--text-muted);margin-top:6px;">
+                        ${q.options.map((o,i) => `<span style="margin-right:12px;">${['A','B','C','D'][i]}. ${escapeHtml(o)}</span>`).join('')}
+                    </div>` : ''}
                     <div class="theory-exp"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>
                     <div class="theory-hook">${escapeHtml(q.memory_hook)}</div>
                 </div>
             `).join('');
+
+            // Hiển thị Eval Report banner
+            if (evalReport) {
+                const passColor = parseInt(evalReport.pass_rate) >= 80 ? '#2dc653'
+                    : parseInt(evalReport.pass_rate) >= 50 ? '#f4a261' : '#e74c3c';
+                const issueHtml = (evalReport.issues || []).filter(i => i.index !== 'batch').slice(0,3)
+                    .map(i => `<li>Câu ${i.index}: ${i.details[0]}</li>`).join('');
+                const evalBanner = document.createElement('div');
+                evalBanner.style.cssText = 'margin-top:16px;padding:14px 18px;border-radius:8px;border:1px solid var(--border-color);background:var(--bg-card);font-size:13px;';
+                evalBanner.innerHTML = `
+                    <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">
+                        <strong style="font-size:14px;">📊 Eval Report</strong>
+                        <span style="background:${passColor};color:#fff;border-radius:4px;padding:2px 10px;font-weight:700;">
+                            Pass Rate: ${evalReport.pass_rate}</span>
+                        <span style="color:var(--text-muted);">${evalReport.passed}/${evalReport.total} câu đạt</span>
+                        ${evalReport.fixed > 0 ? `<span style="color:#f4a261;">🔧 Đã tự fix: ${evalReport.fixed} câu</span>` : ''}
+                    </div>
+                    ${evalReport.answer_distribution ? `<div style="color:var(--text-muted);margin-bottom:6px;">
+                        Phân phối đáp án: ${Object.entries(evalReport.answer_distribution).map(([k,v])=>`${k}:${v}`).join(' | ')}
+                    </div>` : ''}
+                    ${issueHtml ? `<ul style="color:#e74c3c;font-size:12px;margin:0;padding-left:18px;">${issueHtml}</ul>` : ''}
+                `;
+                resultsContainer.appendChild(evalBanner);
+            }
+
+
 
             const addBtn = document.createElement('button');
             addBtn.className = 'btn btn-primary full-width margin-top';
