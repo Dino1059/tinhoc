@@ -6,6 +6,8 @@ import socket
 from typing import List, Dict, Optional
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from dotenv import load_dotenv
 
@@ -13,9 +15,9 @@ from dotenv import load_dotenv
 load_dotenv()
 
 app = FastAPI(
-    title="Tin Học Đầu Ra Backend API",
-    description="Backend API phục vụ Hệ thống Rèn luyện Kiến thức Tin học Đầu ra & Trợ lý OpenAI LLM",
-    version="1.1.0"
+    title="Tin Học Đầu Ra Backend & Web App",
+    description="Hệ thống Rèn luyện Kiến thức Tin học Đầu ra & Trợ lý OpenAI LLM",
+    version="1.2.0"
 )
 
 # Enable CORS for Frontend communication
@@ -100,16 +102,35 @@ class QuizSubmitRequest(BaseModel):
 QUIZ_SESSIONS: Dict[str, Dict] = {}
 WRONG_BANK: List[int] = []
 
+# ==========================================
+# STATIC FILES & HOMEPAGE (ALL-IN-ONE HOSTING)
+# ==========================================
 @app.get("/")
-def read_root():
-    return {
-        "status": "online",
-        "service": "Tin Học Đầu Ra Backend",
-        "openai_key_configured": is_valid_key(OPENAI_API_KEY),
-        "total_questions": len(QUESTIONS_DB),
-        "chat_sessions_count": len(CHAT_SESSIONS_DB)
-    }
+def read_index():
+    index_path = os.path.join(BASE_DIR, "index.html")
+    if os.path.exists(index_path):
+        return FileResponse(index_path)
+    return {"status": "online", "service": "Tin Học Đầu Ra Backend"}
 
+@app.get("/styles.css")
+def get_styles():
+    return FileResponse(os.path.join(BASE_DIR, "styles.css"))
+
+@app.get("/app.js")
+def get_app_js():
+    return FileResponse(os.path.join(BASE_DIR, "app.js"))
+
+@app.get("/data.js")
+def get_data_js():
+    return FileResponse(os.path.join(BASE_DIR, "data.js"))
+
+@app.get("/NotebookLM Mind Map-3.png")
+def get_mindmap_img():
+    return FileResponse(os.path.join(BASE_DIR, "NotebookLM Mind Map-3.png"))
+
+# ==========================================
+# REST API ENDPOINTS
+# ==========================================
 @app.get("/api/v1/health")
 def health_check():
     return {
