@@ -65,21 +65,21 @@
                 <h2><i class="fa-solid fa-lightbulb highlight-icon"></i> Tổng Hợp Lý Thuyết & Mẹo Nhớ Cốt Lõi</h2>
                 <p>Nạp kiến thức nền tảng trước khi luyện tập. Hãy đọc kỹ nguyên lý để hiểu bản chất thay vì học vẹt.</p>
 
-                <!-- Banner Tải File Lý Thuyết Cho NotebookLM -->
+                <!-- Banner Tải & Xem Online File Lý Thuyết -->
                 <div class="theory-download-banner">
                     <div class="banner-text">
                         <i class="fa-solid fa-file-arrow-down banner-icon"></i>
                         <div>
-                            <strong>Tải Tệp Lý Thuyết Tổng Hợp (Cho NotebookLM & Sơ Đồ Tư Duy)</strong>
-                            <p>Tệp tổng hợp đầy đủ nguyên lý & 286 câu hỏi đã chuẩn hóa. Bạn chỉ cần tải về và thả vào NotebookLM để tạo Sơ đồ tư duy.</p>
+                            <strong>Tài Liệu Lý Thuyết Tổng Hợp (Dành Cho NotebookLM & Đọc Online)</strong>
+                            <p>Đã tổng hợp đầy đủ nguyên lý & 286 câu hỏi. Đọc trực tiếp trên web hoặc tải file về cho NotebookLM.</p>
                         </div>
                     </div>
                     <div class="banner-actions">
+                        <button class="btn btn-primary btn-sm" id="open-theory-modal-btn">
+                            <i class="fa-solid fa-book-open-reader"></i> Xem Trực Tiếp Online
+                        </button>
                         <a href="Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.txt" download class="btn btn-accent btn-sm">
-                            <i class="fa-solid fa-download"></i> Tải File .TXT (Chuẩn cho NotebookLM)
-                        </a>
-                        <a href="Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md" target="_blank" class="btn btn-outline btn-sm">
-                            <i class="fa-solid fa-eye"></i> Xem File .MD
+                            <i class="fa-solid fa-download"></i> Tải File .TXT
                         </a>
                     </div>
                 </div>
@@ -456,6 +456,22 @@
             </div>
         </section>
     </main>
+
+    <!-- Modal Xem Lý Thuyết Online Directly -->
+    <div class="theory-modal-overlay" id="theory-modal-overlay">
+        <div class="theory-modal-container">
+            <div class="theory-modal-header">
+                <h3><i class="fa-solid fa-book-open-reader"></i> Tài Liệu Lý Thuyết Tổng Hợp Tin Học Đầu Ra</h3>
+                <button class="btn btn-outline btn-sm" id="close-theory-modal-btn"><i class="fa-solid fa-xmark"></i> Đóng (ESC)</button>
+            </div>
+            <div class="theory-modal-body" id="theory-modal-body">
+                <div class="text-center" style="padding: 40px; color: var(--text-muted);">
+                    <i class="fa-solid fa-spinner fa-spin" style="font-size: 32px; color: var(--primary-color);"></i>
+                    <p style="margin-top: 10px;">Đang tải toàn bộ tài liệu lý thuyết...</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Data & Application Logic -->
     <script src="data.js"></script>

@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initTheme();
     initTabs();
     initTheoryTab();
+    initTheoryOnlineModal();
     initSingleMindmapZoom();
     initFlashcardTab();
     initQuizTab();
@@ -211,7 +212,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 3. TAB 1: HIỂU (LÝ THUYẾT & TIM KIẾM)
+    // 3. TAB 1: HIỂU (LÝ THUYẾT & TIM KIẾM) & ONLINE MODAL
     // ==========================================
     function initTheoryTab() {
         const searchInput = document.getElementById('theory-search');
@@ -221,6 +222,69 @@ document.addEventListener('DOMContentLoaded', () => {
         filterSelect.addEventListener('change', renderTheoryList);
 
         renderTheoryList();
+    }
+
+    function initTheoryOnlineModal() {
+        const openBtn = document.getElementById('open-theory-modal-btn');
+        const closeBtn = document.getElementById('close-theory-modal-btn');
+        const overlay = document.getElementById('theory-modal-overlay');
+        const bodyEl = document.getElementById('theory-modal-body');
+
+        if (!openBtn || !overlay) return;
+
+        openBtn.addEventListener('click', async () => {
+            overlay.classList.add('active');
+            bodyEl.innerHTML = `<div class="text-center" style="padding: 40px;"><i class="fa-solid fa-spinner fa-spin" style="font-size: 32px; color: var(--primary-color);"></i><p style="margin-top: 10px;">Đang tải toàn bộ tài liệu lý thuyết...</p></div>`;
+
+            try {
+                const res = await fetch('Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md');
+                if (res.ok) {
+                    const text = await res.text();
+                    bodyEl.innerHTML = formatMarkdownDocument(text);
+                } else {
+                    bodyEl.innerHTML = `<div class="text-center" style="color: var(--danger-color); padding: 40px;"><i class="fa-solid fa-circle-exclamation" style="font-size: 36px;"></i><p>Không thể tải tài liệu. Vui lòng tải file .TXT về máy để xem.</p></div>`;
+                }
+            } catch(e) {
+                bodyEl.innerHTML = `<div class="text-center" style="color: var(--danger-color); padding: 40px;"><p>Lỗi kết nối: ${e.message}</p></div>`;
+            }
+        });
+
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => overlay.classList.remove('active'));
+        }
+
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) overlay.classList.remove('active');
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && overlay.classList.contains('active')) {
+                overlay.classList.remove('active');
+            }
+        });
+    }
+
+    function formatMarkdownDocument(text) {
+        if (!text) return '';
+        let lines = text.split('\n');
+        let html = '';
+        lines.forEach(line => {
+            let l = escapeHtml(line);
+            if (l.startsWith('# ')) {
+                html += `<h1>${l.substring(2)}</h1>`;
+            } else if (l.startsWith('## ')) {
+                html += `<h2>${l.substring(3)}</h2>`;
+            } else if (l.startsWith('### ')) {
+                html += `<h3>${l.substring(4)}</h3>`;
+            } else if (l.startsWith('- ')) {
+                html += `<p style="margin-left: 16px; margin-bottom: 6px;">• ${l.substring(2)}</p>`;
+            } else if (l.trim() === '---') {
+                html += `<hr style="margin: 16px 0; border: none; border-top: 1px solid var(--border-color);" />`;
+            } else if (l.trim() !== '') {
+                html += `<p style="margin-bottom: 8px;">${l}</p>`;
+            }
+        });
+        return html;
     }
 
     async function renderTheoryList() {
