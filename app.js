@@ -50,6 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initQuizTab();
     initWrongTab();
     initAiTab();
+    initPdfUpload();
     updateGlobalStats();
     
     // Auto detect & sync with Backend API
@@ -122,10 +123,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (statusEl) {
                     if (data.openai_key_configured) {
                         statusEl.className = 'status-indicator online';
-                        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (${data.model} Key OK)`;
+                        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (${data.questions_count || 286} câu | ${data.model} Key OK)`;
                     } else {
                         statusEl.className = 'status-indicator online';
-                        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (Chế độ Demo - Chưa nhập OpenAI Key)`;
+                        statusEl.innerHTML = `<i class="fa-solid fa-circle-check"></i> Backend Online (${data.questions_count || 286} câu | Chế độ Demo - Chưa nhập OpenAI Key)`;
                     }
                 }
                 return;
@@ -165,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function syncDataWithBackend() {
         try {
-            const res = await fetch(`${state.backendUrl}/api/v1/questions?limit=300`);
+            const res = await fetch(`${state.backendUrl}/api/v1/questions?limit=500`);
             if (res.ok) {
                 const json = await res.json();
                 if (json.data && json.data.length > 0) {
@@ -296,7 +297,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (state.backendOnline) {
             try {
-                const url = `${state.backendUrl}/api/v1/questions?category=${catFilter}&search=${encodeURIComponent(query)}&limit=300`;
+                const url = `${state.backendUrl}/api/v1/questions?category=${catFilter}&search=${encodeURIComponent(query)}&limit=500`;
                 const res = await fetch(url);
                 if (res.ok) {
                     const resJson = await res.json();
@@ -328,7 +329,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <i class="fa-solid fa-check"></i> ${state.userProgress.masteredIds.includes(item.id) ? 'Đã thuộc' : 'Chưa thuộc'}
                     </button>
                 </div>
-                <div class="theory-question">Câu hỏi / Khái niệm: ${escapeHtml(item.question)}</div>
+                <div class="theory-question">Câu ${item.id}: ${escapeHtml(item.question)}</div>
                 <div class="theory-answer">➜ Key: ${escapeHtml(item.answer)}</div>
                 <div class="theory-exp"><i class="fa-solid fa-info-circle"></i> <strong>Giải thích bản chất:</strong> ${escapeHtml(item.explanation)}</div>
                 <div class="theory-hook">${escapeHtml(item.memory_hook)}</div>
@@ -984,7 +985,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================
-    // 8. TAB 6: TRỢ LÝ AI & LƯU LỊCH SỬ CHAT (LLM BACKEND)
+    // 8. TAB 6: TRỢ LÝ AI & UPLOAD PDF MỚI (LLM BACKEND)
     // ==========================================
     function initAiTab() {
         const sendBtn = document.getElementById('ai-chat-send-btn');
@@ -1002,6 +1003,57 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         genBtn.addEventListener('click', generateAiQuestions);
+    }
+
+    function initPdfUpload() {
+        const uploadBtn = document.getElementById('pdf-upload-submit-btn');
+        const fileInput = document.getElementById('pdf-upload-input');
+        const catSelect = document.getElementById('pdf-category-select');
+        const statusEl = document.getElementById('pdf-upload-status');
+
+        if (!uploadBtn || !fileInput) return;
+
+        uploadBtn.addEventListener('click', async () => {
+            const file = fileInput.files[0];
+            if (!file) {
+                alert('Vui lòng chọn 1 tệp PDF, TXT hoặc JSON từ máy tính của bạn!');
+                return;
+            }
+
+            const cat = catSelect ? catSelect.value : 'web';
+            statusEl.innerHTML = `<span style="color: var(--primary-color);"><i class="fa-solid fa-spinner fa-spin"></i> Đang tải lên và trích xuất dữ liệu AI từ "${escapeHtml(file.name)}"...</span>`;
+            uploadBtn.disabled = true;
+
+            try {
+                const formData = new FormData();
+                formData.append('file', file);
+                formData.append('category', cat);
+
+                const res = await fetch(`${state.backendUrl}/api/v1/upload-pdf`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!res.ok) {
+                    const errJson = await res.json();
+                    throw new Error(errJson.detail || 'Lỗi xử lý tệp');
+                }
+
+                const resData = await res.json();
+                statusEl.innerHTML = `<span style="color: var(--accent-color);"><i class="fa-solid fa-circle-check"></i> ${escapeHtml(resData.message)}</span>`;
+                fileInput.value = '';
+
+                // Re-sync backend questions across all 6 tabs!
+                await syncDataWithBackend();
+                checkBackendHealth();
+                alert(`🎉 ${resData.message}`);
+
+            } catch (err) {
+                statusEl.innerHTML = `<span style="color: var(--danger-color);"><i class="fa-solid fa-circle-exclamation"></i> Lỗi: ${escapeHtml(err.message)}</span>`;
+            } finally {
+                uploadBtn.disabled = false;
+            }
+        });
     }
 
     async function loadChatSessionsFromBackend() {

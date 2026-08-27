@@ -52,7 +52,7 @@
                 <i class="fa-solid fa-rotate-left"></i> <span>5. Ôn câu sai (<span id="wrong-count-badge">0</span>)</span>
             </button>
             <button class="tab-btn" data-tab="tab-ai">
-                <i class="fa-solid fa-robot"></i> <span>6. Trợ lý AI & Sinh đề (LLM)</span>
+                <i class="fa-solid fa-robot"></i> <span>6. Trợ lý AI & Tải file PDF</span>
             </button>
         </div>
     </nav>
@@ -361,14 +361,42 @@
             </div>
         </section>
 
-        <!-- TAB 6: TRỢ LÝ AI & SINH CÂU HỎI (LLM BACKEND) -->
+        <!-- TAB 6: TRỢ LÝ AI & SINH CÂU HỎI & UPLOAD FILE PDF MỚI -->
         <section id="tab-ai" class="tab-panel">
             <div class="panel-header">
-                <h2><i class="fa-solid fa-robot highlight-icon"></i> Trợ Lý AI Trợ Giảng & Sinh Đề Tự Động (OpenAI LLM)</h2>
-                <p>Kết nối trực tiếp tới Backend Python FastAPI sử dụng OpenAI Key để giải đáp thắc mắc và lưu trữ lịch sử trò chuyện.</p>
+                <h2><i class="fa-solid fa-robot highlight-icon"></i> Trợ Lý AI Trợ Giảng & Quản Trị Tải File PDF Mới</h2>
+                <p>Kết nối trực tiếp tới Backend Python FastAPI sử dụng OpenAI Key để giải đáp thắc mắc và nạp tài liệu mới.</p>
                 <div class="backend-status-bar" id="backend-status-bar">
                     <span class="status-indicator" id="backend-status-indicator"><i class="fa-solid fa-circle-dot"></i> Đang kết nối Backend...</span>
                 </div>
+            </div>
+
+            <!-- Upload PDF File Card Feature -->
+            <div class="upload-pdf-card" style="margin-bottom: 24px; background: linear-gradient(135deg, var(--bg-card), var(--primary-light)); border: 2px dashed var(--primary-color); border-radius: var(--radius-lg); padding: 24px;">
+                <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
+                    <i class="fa-solid fa-file-pdf" style="font-size: 36px; color: var(--danger-color);"></i>
+                    <div>
+                        <h3 style="font-size: 17px; font-weight: 800; color: var(--text-main);">📤 Tải Lên File PDF / TXT / Đề Thi Mới</h3>
+                        <p style="font-size: 13px; color: var(--text-muted);">AI sẽ tự động đọc, trích xuất câu hỏi mới và tổng hợp lại toàn bộ bài học & sơ đồ tư duy trên website!</p>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 180px auto; gap: 12px; align-items: center;" class="upload-form-row">
+                    <input type="file" id="pdf-upload-input" accept=".pdf,.txt,.json" class="custom-file-input" style="padding: 10px; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: var(--bg-card); font-size: 13px;" />
+                    
+                    <select id="pdf-category-select" class="custom-select" style="font-size: 13px;">
+                        <option value="web">🌐 Thiết kế Web</option>
+                        <option value="photoshop">🎨 Photoshop CS6</option>
+                        <option value="gis">🗺️ Hệ thống GIS</option>
+                        <option value="ict_agri">🌾 ICT Nông nghiệp</option>
+                    </select>
+
+                    <button class="btn btn-accent" id="pdf-upload-submit-btn">
+                        <i class="fa-solid fa-cloud-arrow-up"></i> Tải Up & Tự Động Tổng Hợp
+                    </button>
+                </div>
+                
+                <div id="pdf-upload-status" style="margin-top: 12px; font-size: 13px; font-weight: 600;"></div>
             </div>
 
             <div class="ai-grid">

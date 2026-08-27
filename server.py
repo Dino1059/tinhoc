@@ -1,10 +1,12 @@
 import os
+import io
+import re
 import json
 import uuid
 import datetime
 import socket
 from typing import List, Dict, Optional
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, UploadFile, File, Form
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -17,7 +19,7 @@ load_dotenv()
 app = FastAPI(
     title="Tin Học Đầu Ra Backend & Web App",
     description="Hệ thống Rèn luyện Kiến thức Tin học Đầu ra & Trợ lý OpenAI LLM",
-    version="1.2.0"
+    version="1.3.0"
 )
 
 # Enable CORS for Frontend communication
@@ -33,13 +35,58 @@ app.add_middleware(
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, "data.json")
 CHAT_FILE = os.path.join(BASE_DIR, "chat_history.json")
+MD_SUMMARY_FILE = os.path.join(BASE_DIR, "Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md")
+TXT_SUMMARY_FILE = os.path.join(BASE_DIR, "Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.txt")
 
 # Load questions dataset
 def load_questions_data() -> List[Dict]:
     if os.path.exists(DATA_FILE):
-        with open(DATA_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
+        try:
+            with open(DATA_FILE, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return []
     return []
+
+# Save questions dataset & auto-regenerate summary files
+def save_questions_data(data: List[Dict]):
+    with open(DATA_FILE, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    
+    # Auto regenerate summary files for NotebookLM
+    regenerate_summary_files(data)
+
+def regenerate_summary_files(data: List[Dict]):
+    try:
+        categories = {
+            "web": "🌐 THIẾT KẾ WEB VÀ HTML/CSS/WORDPRESS",
+            "photoshop": "🎨 THIẾT KẾ ĐỒ HỌA VÀ PHOTOSHOP CS6",
+            "gis": "🗺️ HỆ THỐNG THÔNG TIN ĐỊA LÝ (GIS) VÀ DỮ LIỆU KHÔNG GIAN",
+            "ict_agri": "🌾 CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG (ICT) TRONG NÔNG NGHIỆP"
+        }
+        
+        md_text = "# TÀI LIỆU LÝ THUYẾT TỔNG HỢP ÔN THI TIN HỌC ĐẦU RA\n"
+        md_text += f"*Ngày cập nhật: {datetime.datetime.now().strftime('%d/%m/%Y')} | Tổng số câu: {len(data)}*\n\n---\n\n"
+        
+        for cat_key, cat_title in categories.items():
+            cat_qs = [q for q in data if q.get("category") == cat_key]
+            if not cat_qs:
+                continue
+            md_text += f"## CHỦ ĐỀ: {cat_title}\n\n"
+            for q in cat_qs:
+                md_text += f"### Câu {q['id']}: {q['question']}\n"
+                md_text += f"- **Đáp án chuẩn**: `{q['answer']}`\n"
+                md_text += f"- **Giải thích bản chất**: {q.get('explanation', '')}\n"
+                md_text += f"- **Mẹo nhớ**: {q.get('memory_hook', '')}\n\n"
+            md_text += "---\n\n"
+            
+        with open(MD_SUMMARY_FILE, "w", encoding="utf-8") as f:
+            f.write(md_text)
+            
+        with open(TXT_SUMMARY_FILE, "w", encoding="utf-8") as f:
+            f.write(md_text)
+    except Exception as e:
+        print(f"Summary Gen Warning: {e}")
 
 # Load/Save Chat Sessions
 def load_chat_sessions() -> List[Dict]:
@@ -147,21 +194,22 @@ def health_check():
         "status": "healthy",
         "openai_key_configured": is_valid_key(OPENAI_API_KEY),
         "model": "gpt-4o-mini" if client else "local-mock",
+        "questions_count": len(QUESTIONS_DB),
         "timestamp": datetime.datetime.now().isoformat()
     }
 
 @app.get("/api/v1/categories")
 def get_categories():
     categories = [
-        {"id": "web", "title": "🌐 Thiết kế Web & HTML/CSS", "count": 157},
-        {"id": "photoshop", "title": "🎨 Thiết kế Đồ họa (Photoshop)", "count": 40},
-        {"id": "gis", "title": "🗺️ Hệ thống Thông tin Địa lý (GIS)", "count": 48},
-        {"id": "ict_agri", "title": "🌾 ICT trong Nông nghiệp", "count": 41}
+        {"id": "web", "title": "🌐 Thiết kế Web & HTML/CSS", "count": len([q for q in QUESTIONS_DB if q.get("category") == "web"])},
+        {"id": "photoshop", "title": "🎨 Thiết kế Đồ họa (Photoshop)", "count": len([q for q in QUESTIONS_DB if q.get("category") == "photoshop"])},
+        {"id": "gis", "title": "🗺️ Hệ thống Thông tin Địa lý (GIS)", "count": len([q for q in QUESTIONS_DB if q.get("category") == "gis"])},
+        {"id": "ict_agri", "title": "🌾 ICT trong Nông nghiệp", "count": len([q for q in QUESTIONS_DB if q.get("category") == "ict_agri"])}
     ]
     return {"categories": categories}
 
 @app.get("/api/v1/questions")
-def get_questions(category: Optional[str] = None, search: Optional[str] = None, limit: int = 300):
+def get_questions(category: Optional[str] = None, search: Optional[str] = None, limit: int = 500):
     res = QUESTIONS_DB
     if category and category != "all":
         res = [q for q in res if q.get("category") == category]
@@ -169,6 +217,171 @@ def get_questions(category: Optional[str] = None, search: Optional[str] = None, 
         s = search.lower()
         res = [q for q in res if s in q.get("question", "").lower() or s in q.get("answer", "").lower() or s in q.get("explanation", "").lower()]
     return {"total": len(res), "data": res[:limit]}
+
+# ==========================================
+# UPLOAD PDF & AUTO-SYNTHESIZE NEW FILE
+# ==========================================
+@app.post("/api/v1/upload-pdf")
+async def upload_pdf_file(file: UploadFile = File(...), category: Optional[str] = Form("web")):
+    filename = file.filename.lower()
+    if not filename.endswith(('.pdf', '.txt', '.json')):
+        raise HTTPException(status_code=400, detail="Chỉ chấp nhận file định dạng .pdf, .txt hoặc .json!")
+
+    content_bytes = await file.read()
+    extracted_text = ""
+
+    if filename.endswith('.pdf'):
+        try:
+            import pypdf
+            reader = pypdf.PdfReader(io.BytesIO(content_bytes))
+            for page in reader.pages:
+                extracted_text += (page.extract_text() or "") + "\n"
+        except Exception as e:
+            raise HTTPException(status_code=500, detail=f"Lỗi đọc file PDF: {str(e)}")
+    elif filename.endswith('.txt'):
+        extracted_text = content_bytes.decode('utf-8', errors='ignore')
+    elif filename.endswith('.json'):
+        try:
+            json_data = json.loads(content_bytes.decode('utf-8'))
+            if isinstance(json_data, list):
+                added = append_parsed_questions(json_data, category)
+                return {"status": "success", "added_count": added, "total_questions": len(QUESTIONS_DB)}
+        except Exception as e:
+            raise HTTPException(status_code=400, detail=f"Lỗi đọc file JSON: {str(e)}")
+
+    if not extracted_text.strip():
+        raise HTTPException(status_code=400, detail="File tải lên không có văn bản hoặc là file ảnh scan!")
+
+    # Extract questions from extracted text using LLM or Regex Parser
+    new_questions = parse_text_into_questions(extracted_text, category)
+    if not new_questions:
+        raise HTTPException(status_code=400, detail="Chưa tìm thấy câu hỏi phù hợp trong file. Vui lòng kiểm tra lại cấu trúc file!")
+
+    added_count = append_parsed_questions(new_questions, category)
+
+    return {
+        "status": "success",
+        "filename": file.filename,
+        "added_count": added_count,
+        "total_questions": len(QUESTIONS_DB),
+        "message": f"Đã bóc tách & tích hợp thành công {added_count} câu hỏi mới vào toàn bộ hệ thống web!"
+    }
+
+def parse_text_into_questions(text: str, default_cat: str) -> List[Dict]:
+    parsed = []
+    
+    # Check if OpenAI is available to parse via LLM
+    if client:
+        try:
+            prompt = f"""Hãy đọc kỹ đoạn văn bản sau trích từ tài liệu/đề thi và bóc tách thành các câu hỏi trắc nghiệm.
+Mảng kiến thức: {default_cat}.
+Trả về định dạng JSON thuần túy (Array of Objects), mỗi Object gồm:
+- question: Nối dung câu hỏi
+- answer: Đáp án đúng chính xác
+- options: Mảng 4 lựa chọn [A, B, C, D]
+- category: "{default_cat}"
+- category_title: Tiêu đề mảng
+- explanation: Giải thích bản chất ngắn gọn
+- memory_hook: Mẹo nhớ nhanh (bắt đầu bằng 💡)
+
+Văn bản:
+{text[:4000]}
+"""
+            response = client.chat.completions.create(
+                model="gpt-4o-mini",
+                messages=[{"role": "user", "content": prompt}],
+                response_format={"type": "json_object"},
+                temperature=0.3
+            )
+            res_json = json.loads(response.choices[0].message.content)
+            parsed = res_json.get("questions", res_json.get("data", []))
+            if parsed:
+                return parsed
+        except Exception as e:
+            print(f"LLM Parsing Warning: {e}")
+
+    # Fallback Smart Regex Extractor
+    cat_titles = {
+        "web": "🌐 Thiết kế Web & HTML/CSS",
+        "photoshop": "🎨 Thiết kế Đồ họa (Photoshop)",
+        "gis": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+        "ict_agri": "🌾 ICT trong Nông nghiệp"
+    }
+
+    # Split by "Câu" or numbered items
+    blocks = re.split(r'(?i)(?=Câu\s+\d+[:.]|\d+[\.\)]\s+)', text)
+    for block in blocks:
+        block = block.strip()
+        if len(block) < 15:
+            continue
+        
+        # Try to find question text
+        lines = [l.strip() for l in block.split('\n') if l.strip()]
+        if not lines:
+            continue
+        
+        q_text = lines[0]
+        # Clean question prefix
+        q_text = re.sub(r'^(?i)(Câu\s+\d+[:.]|\d+[\.\)]\s+)', '', q_text).strip()
+        
+        if len(q_text) < 5:
+            continue
+
+        # Extract options if any
+        opts = []
+        ans = "Đang cập nhật"
+        for line in lines[1:]:
+            if re.match(r'^[A-D][\.\)]', line, re.I):
+                opts.append(line)
+            if re.search(r'(?i)(Đáp án|Đáp án đúng|Key)[:.]?\s*([A-D]|.+)', line):
+                m = re.search(r'(?i)(Đáp án|Đáp án đúng|Key)[:.]?\s*([A-D]|.+)', line)
+                ans = m.group(2).strip()
+
+        if not opts:
+            opts = [ans, "Phương án B", "Phương án C", "Phương án D"]
+
+        parsed.append({
+            "question": q_text,
+            "answer": ans if ans != "Đang cập nhật" else (opts[0] if opts else "Đang cập nhật"),
+            "options": opts[:4],
+            "category": default_cat,
+            "category_title": cat_titles.get(default_cat, "KIẾN THỨC MỚI"),
+            "explanation": f"Kiến thức bóc tách từ tài liệu mới: {q_text}",
+            "memory_hook": f"💡 Ghi nhớ từ khóa: {q_text[:30]}..."
+        })
+
+    return parsed
+
+def append_parsed_questions(new_qs: List[Dict], default_cat: str) -> int:
+    global QUESTIONS_DB
+    cat_titles = {
+        "web": "🌐 Thiết kế Web & HTML/CSS",
+        "photoshop": "🎨 Thiết kế Đồ họa (Photoshop)",
+        "gis": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+        "ict_agri": "🌾 ICT trong Nông nghiệp"
+    }
+
+    start_id = len(QUESTIONS_DB) + 1
+    count = 0
+    for item in new_qs:
+        if not item.get("question"):
+            continue
+        
+        q_obj = {
+            "id": start_id + count,
+            "category": item.get("category", default_cat),
+            "category_title": item.get("category_title", cat_titles.get(default_cat, "KIẾN THỨC MỚI")),
+            "question": item["question"],
+            "answer": item.get("answer", "Đang cập nhật"),
+            "options": item.get("options", [item.get("answer", "Đáp án A"), "Lựa chọn B", "Lựa chọn C", "Lựa chọn D"]),
+            "explanation": item.get("explanation", f"Bản chất kỹ thuật của {item['question'][:30]}..."),
+            "memory_hook": item.get("memory_hook", f"💡 Mẹo nhớ: {item['question'][:30]}...")
+        }
+        QUESTIONS_DB.append(q_obj)
+        count += 1
+
+    save_questions_data(QUESTIONS_DB)
+    return count
 
 @app.get("/api/v1/mindmap")
 def get_mindmap(category: Optional[str] = "all"):
@@ -387,7 +600,7 @@ def generate_smart_local_reply(query: str) -> str:
     q_lower = query.lower()
     matches = []
     for item in QUESTIONS_DB:
-        if any(kw in item["question"].lower() or kw in item["answer"].lower() or kw in item["explanation"].lower() for kw in q_lower.split()):
+        if any(kw in item["question"].lower() or kw in item["answer"].lower() or kw in item.get("explanation", "").lower() for kw in q_lower.split()):
             matches.append(item)
             if len(matches) >= 2:
                 break
@@ -395,11 +608,11 @@ def generate_smart_local_reply(query: str) -> str:
     if matches:
         res = "### 💡 Tra Cứu Kiến Thức Trọng Tâm:\n\n"
         for m in matches:
-            res += f"- **Câu hỏi**: {m['question']}\n  - **Đáp án**: `{m['answer']}`\n  - **Giải thích**: {m['explanation']}\n  - **Mẹo nhớ**: {m['memory_hook']}\n\n"
-        res += "*Ghi chú: Để kích hoạt mô hình OpenAI gpt-4o-mini trực tiếp, hãy thêm `OPENAI_API_KEY=sk-...` vào tệp `.env`!*"
+            res += f"- **Câu hỏi**: {m['question']}\n  - **Đáp án**: `{m['answer']}`\n  - **Giải thích**: {m.get('explanation', '')}\n  - **Mẹo nhớ**: {m.get('memory_hook', '')}\n\n"
+        res += "*Ghi chú: Để kích hoạt mô hình OpenAI gpt-4o-mini trực tiếp, hãy nhập OPENAI_API_KEY trên Render!*"
         return res
     
-    return f"Mình đã tiếp nhận câu hỏi của bạn: **\"{query}\"**.\n\n*Hệ thống đang chạy ở Chế độ Offline Demo. Hãy nhập OpenAI API Key vào file `.env` để kích hoạt AI trả lời trực tiếp nhé!*"
+    return f"Mình đã tiếp nhận câu hỏi của bạn: **\"{query}\"**.\n\n*Hệ thống đang chạy ở Chế độ Offline Demo. Hãy nhập OpenAI API Key để kích hoạt AI trả lời trực tiếp nhé!*"
 
 @app.post("/api/v1/ai/generate-questions")
 @app.post("/api/generate-questions")
@@ -412,7 +625,7 @@ def ai_generate_questions(req: QuestionGenRequest):
             "topic": req.topic,
             "category": req.category,
             "questions": sample,
-            "note": "Chế độ Demo (Chưa bật OpenAI Key). Đã trích xuất ngẫu nhiên từ bộ ngân hàng 286 câu."
+            "note": "Chế độ Demo (Chưa nhập OpenAI Key). Đã trích xuất ngẫu nhiên từ bộ ngân hàng 286 câu."
         }
 
     try:
