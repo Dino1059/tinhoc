@@ -74,3 +74,102 @@
     font-family: monospace;
     color: var(--accent-color);
 }
+
+/* ============================================================
+   CHEAT SHEETS GRID (Tab 1 — Quick Reference Cards)
+   ============================================================ */
+.cheat-sheets-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 20px 0 24px;
+}
+
+@media (max-width: 680px) {
+    .cheat-sheets-grid { grid-template-columns: 1fr; }
+}
+
+.cheat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 18px 20px;
+    border-left: 4px solid var(--border-color);
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.cheat-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+/* Per-subject accent colours */
+.cheat-card.ps  { border-left-color: #3a86ff; }
+.cheat-card.web { border-left-color: #06d6a0; }
+.cheat-card.gis { border-left-color: #f4a261; }
+.cheat-card.agri { border-left-color: #2dc653; }
+
+.cheat-card h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.cheat-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.cheat-card ul li {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+}
+
+.cheat-card ul li .badge {
+    display: inline-block;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 11px;
+    font-family: monospace;
+    color: var(--primary-color);
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Theory download banner */
+.theory-download-banner {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.theory-download-banner p {
+    margin: 4px 0 12px;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.theory-banner-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
