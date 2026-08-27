@@ -259,7 +259,7 @@
                     <p>Chọn chế độ thi để tự đánh giá mức độ hiểu bài và kỹ năng làm trắc nghiệm.</p>
                 </div>
 
-                <div class="quiz-modes-grid">
+                <div class="quiz-modes-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
                     <div class="mode-card" data-mode="topic">
                         <div class="mode-icon"><i class="fa-solid fa-filter"></i></div>
                         <h3>Luyện Tập Theo Chủ Đề</h3>
@@ -279,12 +279,22 @@
                         <div class="mode-badge">Khuyên dùng</div>
                         <div class="mode-icon"><i class="fa-solid fa-award"></i></div>
                         <h3>Thi Thử Đề Tổng Hợp 50 Câu</h3>
-                        <p>Mô phỏng bài thi đầu ra thực tế gồm 50 câu hỏi xáo trộn ngẫu nhiên từ 2 file PDF (Thời gian: 25 phút).</p>
+                        <p>Mô phỏng bài thi đầu ra thực tế gồm 50 câu hỏi xáo trộn ngẫu nhiên từ bộ ngân hàng (Thời gian: 25 phút).</p>
                         <button class="btn btn-accent full-width margin-top start-quiz-btn" data-type="exam">
                             <i class="fa-solid fa-play"></i> Bắt đầu Thi Thử
                         </button>
                     </div>
+
+                    <div class="mode-card" data-mode="short_answer" style="border-left: 4px solid var(--accent-color);">
+                        <div class="mode-icon"><i class="fa-solid fa-keyboard" style="color: var(--accent-color);"></i></div>
+                        <h3>✍️ Luyện Tự Luận & Gõ Đáp Án</h3>
+                        <p>Tự nhập đáp án vào ô trống để rèn luyện phản xạ ghi nhớ bản chất mà không nhìn gợi ý A/B/C/D.</p>
+                        <button class="btn btn-secondary full-width margin-top start-quiz-btn" data-type="short_answer">
+                            <i class="fa-solid fa-pen-to-square"></i> Bắt đầu Luyện Tự Luận
+                        </button>
+                    </div>
                 </div>
+
             </div>
 
             <!-- Quiz Running Screen -->
