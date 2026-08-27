@@ -1113,7 +1113,8 @@ document.addEventListener('DOMContentLoaded', () => {
             await createNewChatSession();
         }
 
-        appendChatMessage('user', message);
+        // Unique message IDs to prevent user message from being replaced by AI loading spinner
+        const userMsgId = appendChatMessage('user', message);
         inputEl.value = '';
 
         const loadingMsgId = appendChatMessage('ai', '<i class="fa-solid fa-spinner fa-spin"></i> Trợ lý AI đang suy nghĩ...');
@@ -1138,8 +1139,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 const data = await res.json();
                 updateChatMessage(loadingMsgId, formatMarkdown(data.reply));
                 
-                // Refresh session sidebar title
-                loadChatSessionsFromBackend();
+                // Refresh session sidebar title without wiping DOM messages
+                const sessionsRes = await fetch(`${state.backendUrl}/api/v1/ai/sessions`);
+                if (sessionsRes.ok) {
+                    const sessData = await sessionsRes.json();
+                    state.chatSessions = sessData.sessions || [];
+                    renderChatSessionsSidebar();
+                }
 
             } catch (err) {
                 updateChatMessage(loadingMsgId, `⚠️ **Lỗi kết nối Backend:** ${err.message}`);
@@ -1181,7 +1187,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function appendChatMessage(role, content) {
         const container = document.getElementById('chat-messages');
-        const msgId = 'msg-' + Date.now();
+        // Add random suffix to guarantee 100% unique element IDs even if called synchronously
+        const msgId = 'msg-' + Date.now() + '-' + Math.random().toString(36).substring(2, 7);
         
         const isUser = (role === 'user');
         const msgDiv = document.createElement('div');
