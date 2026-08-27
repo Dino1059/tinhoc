@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Rèn Luyện & Ghi Nhớ Kiến Thức Tin Học Đầu Ra</title>
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-brain logo-icon"></i>
+                <div class="logo-text">
+                    <h1>Tin Học Đầu Ra <span>Mastery Hub</span></h1>
+                    <p>Phương pháp Hiểu - Giải thích - Luyện tập - Sơ đồ tư duy NotebookLM</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <div class="streak-badge" title="Tiến độ học tập">
+                    <i class="fa-solid fa-fire"></i> <span id="mastery-percent">0%</span> Đã thuộc
+                </div>
+                <button class="theme-toggle" id="theme-toggle" title="Đổi giao diện Sáng/Tối">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="main-nav">
+        <div class="container nav-tabs">
+            <button class="tab-btn active" data-tab="tab-theory">
+                <i class="fa-solid fa-book-open"></i> <span>1. Hiểu (Lý thuyết)</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-mindmap">
+                <i class="fa-solid fa-sitemap"></i> <span>2. Sơ đồ tư duy</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-flashcard">
+                <i class="fa-solid fa-clone"></i> <span>3. Thẻ ghi nhớ</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-quiz">
+                <i class="fa-solid fa-pen-to-square"></i> <span>4. Thi trắc nghiệm</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-wrong">
+                <i class="fa-solid fa-rotate-left"></i> <span>5. Ôn câu sai (<span id="wrong-count-badge">0</span>)</span>
+            </button>
+            <button class="tab-btn" data-tab="tab-ai">
+                <i class="fa-solid fa-robot"></i> <span>6. Trợ lý AI & Sinh đề (LLM)</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container main-content">
+        <!-- TAB 1: HIỂU (LÝ THUYẾT & CHEAT SHEET) -->
+        <section id="tab-theory" class="tab-panel active">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-lightbulb highlight-icon"></i> Tổng Hợp Lý Thuyết & Mẹo Nhớ Cốt Lõi</h2>
+                <p>Nạp kiến thức nền tảng trước khi luyện tập. Hãy đọc kỹ nguyên lý để hiểu bản chất thay vì học vẹt.</p>
+                
+                <div class="search-filter-bar">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="theory-search" placeholder="Tìm kiếm từ khóa (ví dụ: RGB, Lasso, CSS, Vector, Nitơ...)...">
+                    </div>
+                    <select id="theory-category-filter" class="custom-select">
+                        <option value="all">Tất cả chủ đề (286 câu)</option>
+                        <option value="web">🌐 Thiết kế Web & HTML/CSS</option>
+                        <option value="photoshop">🎨 Thiết kế Đồ họa (Photoshop)</option>
+                        <option value="gis">🗺️ Hệ thống Thông tin Địa lý (GIS)</option>
+                        <option value="ict_agri">🌾 ICT trong Nông nghiệp</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Quick Cheat Sheets Grid -->
+            <div class="cheat-sheets-grid">
+                <div class="cheat-card ps">
+                    <h3><i class="fa-brands fa-adobe"></i> Photoshop CS6 Cheat Sheet</h3>
+                    <ul>
+                        <li><span class="badge">Ctrl+Shift+I</span> Nghịch đảo vùng chọn (Invert)</li>
+                        <li><span class="badge">L</span> Lasso Tool - Tạo vùng chọn tự do</li>
+                        <li><span class="badge">History</span> Tối đa 20 thao tác gần nhất</li>
+                        <li><span class="badge">CMYK</span> Hệ màu in ấn (K = Đen/Key)</li>
+                        <li><span class="badge">RGB</span> Hệ màu màn hình/thiết bị điện tử</li>
+                        <li><span class="badge">Tolerance</span> Càng lớn -> Vùng chọn càng rộng</li>
+                    </ul>
+                </div>
+                <div class="cheat-card web">
+                    <h3><i class="fa-code"></i> HTML & CSS Quick Reference</h3>
+                    <ul>
+                        <li><span class="badge">display: none</span> Ẩn phần tử hoàn toàn</li>
+                        <li><span class="badge">font-weight: bold</span> Làm chữ in đậm</li>
+                        <li><span class="badge">text-transform: uppercase</span> Chữ hoa toàn bộ</li>
+                        <li><span class="badge">&lt;select&gt;</span> Danh sách lựa chọn dropdown</li>
+                        <li><span class="badge">&lt;input type="text"&gt;</span> Ô nhập văn bản 1 dòng</li>
+                        <li><span class="badge">WordPress</span> Viết bằng ngôn ngữ PHP</li>
+                    </ul>
+                </div>
+                <div class="cheat-card gis">
+                    <h3><i class="fa-map-location-dot"></i> GIS & Spatial Data Summary</h3>
+                    <ul>
+                        <li><span class="badge">Raster</span> Mô hình ô lưới pixel (DEM cao độ số)</li>
+                        <li><span class="badge">Vector</span> Điểm, đường (Polyline), vùng</li>
+                        <li><span class="badge">Chồng xếp</span> Overlay kết hợp các lớp bản đồ</li>
+                        <li><span class="badge">Tỉ lệ 1:1.000</span> Hiển thị to & chi tiết hơn 1:100.000</li>
+                        <li><span class="badge">Buffer</span> Tạo bán kính vùng ảnh hưởng 1km</li>
+                    </ul>
+                </div>
+                <div class="cheat-card agri">
+                    <h3><i class="fa-wheat-awn"></i> ICT Nông Nghiệp Key Points</h3>
+                    <ul>
+                        <li><span class="badge">Cảm biến Nitơ</span> Quản lý phân bón, tránh thừa/thiếu</li>
+                        <li><span class="badge">WSN</span> Mạng cảm biến không dây thu thập dữ liệu</li>
+                        <li><span class="badge">Cacbon hữu cơ</span> Tăng năng suất cây & bảo vệ môi trường</li>
+                        <li><span class="badge">VERCON</span> Hệ thống tư vấn nông thôn kĩ thuật số</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Detailed Theory List -->
+            <div class="theory-list" id="theory-list-container">
+                <!-- Dynamically rendered theory items -->
+            </div>
+        </section>
+
+        <!-- TAB 2: SƠ ĐỒ TƯ DUY (MINDMAP DUY NHẤT VỚI PHÓNG TO/THU NHỎ) -->
+        <section id="tab-mindmap" class="tab-panel">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-sitemap highlight-icon"></i> Sơ Đồ Tư Duy Tổng Hợp (NotebookLM)</h2>
+                <p>Xem sơ đồ tư duy duy nhất dạng hình ảnh. Sử dụng các nút điều khiển hoặc cuộn con trỏ chuột để phóng to, thu nhỏ và kéo xem chi tiết.</p>
+
+                <div class="mindmap-toolbar">
+                    <button class="btn btn-outline btn-sm" id="zoom-in-btn" title="Phóng to">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i> Phóng to
+                    </button>
+                    <button class="btn btn-outline btn-sm" id="zoom-out-btn" title="Thu nhỏ">
+                        <i class="fa-solid fa-magnifying-glass-minus"></i> Thu nhỏ
+                    </button>
+                    <button class="btn btn-outline btn-sm" id="zoom-reset-btn" title="Đặt lại 100%">
+                        <i class="fa-solid fa-rotate-left"></i> 100%
+                    </button>
+                    <button class="btn btn-primary btn-sm" id="zoom-fullscreen-btn" title="Xem phóng to full khung">
+                        <i class="fa-solid fa-expand"></i> Toàn màn hình
+                    </button>
+                    <span class="zoom-badge" id="zoom-level-display">Tỷ lệ: 100%</span>
+                </div>
+            </div>
+
+            <!-- Single Mindmap Image Container with Zooming & Dragging -->
+            <div class="single-mindmap-viewport" id="mindmap-viewport">
+                <!-- Explicit Nút Thoát Toàn Màn Hình -->
+                <button class="fullscreen-exit-btn" id="exit-fullscreen-btn" title="Thoát toàn màn hình (Bấm phím ESC)">
+                    <i class="fa-solid fa-xmark"></i> Thoát toàn màn hình (ESC)
+                </button>
+
+                <div class="mindmap-canvas" id="mindmap-canvas">
+                    <img src="NotebookLM Mind Map-3.png" alt="Sơ đồ tư duy Tin học đầu ra NotebookLM" id="mindmap-img" />
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: THẺ GHI NHỚ (FLASHCARDS) -->
+        <section id="tab-flashcard" class="tab-panel">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-clone highlight-icon"></i> Thẻ Ghi Nhớ (Active Recall Flashcards)</h2>
+                <p>Phương pháp lật thẻ tự kiểm tra phản xạ ghi nhớ. Đánh giá mức độ thuộc để thuật toán phân bổ lặp lại ngắt quãng.</p>
+                
+                <div class="flashcard-controls-top">
+                    <select id="flashcard-category-filter" class="custom-select">
+                        <option value="all">Tất cả chủ đề</option>
+                        <option value="web">🌐 Thiết kế Web & HTML/CSS</option>
+                        <option value="photoshop">🎨 Thiết kế Đồ họa (Photoshop)</option>
+                        <option value="gis">🗺️ Hệ thống Thông tin Địa lý (GIS)</option>
+                        <option value="ict_agri">🌾 ICT trong Nông nghiệp</option>
+                    </select>
+
+                    <div class="card-progress">
+                        Thẻ <span id="fc-current-index">1</span> / <span id="fc-total-count">286</span>
+                    </div>
+
+                    <button class="btn btn-secondary" id="fc-shuffle-btn">
+                        <i class="fa-solid fa-shuffle"></i> Xáo trộn thẻ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Flashcard 3D Container -->
+            <div class="flashcard-stage">
+                <div class="flashcard" id="flashcard">
+                    <!-- Front Side -->
+                    <div class="fc-face fc-front">
+                        <div class="fc-tag" id="fc-tag">Chủ đề</div>
+                        <div class="fc-question" id="fc-question">Câu hỏi sẽ hiển thị ở đây...</div>
+                        <div class="fc-hint">
+                            <i class="fa-solid fa-rotate"></i> Nhấn vào thẻ hoặc dấu cách để LẬT XEM ĐÁP ÁN
+                        </div>
+                    </div>
+                    <!-- Back Side -->
+                    <div class="fc-face fc-back">
+                        <div class="fc-tag" id="fc-back-tag">Đáp án chuẩn</div>
+                        <div class="fc-answer" id="fc-answer">Đáp án đúng...</div>
+                        <div class="fc-explanation" id="fc-explanation">Giải thích chi tiết...</div>
+                        <div class="fc-hook" id="fc-hook">Mẹo nhớ...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flashcard Action Buttons -->
+            <div class="flashcard-actions">
+                <button class="btn btn-nav" id="fc-prev-btn"><i class="fa-solid fa-arrow-left"></i> Thẻ trước</button>
+                <div class="rating-buttons">
+                    <button class="btn btn-rating hard" id="fc-hard-btn" title="Chưa nhớ rõ, phát lại sớm">
+                        <i class="fa-solid fa-xmark"></i> Chưa thuộc (Khó)
+                    </button>
+                    <button class="btn btn-rating medium" id="fc-medium-btn" title="Gần nhớ">
+                        <i class="fa-solid fa-minus"></i> Cần ôn lại
+                    </button>
+                    <button class="btn btn-rating easy" id="fc-easy-btn" title="Đã ghi nhớ sâu">
+                        <i class="fa-solid fa-check"></i> Đã thuộc (Dễ)
+                    </button>
+                </div>
+                <button class="btn btn-nav" id="fc-next-btn">Thẻ tiếp <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <!-- TAB 4: THI TRẮC NGHIỆM (QUIZ) -->
+        <section id="tab-quiz" class="tab-panel">
+            <!-- Quiz Setup Screen -->
+            <div id="quiz-setup-screen" class="quiz-screen active">
+                <div class="panel-header text-center">
+                    <h2><i class="fa-solid fa-pen-to-square highlight-icon"></i> Luyện Tập & Thi Trắc Nghiệm</h2>
+                    <p>Chọn chế độ thi để tự đánh giá mức độ hiểu bài và kỹ năng làm trắc nghiệm.</p>
+                </div>
+
+                <div class="quiz-modes-grid">
+                    <div class="mode-card" data-mode="topic">
+                        <div class="mode-icon"><i class="fa-solid fa-filter"></i></div>
+                        <h3>Luyện Tập Theo Chủ Đề</h3>
+                        <p>Tập trung thi thử 15 câu thuộc một chủ đề cụ thể để củng cố mảng còn yếu.</p>
+                        <select id="quiz-topic-select" class="custom-select full-width margin-top">
+                            <option value="web">🌐 Thiết kế Web & HTML/CSS</option>
+                            <option value="photoshop">🎨 Thiết kế Đồ họa (Photoshop)</option>
+                            <option value="gis">🗺️ Hệ thống Thông tin Địa lý (GIS)</option>
+                            <option value="ict_agri">🌾 ICT trong Nông nghiệp</option>
+                        </select>
+                        <button class="btn btn-primary full-width margin-top start-quiz-btn" data-type="topic">
+                            Bắt đầu luyện tập
+                        </button>
+                    </div>
+
+                    <div class="mode-card featured" data-mode="exam">
+                        <div class="mode-badge">Khuyên dùng</div>
+                        <div class="mode-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3>Thi Thử Đề Tổng Hợp 50 Câu</h3>
+                        <p>Mô phỏng bài thi đầu ra thực tế gồm 50 câu hỏi xáo trộn ngẫu nhiên từ 2 file PDF (Thời gian: 25 phút).</p>
+                        <button class="btn btn-accent full-width margin-top start-quiz-btn" data-type="exam">
+                            <i class="fa-solid fa-play"></i> Bắt đầu Thi Thử
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Running Screen -->
+            <div id="quiz-running-screen" class="quiz-screen">
+                <div class="quiz-header-bar">
+                    <div class="quiz-info">
+                        <span id="quiz-progress-text">Câu 1 / 15</span>
+                        <span class="badge" id="quiz-category-badge">Chủ đề</span>
+                    </div>
+                    <div class="quiz-timer" id="quiz-timer">
+                        <i class="fa-regular fa-clock"></i> <span id="timer-display">15:00</span>
+                    </div>
+                    <button class="btn btn-danger btn-sm" id="quit-quiz-btn">Thoát thi</button>
+                </div>
+
+                <div class="quiz-body-card">
+                    <div class="quiz-question-box">
+                        <h3 id="quiz-question-text">Nội dung câu hỏi sẽ ở đây...</h3>
+                    </div>
+
+                    <div class="quiz-options-list" id="quiz-options-container">
+                        <!-- 4 options will be injected here -->
+                    </div>
+
+                    <!-- Instant Explanation Panel -->
+                    <div class="quiz-explanation-box hidden" id="quiz-explanation-box">
+                        <div class="explanation-status" id="explanation-status">
+                            <!-- Correct / Incorrect message -->
+                        </div>
+                        <p class="exp-text" id="exp-text-content"></p>
+                        <div class="hook-box" id="exp-hook-content"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-footer-bar">
+                    <button class="btn btn-secondary" id="quiz-prev-btn" disabled><i class="fa-solid fa-chevron-left"></i> Câu trước</button>
+                    <button class="btn btn-primary" id="quiz-next-btn">Câu tiếp theo <i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Quiz Result Screen -->
+            <div id="quiz-result-screen" class="quiz-screen">
+                <div class="result-card text-center">
+                    <div class="result-icon-wrapper" id="result-icon-wrapper">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h2 id="result-title">Hoàn Thành Bài Thi!</h2>
+                    <div class="score-display">
+                        <span class="score-num" id="result-score">0</span> / <span id="result-total">15</span>
+                        <div class="percentage-pill" id="result-percentage">0%</div>
+                    </div>
+                    <p class="result-msg" id="result-message">Chúc mừng bạn đã hoàn thành bài luyện tập.</p>
+
+                    <div class="result-actions">
+                        <button class="btn btn-primary" id="restart-quiz-btn"><i class="fa-solid fa-rotate-right"></i> Làm bài khác</button>
+                        <button class="btn btn-outline" id="review-wrong-quiz-btn"><i class="fa-solid fa-eye"></i> Ôn lại các câu vừa làm sai</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: ÔN CÂU SAI (WRONG BANK) -->
+        <section id="tab-wrong" class="tab-panel">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-rotate-left highlight-icon"></i> Ngân Hàng Các Câu Chưa Thuộc / Làm Sai</h2>
+                <p>Nơi lưu giữ tự động những câu hỏi bạn từng làm sai trong phần Trắc nghiệm hoặc đánh giá "Chưa thuộc" trong Flashcards.</p>
+                <div class="wrong-actions">
+                    <button class="btn btn-secondary btn-sm" id="clear-wrong-btn"><i class="fa-solid fa-trash"></i> Xóa danh sách câu sai</button>
+                </div>
+            </div>
+
+            <div id="wrong-list-container" class="wrong-list">
+                <!-- Dynamically rendered list of wrong questions -->
+            </div>
+        </section>
+
+        <!-- TAB 6: TRỢ LÝ AI & SINH CÂU HỎI (LLM BACKEND) -->
+        <section id="tab-ai" class="tab-panel">
+            <div class="panel-header">
+                <h2><i class="fa-solid fa-robot highlight-icon"></i> Trợ Lý AI Trợ Giảng & Sinh Đề Tự Động (OpenAI LLM)</h2>
+                <p>Kết nối trực tiếp tới Backend Python FastAPI sử dụng OpenAI Key để giải đáp thắc mắc và lưu trữ lịch sử trò chuyện.</p>
+                <div class="backend-status-bar" id="backend-status-bar">
+                    <span class="status-indicator" id="backend-status-indicator"><i class="fa-solid fa-circle-dot"></i> Đang kết nối Backend...</span>
+                </div>
+            </div>
+
+            <div class="ai-grid">
+                <!-- AI Chatbot Box với Sidebar Lịch sử Chat -->
+                <div class="ai-card chat-card-box">
+                    <div class="chat-layout">
+                        <!-- Left Sidebar: Chat History Sessions -->
+                        <div class="chat-sidebar">
+                            <div class="sidebar-header">
+                                <span><i class="fa-solid fa-clock-rotate-left"></i> Lịch Sử Chat</span>
+                                <button class="btn btn-primary btn-sm" id="ai-chat-new-btn" title="Tạo cuộc trò chuyện mới">
+                                    <i class="fa-solid fa-plus"></i> Chat Mới
+                                </button>
+                            </div>
+                            <div class="chat-sessions-list" id="chat-sessions-list">
+                                <!-- Dynamically loaded chat sessions -->
+                            </div>
+                        </div>
+
+                        <!-- Right Main: Chat Container -->
+                        <div class="chat-main">
+                            <div class="chat-main-header">
+                                <span class="active-session-title" id="active-session-title">Trợ lý AI Trợ giảng</span>
+                            </div>
+                            
+                            <div class="chat-messages" id="chat-messages">
+                                <div class="chat-msg ai">
+                                    <div class="msg-avatar"><i class="fa-solid fa-robot"></i></div>
+                                    <div class="msg-content">
+                                        Xin chào! Mình là **Trợ lý AI Trợ giảng**. Bạn có thắc mắc gì về lý thuyết, phím tắt hay đáp án bài thi không? Hãy hỏi mình nhé!
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="chat-input-row">
+                                <input type="text" id="ai-chat-input" placeholder="Nhập thắc mắc của bạn (ví dụ: Phân biệt RGB và CMYK)..." />
+                                <button class="btn btn-primary" id="ai-chat-send-btn">
+                                    <i class="fa-solid fa-paper-plane"></i> Gửi
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Question Generator Box -->
+                <div class="ai-card generator-card-box">
+                    <h3><i class="fa-solid fa-wand-magic-sparkles"></i> AI Question Generator</h3>
+                    <p class="sub-text">Tự động biên soạn câu hỏi trắc nghiệm mới từ OpenAI LLM theo từ khóa hoặc chủ đề yêu cầu.</p>
+
+                    <div class="gen-form">
+                        <div class="form-group">
+                            <label>Từ khóa / Chủ đề cần sinh câu hỏi:</label>
+                            <input type="text" id="gen-topic-input" placeholder="Ví dụ: HTML5 table rowspan, GIS overlay, Cảm biến Nitơ..." value="Lasso Tool và Phím tắt Photoshop" />
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Mảng kiến thức:</label>
+                                <select id="gen-category-select" class="custom-select full-width">
+                                    <option value="photoshop">🎨 Thiết kế Đồ họa (Photoshop)</option>
+                                    <option value="web">🌐 Thiết kế Web & HTML/CSS</option>
+                                    <option value="gis">🗺️ Hệ thống Thông tin Địa lý (GIS)</option>
+                                    <option value="ict_agri">🌾 ICT trong Nông nghiệp</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Số lượng câu:</label>
+                                <select id="gen-count-select" class="custom-select full-width">
+                                    <option value="1">1 câu</option>
+                                    <option value="3" selected>3 câu</option>
+                                    <option value="5">5 câu</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-accent full-width" id="gen-submit-btn">
+                            <i class="fa-solid fa-bolt"></i> Sinh câu hỏi từ AI
+                        </button>
+                    </div>
+
+                    <div class="gen-results" id="gen-results-container">
+                        <!-- Preview of AI generated questions -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Data & Application Logic -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
