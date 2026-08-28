@@ -377,3 +377,28 @@
 
 ### Câu 80: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?
 - **Đáp án đúng**: `Sai`
+
+---
+
+### Câu 61: Sao chép một layer trong Photoshop ta dùng tổ hợp phím tắt nào?
+- **Đáp án đúng**: `Ctrl + J`
+
+---
+
+### Câu 62: Đường lưới trong Photoshop & Portable có màu gì?
+- **Đáp án đúng**: `Xanh lơ`
+
+---
+
+### Câu 63: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?
+- **Đáp án đúng**: `text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*
+
+---
+
+### Câu 64: Để quay lại một số bước trước đó đã thực hiện trong Photoshop ta cần sử dụng tổ hợp phím tắt nào?
+- **Đáp án đúng**: `Ctrl + Z` *(hoặc `Ctrl + Alt + Z` đối với bản cũ)*
+
+---
+
+### Câu 65: Trang Web (Web page) là gì?
+- **Đáp án đúng**: `Tất cả đều đúng`
