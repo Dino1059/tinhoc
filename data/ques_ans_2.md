@@ -7,7 +7,7 @@ Câu 1: Để liên kết tới External Style sheet ta sử dụng thẻ
 * Đáp án: và cung cấp tri thức chuyên môn Câu 4: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính
 * Đáp án: Đúng Câu 5: Các đường vĩ tuyến có đặc điểm gì?
 * Đáp án: Là các đường tròn trên hư
-# PHOTO MẠNH HÀO
+
 
 ớng Đông-Tây Câu 6: Công nghệ vệ tinh sử dụng những công nghệ nào sau đây?
 
@@ -18,7 +18,7 @@ Câu 1: Để liên kết tới External Style sheet ta sử dụng thẻ
 * Đáp án: <u> Câu 11: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?
 * Đáp án: Chồng lớp điểm Câu 12 : Đặc điểm của dữ liệu RASTER
 * Đáp án: Phụ thuộc vào độ phân giải không gian
-## PHOTO MẠNH HÀO-Zalo: 0969354013
+-Zalo: 0969354013
 
 Câu 13: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ
 
@@ -27,7 +27,7 @@ Câu 13: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng
 * Đáp án: Tạo hiệu ứng bóng đổ bên phải ngoài phần ảnh của lớp. Câu 16: Thuộc tính nào làm chữ trong thẻ p trở thành chữ đậm?
 * Đáp án: style="font-size:bold" Câu 17: Khi xem xét cách tốt nhất để phát triển có cơ sở hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?
 * Đáp án: 4 Câu 18: Thao tác vào menu Select/have selection để làm gì?
-# PHOTO MẠNH HÀO
+
 
 * Đáp án: Lưu vùng chọn đã chọn Câu 19: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh
 * Đáp án: Sharpen tool Câu 20: Hiện nay Việt Nam đang sử dụng Ellipsoid nào?
@@ -48,7 +48,7 @@ Câu 27: Đâu là ví dụ về ứng dụng của mô hình DEM?
 * Đáp án: Tạo hiệu ứng đổ bóng bên trong phần ảnh của lớp Câu 30: Công cụ Sharpen tool dùng để làm gì?
 * Đáp án: Tạo độ sắc nét cho vùng ảnh Câu 31: Thiết bị nào được sử dụng để xuất dữ liệu GIS?
 * Đáp án: May Scanner Câu 32: Số nhóm ứng dụng của GIS là bao nhiêu? * Đáp án: 4
-# PHOTO MẠNH HÀO
+
 
 Câu 33: Một mạng lưới các đường dây dân điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?
 
@@ -67,7 +67,7 @@ Câu 40: Mặc định số múi được sử dụng trong phương pháp IDW �
 * Đáp án: <td> Câu 43: Eyedropper Tool cho phép lấy mẫu màu tại:
 * Đáp án: Điểm bất kỳ Các câu hỏi về GIS và các công nghệ liên quan Câu 44: Vai trò của nông nghiệp?
 * Đáp án: Tất cả các ý trên
-# PHOTO MẠNH HÀO
+
 
 Câu 45: Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ "Tìm kiếm" ta dùng cú pháp nào sau đây?
 
@@ -87,7 +87,7 @@ Câu 53: Đâu là những tag dành cho việc tạo bảng?
 * Đáp án: Tăng n^2 lần Câu 56: Thao tác vào menu Select/Deselection để làm gì?
 * Đáp án: Hủy vùng chọn. Câu 57: Để bắt/tắt tool box ta chọn lệnh
 * Đáp án: Window/Tools
-# PHOTO MẠNH HÀO
+
 
 Câu 58: Đặt dòng liên kết với file CSS ở trong nào trong file HTML?
 
@@ -96,7 +96,7 @@ Câu 58: Đặt dòng liên kết với file CSS ở trong nào trong file HTML?
 
 Câu 67: Trong các ví dụ dưới đây, đâu là chuyển đổi dữ liệu? Đáp án: Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập. Câu 68: Hiện nay Việt Nam đang sử dụng Ellipsoid nào? Đáp án: Ellipsoid WGS 84. Câu 69: Thiết bị nào được sử dụng để xuất dữ liệu GIS? Đáp án: May in. Câu 70: Số nhóm ứng dụng của GIS là bao nhiêu? Đáp án: 4. Câu 71: Một mạng lưới các đường dây dân điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây? Đáp án: Kiểu đường/Polyline. Câu 72: Để phân vùng m
 
-# PHOTO MẠNH HÀO
+
 
 ức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào? Đáp án: Phân tích vùng đệm. Câu 73: Danh sách công nghệ vệ tinh sử dụng công nghệ nào? Đáp án: GIS Câu 74: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây? Đáp án: Tất cả các ý trên. Câu 75: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu? Đáp án: Cả 2 ý trên. Câu 76: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào: Đáp án: Phát triển nguồn nhân lực nông nghiệp. Câu 77: Số nhóm ứng dụng của GIS là bao nhiêu? Đáp án: 4. Câu 78: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai? Đáp án: Đúng. Câu 79: Câu lệnh nào là thẻ tạo ra gạch chân chữ? Đáp án: <u>. Câu 80: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?
 

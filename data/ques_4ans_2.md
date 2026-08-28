@@ -23,9 +23,9 @@
 |c)|Thiết bị, công cụ và ứng dụng|
 |d)|Thiết bị, công cụ, ứng dụng và con người|
 
-# PHOTO MẠNH HÀO
 
-## PHOTO MẠNH HÀO-Zalo: 0969 354 013
+
+
 
 5. Dịch vụ nào KHÔNG THỂ là ứng dụng của ICT cho nông nghiệp
 a) Dự báo thời tiết
@@ -36,7 +36,6 @@ d) Chuyển phát thư
 a) Hỗ trợ nông dân nghèo các tài sản và dịch vụ ICT
 b) Khai thác ICT một cách hiệu quả
 c) Cân bằng phát triển các dịch vụ công nghiệp, nông nghiệp, du lịch
-# PHOTO MẠNH HÀO
 
 d) Đầu tư cơ sở vật chất trang thiết bị cho các doanh nghiệp hoạt động trong lĩnh vực nông nghiệp
 7. Chỉ ra đâu không phải là 1 lý do để ứng dụng công nghệ thông tin trong nông nghiệp =>>> Tập trung hóa thông
@@ -60,7 +59,7 @@ d) Hệ thống định vị toàn cầu
 a) Nông nghiệp là 1 lĩnh vực quan trọng cho sự tăng trưởng bền vững của các nước đang phát triển, đặc biệt là các nước nông nghiệp như ở các nước cận Sahara và Châu Phi
 b) Nông nghiệp là một lĩnh vực cung cấp cho việc làm cho phần lớn lao động ở nông thôn
 c) Nông nghiệp có vai trò cung cấp nguồn lương thực
-# PHOTO MẠNH HÀO
+
 
 d) Tất cả các ý trên
 12. Các yếu tố góp phần làm giảm năng suất trong nông nghiệp là:
@@ -86,7 +85,7 @@ c) Sử dụng phân bón, thuốc trừ sâu hữu cơ
 d) Lựa chọn cây trồng cho sản phẩm có giá trị dinh dưỡng cao
 16. Ở cấp quốc gia hoặc khu vực các mô hình được tạo ra từ bản đồ đất kỹ thuật số có thể được sử dụng để:
 a) Cải thiện việc lựa chọn cây trồng và giống
-# PHOTO MẠNH HÀO
+
 
 b) Sử dụng trong các hệ thống cảnh báo sớm, cho phép các nhà hoạch định chính sách có thêm thời gian để phản ứng trước những thiếu hụt ở thị trường trong
 c) Các nhà khí hậu học, nhà thủy văn, nhà hoạch định cây trồng dự đoán chính xác hơn các tác động của biến đổi khí hậu hoặc công nghệ mới đến sản xuất thực
@@ -110,7 +109,7 @@ d) Cả 2 đáp án A,B đều đúng
 e) Cả 3 đáp án A,B,C đều đúng
 20. Hàm lượng cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng?
 a) Hàm lượng cacbon hữu cơ trong đất cao là rất quan trọng đối với năng suất nông nghiệp và bảo tồn môi trường
-# PHOTO MẠNH HÀO
+
 
 b) Hàm lượng cacbon hữu cơ trong đất cao sẽ làm giảm năng suất cây trồng và
 c) Hàm lượng cacbon hữu cơ trong đất thấp sẽ làm giảm năng suất cây trồng
@@ -136,7 +135,7 @@ a) Mạng cảm biến không dây ( WSN)
 b) Công nghệ vệ tinh
 c) Cả 2 đáp án trên đều đúng
 d) Cả 2 đáp án trên đều sai
-# PHOTO MẠNH HÀO
+
 
 25. Mạng cảm biến không dây (WSN) Là gì?
 a) WSN là 1 nhóm các thiết bị cảm biến nhỏ hoặc các nút, thu thập dữ liệu ở 1 vị trí nhất định. Các nút này sau đó gửi dữ liệu thô đến một trạm cơ sở trong mạng, sau đó dữ liệu được truyền đến 1 máy tính trung tâm thực hiện phân tích và trích xuất thôn
@@ -203,7 +202,7 @@ c) Làm cho quy mô ngành nông nghiệp trở nên toàn diện hơn
 d) Tất cả các phương án trên
 38. Vai trò của ICT với nghiên cứu nông nghiệp?
 a) ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với các bên liên quan và hiểu nhu cầu
-# PHOTO MẠNH HÀO
+
 
 của họ, do đó tăng cường hiệu quả
 
@@ -253,7 +252,7 @@ b) Các công cụ phân tích dữ liệu
 c) Dữ liệu thứ cấp
 d) Mạng nội bộ
 47. Điền vào chỗ trống: Công nghệ….khiến việc lưu trữ và chia sẻ dữ liệu và thông tin trở nên ít tốn kém hơn
-# PHOTO MẠNH HÀO
+
 
 a) Thu thập thông tin
 b) Xử lý dữ liệu
@@ -278,7 +277,7 @@ d) Internet, mobile
 51. ICT đang tích hợp các dịch vụ tư vấn nông thông qua các kênh:
 a) Radio. TV, video, bản in, thư viện
 b) In nhắn văn bản/ video
-# PHOTO MẠNH HÀO
+
 
 c) Internet, mobile
 d) Tất cả các phương án trên
@@ -304,7 +303,7 @@ b) Hẹp hơn/ chính xác hơn
 c) Rộng hơn/ tổng quát hơn
 d) Hẹp/ cụ thể hơn
 56. VERCON là gì?
-# PHOTO MẠNH HÀO
+
 
 a) Mạng truyền thông nghiên cứu và khuyến nông ảo
 b) Là 1 hệ thống e- learning
@@ -329,7 +328,7 @@ d) Tất cả phương án trên đều đúng
 60. L3F là gì?
 a) Một hệ thống tư vấn khuyến nông ảo
 b) Một ứng dụng học tập từ xa mở, được xây dựng bởi Commonwealth of Learning
-# PHOTO MẠNH HÀO
+
 
 c) Hệ thống quản lý tin tức công nghiệp
 d) Một mạng lưới phân tán, sử dụng thiết bị di động để thu thập và phổ biến thông tin

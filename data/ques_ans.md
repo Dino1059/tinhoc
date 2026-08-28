@@ -8,11 +8,11 @@ Câu 11: Chức năng Gradient overlay tạo hiệu ứng gì cho lớp ảnh
 
 Câu 12: Quản lí thủy lợi DOQ là 1 tính năng của **GIS** Câu 13: Mã màu #FFFFFF là mã của màu gì? trong photoshop là: **White** Câu 14: Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến? **Thời tiết** Câu 15: Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ? **<bgsound>**
 
-## PHOTO MẠNH HÀO-Zalo: 0969354013
+-Zalo: 0969354013
 
 Câu 16: Để ẩn hoặc hiện thanh công cụ thì làm cách nào? **View/tool box** Câu 17: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? **Resolution** Câu 18: Công nghệ thông tin và truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào? **Thiết bị, công cụ và ứng dụng** Câu 19: ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh? **Tất cả các phương án trên** Câu 20: Ví dụ nào dưới đây không phải là bài toán phân tích mạng lưới trong GIS? **Tạo vùng đệm** Câu 21: Bộ công cụ marquee tool có thể tạo vùng chọn theo:
 
-# PHOTO MẠNH HÀO
+
 
 ## tất cả đều đúng
 
@@ -30,7 +30,7 @@ Câu 31: Đâu là ví dụ về thu nhập dữ liệu cho quá trình lập m�
 
 48 Công cụ Sharpen tool cùng để làm gì? **Tao độ sắc nét cho vùng ảnh** 49 Bản đồ mô tả các loại hình sử dụng đất của Việt Nam được biểu diễn dưới dạng nào **dạng vùng** 50 HTTP là **Tên giao thức** 51 Trong CSS để thiết lập màu sắc của cả 4 đường biên cho một thành phần trong một khai báo ta dùng **Border-color** 52 Trong thẻ tạo đường kẻ ngang trên trang Web của HTML, để thay đổi bề rộng của đường kẻ này ta dùng thuộc tính
 
-# PHOTO MẠNH HÀO
+
 
 ## Width
 
@@ -54,7 +54,7 @@ Câu 31: Đâu là ví dụ về thu nhập dữ liệu cho quá trình lập m�
 
 Câu 78: Nhóm công cụ vùng chọn Lassol Tool gồm có các công cụ vùng chọn nào: **Lassol tool, Polygonal lassol tool** Câu 80: Chọn đáp án đúng nhất: RML là viết tắt của từ nào
 
-# PHOTO MẠNH HÀO
+
 
 ## Reuters market light
 

@@ -21,7 +21,7 @@ Câu 6: Tổ hợp phím tắt ctrl+n trong Photoshop dùng để làm gì?
 - D Mở tệp tin ảnh đã có trong máy tính
 Câu 7:Mạng cầu bến không dây WSN là gì?
 
-# PHOTO MẠNH HÀO
+
 
 - Là các thiết bị được cắm vào để xác định độ ẩm của đất
 - Là chương trình Ứng dụng người nông dân đăng ký sử dụng trên điện thoại để biết giá của nông sản hằng ngày
@@ -39,7 +39,7 @@ Câu 9: Trong khi thiết kế form để tạo tùy chọn radio button ta dùn
 - B.<input type="botton">
 - C. < radio >
 - D. Tất cả đều sai
-## PHOTO MẠNH HÀO-Zalo: 0969 354 013
+
 
 |• •|tayer\tool box file\tool box|Câu 10.để bật/tắt tools box ta chọn lệnh?|
 |---|---|---|
@@ -56,7 +56,7 @@ Câu 14: Để xóa bỏ vùng ranh giới không cần thiết giữa các vùn
 - phép phân tích cắt
 Câu 15: Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ? A <bg-sound>
 
-# PHOTO MẠNH HÀO
+
 
 B <sound> C <blackground-sound> D <bgsound> Câu 16:ICT có thể ngăn ngừa và giảm tổn thất cho cây trồng thông qua?
 
@@ -76,7 +76,7 @@ Câu 17: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho 
 |• • • B hình vuông • C hình tròn|A hình chữ nhật|D. tên miền, đường dẫn|Câu 21: bộ công cụ marquee tool có thể tạo vùng chọn theo:||
 |• thêm cho anh- k chắc chắn) • A 120 múi|D tất cả đều đúng||||
 
-# PHOTO MẠNH HÀO
+
 
 Câu 22: Với múi chiều 3 độ thì bề mặt trái đất được chia thành bao nhiêu múi ( tìm hiểu
 
@@ -150,7 +150,7 @@ Câu 22: Với múi chiều 3 độ thì bề mặt trái đất được chia t
 
 - ARTEMIS
 - GIS
-# PHOTO MẠNH HÀO
+
 
 - GPS
 - NOAA
@@ -173,7 +173,7 @@ A.quản lý chất lượng dinh dưỡng và ngăn chặn việc lạm dụng 
 B.quản lý chất dinh dưỡng của cây trồng, vật nuôi
 C.lập bản đồ đất kỹ thuật số
 D. Tất cả các đáp án trên đều sai
-# PHOTO MẠNH HÀO
+
 
 68.Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?
 A. position B blook C style D display
@@ -193,7 +193,7 @@ A.Window
 B. view
 C. layer
 D. File
-# PHOTO MẠNH HÀO
+
 
 72.Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?
 A. Cảm biến từ xa B. Dự báo thời tiết C. Chuyển phát thư D. Hệ thống định vị toàn cầu
