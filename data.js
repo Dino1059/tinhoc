@@ -1198,81 +1198,785 @@ const KNOWLEDGE_DATA = [
     "id": 76,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Để liên kết tới External Style sheet ta sử dụng thẻ",
-    "answer": "Phụ thuộc vào độ phân giải không gian",
+    "question": "BỘ CÂU HỎI THỰC HÀNH (CÂU HỎI + ĐÁP ÁN TRỰC TIẾP)",
+    "answer": "Đang cập nhật",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết tới External Style sheet ta sử dụng thẻ",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết tới External Style..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: BỘ CÂU HỎI THỰC HÀNH (CÂU HỎI + ĐÁP ÁN TRỰC TIẾP)",
+    "memory_hook": "💡 Ghi nhớ từ khóa: BỘ CÂU HỎI THỰC HÀNH (CÂU HỎI ..."
   },
   {
     "id": 77,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ",
-    "answer": "120 múi",
+    "question": "Để liên kết tới External Style sheet ta sử dụng thẻ nào?",
+    "answer": "**: `<link>`",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để tạo một dòng tr..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết tới External Style sheet ta sử dụng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết tới External Style..."
   },
   {
     "id": 78,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Một mạng lưới các đường dây dân điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
-    "answer": "Quản trị viên nghiên cứu và nhà hoạch định chính sách.",
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?",
+    "answer": "**: `border-style`",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dân điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dâ..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập kiểu d..."
   },
   {
     "id": 79,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Mặc định số múi được sử dụng trong phương pháp IDW để tính trọng số các điểm mẫu là?",
-    "answer": "Tất cả các ý trên",
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...",
+    "answer": "**: `và cung cấp tri thức chuyên môn`",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Mặc định số múi được sử dụng trong phương pháp IDW để tính trọng số các điểm mẫu là?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Mặc định số múi được sử dụng t..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
   },
   {
     "id": 80,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Đâu là những tag dành cho việc tạo bảng?",
-    "answer": "Window/Tools",
+    "question": "Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?",
+    "answer": "**: `Đúng`",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đâu là những tag dành cho việc tạo bảng?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là những tag dành cho việc..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn cần tìm tất cả các tỉn..."
   },
   {
     "id": 81,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Đặt dòng liên kết với file CSS ở trong nào trong file HTML?",
-    "answer": "C",
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Các đường vĩ tuyến có đặc điểm gì?",
+    "answer": "**: `Là các đường tròn trên hướng Đông - Tây`",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặt dòng liên kết với file CSS ở trong nào trong file HTML?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đặt dòng liên kết với file CSS..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các đường vĩ tuyến có đặc điểm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các đường vĩ tuyến có đặc điểm..."
   },
   {
     "id": 82,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Trong các ví dụ dưới đây, đâu là chuyển đổi dữ liệu? Đáp án: Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập. Câu 68: Hiện nay Việt Nam đang sử dụng Ellipsoid nào? Đáp án: Ellipsoid WGS 84. Câu 69: Thiết bị nào được sử dụng để xuất dữ liệu GIS? Đáp án: May in. Câu 70: Số nhóm ứng dụng của GIS là bao nhiêu? Đáp án: 4. Câu 71: Một mạng lưới các đường dây dân điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây? Đáp án: Kiểu đường/Polyline. Câu 72: Để phân vùng m",
-    "answer": "<tr>.|Đáp án: Chồng lớp điểm. Câu 81: Đặc điểm của dữ liệu RASTER Đáp án: Phụ thuộc vào độ phân giải không gian. Câu 82: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ PHOTO MẠNH HÀO|",
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Công nghệ vệ tinh sử dụng những công nghệ nào sau đây?",
+    "answer": "**: `GPS và GIS`",
     "options": [],
     "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong các ví dụ dưới đây, đâu là chuyển đổi dữ liệu? Đáp án: Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập. Câu 68: Hiện nay Việt Nam đang sử dụng Ellipsoid nào? Đáp án: Ellipsoid WGS 84. Câu 69: Thiết bị nào được sử dụng để xuất dữ liệu GIS? Đáp án: May in. Câu 70: Số nhóm ứng dụng của GIS là bao nhiêu? Đáp án: 4. Câu 71: Một mạng lưới các đường dây dân điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây? Đáp án: Kiểu đường/Polyline. Câu 72: Để phân vùng m",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đâu ..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công nghệ vệ tinh sử dụng những công nghệ nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công nghệ vệ tinh sử dụng nhữn..."
   },
   {
     "id": 83,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?",
+    "answer": "**: `Phát triển nguồn nhân lực nông nghiệp`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Năng suất nông nghiệp theo các..."
+  },
+  {
+    "id": 84,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Số nhóm ứng dụng của GIS là bao nhiêu?",
+    "answer": "**: `4`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng của GIS là bao nhiêu?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Số nhóm ứng dụng của GIS là ba..."
+  },
+  {
+    "id": 85,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?",
+    "answer": "**: `Đúng`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ..."
+  },
+  {
+    "id": 86,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào tạo ra chữ gạch chân?",
+    "answer": "**: `<u>`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra chữ gạch chân?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra chữ gạch c..."
+  },
+  {
+    "id": 87,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?",
+    "answer": "**: `Chồng lớp điểm`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn muốn xác định khu vực ..."
+  },
+  {
+    "id": 88,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Đặc điểm của dữ liệu RASTER là gì?",
+    "answer": "**: `Phụ thuộc vào độ phân giải không gian`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặc điểm của dữ liệu RASTER là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đặc điểm của dữ liệu RASTER là..."
+  },
+  {
+    "id": 89,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?",
+    "answer": "**: `<tr>`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để tạo một dòng tr..."
+  },
+  {
+    "id": 90,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?",
+    "answer": "**: `Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Drop Shadow tạo hiệu..."
+  },
+  {
+    "id": 91,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?",
+    "answer": "**: `font-weight: bold`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính nào làm chữ trong t..."
+  },
+  {
+    "id": 92,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?",
+    "answer": "**: `4 bước`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi xem xét cách tốt nhất để p..."
+  },
+  {
+    "id": 93,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào menu Select / Save Selection để làm gì?",
+    "answer": "**: `Lưu vùng chọn đã chọn`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Save Selection để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Sav..."
+  },
+  {
+    "id": 94,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?",
+    "answer": "**: `Sharpen Tool`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ nào sau đây tạo độ sắc..."
+  },
+  {
+    "id": 95,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?",
+    "answer": "**: `Ellipsoid WGS 84`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Hiện nay Việt Nam đang sử dụng..."
+  },
+  {
+    "id": 96,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?",
+    "answer": "**: `Đúng`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ảnh chụp từ vệ tinh Landsat là..."
+  },
+  {
+    "id": 97,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.",
+    "answer": "**: `Rộng hơn`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
+  },
+  {
+    "id": 98,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?",
+    "answer": "**: `Ctrl + E`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết các layer với nhau..."
+  },
+  {
+    "id": 99,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?",
+    "answer": "**: `background-image`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập ảnh nề..."
+  },
+  {
+    "id": 100,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chọn đáp án đúng nhất: RML là viết tắt của từ nào?",
+    "answer": "**: `Reuters Market Light`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chọn đáp án đúng nhất: RML là viết tắt của từ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chọn đáp án đúng nhất: RML là ..."
+  },
+  {
+    "id": 101,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Với múi chiếu 3 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi?",
+    "answer": "**: `120 múi`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Với múi chiếu 3 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Với múi chiếu 3 độ thì bề mặt ..."
+  },
+  {
+    "id": 102,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?",
+    "answer": "**: `Thiết lập độ phân giải cho hình ảnh`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, tham số ..."
+  },
+  {
+    "id": 103,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Sharpen Tool dùng để làm gì?",
+    "answer": "**: `Tạo độ sắc nét cho vùng ảnh`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool dùng để l..."
+  },
+  {
+    "id": 104,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Thiết bị nào được sử dụng để xuất dữ liệu GIS?",
+    "answer": "**: `Máy in / Plotter`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x..."
+  },
+  {
+    "id": 105,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Số nhóm ứng dụng chính của GIS là bao nhiêu?",
+    "answer": "**: `4`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng chính của GIS là bao nhiêu?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Số nhóm ứng dụng chính của GIS..."
+  },
+  {
+    "id": 106,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
+    "answer": "**: `Kiểu đường (Polyline)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
+  },
+  {
+    "id": 107,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?",
+    "answer": "**: `Phân tích vùng đệm (Buffer)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản..."
+  },
+  {
+    "id": 108,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?",
+    "answer": "**: `Đúng`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Outer Glow tạo hiệu ..."
+  },
+  {
+    "id": 109,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trang Web là gì?",
+    "answer": "**: `Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trang Web là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trang Web là gì?..."
+  },
+  {
+    "id": 110,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ <input type=\"text\"> dùng để làm gì trong HTML?",
+    "answer": "**: `Tạo một ô text cho phép nhập văn bản 1 dòng`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\"> dùng để làm gì trong HTML?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\"> dùng đ..."
+  },
+  {
+    "id": 111,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?",
+    "answer": "**: `Elliptical Marquee Tool`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình trò..."
+  },
+  {
+    "id": 112,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?",
+    "answer": "**: `Quản trị viên nghiên cứu và nhà hoạch định chính sách`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
+  },
+  {
+    "id": 113,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?",
+    "answer": "**: `12 điểm`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mặc định số điểm mẫu được sử d..."
+  },
+  {
+    "id": 114,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?",
+    "answer": "**: `Bài toán tối ưu vị trí - phân bố (Location-Allocation)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Xác định nơi đặt trạm chuyển p..."
+  },
+  {
+    "id": 115,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?",
+    "answer": "**: `<td>`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ..."
+  },
+  {
+    "id": 116,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?",
+    "answer": "**: `Điểm bất kỳ trên hình ảnh`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Eyedropper Tool trong Photosho..."
+  },
+  {
+    "id": 117,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vai trò chính của nông nghiệp bao gồm những gì?",
+    "answer": "**: `Tất cả các ý trên`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Vai trò chính của nông nghiệp bao gồm những gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò chính của nông nghiệp ..."
+  },
+  {
+    "id": 118,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form, tạo một nút Submit hiển thị chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
+    "answer": "**: `<input type=\"submit\" value=\"Tìm kiếm\">`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m..."
+  },
+  {
+    "id": 119,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?",
+    "answer": "**: `Phân tích thống kê không gian`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Loại phân tích không gian nào ..."
+  },
+  {
+    "id": 120,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?",
+    "answer": "**: `Xây dựng phần mềm quản lý hạ tầng viễn thông`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ví dụ nào sau đây là ứng dụng ..."
+  },
+  {
+    "id": 121,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?",
+    "answer": "**: `Gạch nung / Đất sét`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các sản phẩm thời kỳ đầu của t..."
+  },
+  {
+    "id": 122,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Thao tác vào View / Screen Mode trong Photoshop để làm gì?",
+    "answer": "**: `Để chuyển qua các chế độ hiển thị màn hình khác nhau`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Screen Mode trong Photoshop để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào View / Screen Mod..."
+  },
+  {
+    "id": 123,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
+    "answer": "**: `display`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập kiểu h..."
+  },
+  {
+    "id": 124,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào View / Show / Grid để hiển thị cái gì?",
+    "answer": "**: `Hiển thị lưới ô vuông (Grid)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Show / Grid để hiển thị cái gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào View / Show / Gri..."
+  },
+  {
+    "id": 125,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Đâu là những thẻ dành cho việc tạo bảng trong HTML?",
+    "answer": "**: `<table>, <tr>, <td>`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đâu là những thẻ dành cho việc tạo bảng trong HTML?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là những thẻ dành cho việc..."
+  },
+  {
+    "id": 126,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?",
+    "answer": "**: `Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
+  },
+  {
+    "id": 127,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?",
+    "answer": "**: `Giảm n^2 lần`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi kích thước cạnh pixel của ..."
+  },
+  {
+    "id": 128,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào menu Select / Deselect để làm gì?",
+    "answer": "**: `Hủy vùng chọn`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselect để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des..."
+  },
+  {
+    "id": 129,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?",
+    "answer": "**: `Window / Tools`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để bật / tắt Tool Box trong Ph..."
+  },
+  {
+    "id": 130,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?",
+    "answer": "**: `Trong phần thẻ <head> của trang HTML`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đặt dòng liên kết với file CSS..."
+  },
+  {
+    "id": 131,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?",
+    "answer": "**: `Ctrl + D`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để hủy vùng chọn trong Photosh..."
+  },
+  {
+    "id": 132,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Mã màu đen trong Photoshop (HEX code) là gì?",
+    "answer": "**: `#000000`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mã màu đen trong Photoshop (HEX code) là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu đen trong Photoshop (HE..."
+  },
+  {
+    "id": 133,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?",
+    "answer": "**: `border-left-width`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập duy nh..."
+  },
+  {
+    "id": 134,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Menu nào để thao tác lưu tệp tin trong Photoshop?",
+    "answer": "**: `File`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Menu nào để thao tác lưu tệp tin trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tệp t..."
+  },
+  {
+    "id": 135,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ <input type=\"text\"> dùng để làm gì?",
+    "answer": "**: `Tạo một ô textbox cho phép nhập văn bản 1 dòng`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\"> dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\"> dùng đ..."
+  },
+  {
+    "id": 136,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?",
+    "answer": "**: `<td>`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ..."
+  },
+  {
+    "id": 137,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?",
+    "answer": "**: `font-family`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, đâu là thuộc tính đ..."
+  },
+  {
+    "id": 138,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào tạo ra 1 checkbox?",
+    "answer": "**: `<input type=\"checkbox\">`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra 1 checkbox?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra 1 checkbox..."
+  },
+  {
+    "id": 139,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?",
+    "answer": "**: `Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đâu ..."
+  },
+  {
+    "id": 140,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?",
+    "answer": "**: `Máy in / Máy vẽ (Plotter)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x..."
+  },
+  {
+    "id": 141,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?",
+    "answer": "**: `Kiểu đường (Polyline)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
+  },
+  {
+    "id": 142,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?",
+    "answer": "**: `Phân tích vùng đệm (Buffer)`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản..."
+  },
+  {
+    "id": 143,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?",
+    "answer": "**: `GIS và Viễn thám`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Danh sách công nghệ vệ tinh th..."
+  },
+  {
+    "id": 144,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?",
+    "answer": "**: `Tất cả các ý trên`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu thô đã thu thập sẽ vô ..."
+  },
+  {
+    "id": 145,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?",
+    "answer": "**: `Vệ tinh NOAA`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Vệ tinh nào sau đây được sử dụ..."
+  },
+  {
+    "id": 146,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?",
+    "answer": "**: `Đúng`",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ..."
+  },
+  {
+    "id": 147,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS, để thiết lập chiều rộng cho một phần tử ta dùng thuộc tính nào? → Đáp án đúng: width Câu 2: Nếu bạn cảm thấy tắt tất cả các tính năng phát hiện phối hợp Hà Nội, bạn có thể sử dụng tên vùng thuộc tính nào? → Đáp án đúng: Dòng (câu hỏi này hơi khó hiểu về ngữ nghĩa, nhưng theo ngữ cảnh trên màn hình, đây là lựa chọn được đánh dấu) Câu 3: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào? → Đáp án đúng: Tất cả đáp án trên Câu 4: Thẻ HTML <input type=\"button\"> ... dùng để làm gì? → Đáp án đúng: Tạo một nút lệnh Câu 5: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào? → Đáp án đúng: <STRONG>PHOTO MẠNH HÀO Câu 6: “GMS” viết tắt của cụm từ gì? → Đáp án đúng: Grams per Square Meter Câu 7: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào? → Đáp án đúng: NOAA Câu 8: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào? → Đáp án đúng: Tất cả đáp án trên đều sai. (Do các phương án còn lại không đúng hoàn toàn với công nghệ chính xác) Câu 9: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng? → Đáp án đúng: a:hover {color:red;} Câu 10: Tổ hợp phím tắt Shift + tab có tác dụng làm gì? → Đáp án đúng: An hiện tab trước đó Câu 11: WSN là gì? → Đáp án đúng: Mạng cảm biến không dây Câu 12: Mạng cảm biến không dây (WSN) là gì? → Đáp án đúng: Là các thiết bị được người nông dân sử dụng để thu thập hoạt động nông sản. Câu 13: Ngôn ngữ siêu văn bản được viết tắt là → Đáp án đúng: HTML Câu 14: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu → Đáp án đúng: Dấu chấm (.)",
@@ -1283,7 +1987,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập chiều ..."
   },
   {
-    "id": 84,
+    "id": 148,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Có bao nhiêu bài toán phân tích chồng lớp trong GIS? → Đáp án đúng: 2 Câu 16: Để ghép các đối tượng được lưu trong các layer khác nhau từ các file tài liệu khác nhau thì ta có thể: → Đáp án đúng: Cả hai đáp án đều đúng (Vì cả thao tác kéo layer trong Layer palette hoặc kéo layer từ cửa sổ hiển thị đều có thể thực hiện được) Câu 17: Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó → Đáp án đúng: Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar đều có tác dụng) Câu 18: Muốn thêm một lớp mới tức là các layer thành một layer ta dùng tổ hợp phím nào? Đáp án: Ctrl + Shift + E",
@@ -1294,7 +1998,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Có bao nhiêu bài toán phân tíc..."
   },
   {
-    "id": 85,
+    "id": 149,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Vẽ biểu đồ, cảnh báo chính xác cũng cấp một lượng thông tin cho nông dân dựa trên quy trình sản xuất. Vậy nó không thể sai lệch các câu nào dưới đây? Đáp án: Chuẩn dữ liệu Câu 20: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây? Đáp án: Dạng điểm Câu 21: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là: Đáp án: Inline Style, Internal Style Sheet, External Style Sheet, Browser default Câu 22: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào? → Đáp án đúng: Hai dấu gạch chéo (//) Câu 23: Việc thiết kế và thực hiện WSN đòi hỏi (những) tính năng quan trọng nào? → Đáp án đúng: Tất cả các đáp án trên đều đúng Câu 24: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì? → Đáp án đúng: Mối quan hệ không gian giữa các đối tượng Câu 25: Ứng dụng nào của CNTT và truyền thông giúp những người sản xuất nông có cơ hội có kiến thức, kỹ năng từ nghiên cứu nông nghiệp? → Đáp án đúng: Hệ thống elearning Câu 26: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp: → Đáp án đúng: <font face=\"Arial\"> Câu 27: WSN là viết tắt của? → Đáp án đúng: Wireless Sensor Network",
@@ -1305,7 +2009,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vẽ biểu đồ, cảnh báo chính xác..."
   },
   {
-    "id": 86,
+    "id": 150,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin này không được hiển thị lên trang web) được đặt trong: → Đáp án đúng: Cặp thẻ <head> Câu 29: Quản lí thủy lợi DOQ là 1 tính năng của? → Đáp án đúng: GIS Câu 30: Thao tác vào menu Select/Inverse → Đáp án đúng: Nghịch đảo vùng chọn Câu 31: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào? → Đáp án đúng: border-top-style Câu 32: Dòng nào tuân theo đúng cú pháp của CSS? → Đáp án đúng: body {color: black;} Câu 33: Thẻ <input type=\"text\"> dùng để làm gì?",
@@ -1316,7 +2020,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong cấu trúc một tài liệu HT..."
   },
   {
-    "id": 87,
+    "id": 151,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt có thể kết quả: → Đáp án đúng: Loại bỏ phần giao của hai vùng chọn Câu 42: ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và sản phẩm vì: → Đáp án đúng: Tất cả các phương án trên Câu 43: Điều nào dưới đây là một ví dụ về phân tích không gian? → Đáp án đúng: Tính toán bản đồ rủi ro thiên tai cho một vùng Câu 44: Muốn vẽ theo đường thẳng ngang, dọc, nghiêng góc 45 độ với Pen → Đáp án đúng: Nhấn giữ phím Shift Câu 45: Chức năng Gradient overlay tạo hiệu ứng gì cho lớp ảnh? → Đáp án đúng: Tạo hiệu ứng chuyển màu trên phần ảnh của lớp Câu 46: Ai (tổ chức nào) tạo ra Web standards? → Đáp án đúng: The World Wide Web ConsortiumPHOTO MẠNH HÀO Nếu cần giải nghĩa hay mở rộng gì thêm thì bạn cứ hỏi nhé! Câu 47: Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý? → Đáp án đúng: Bàn số hóa, máy quét Câu 48: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào? → Đáp án đúng: Hình vuông Câu 49: Với mỗi chiều dài vị trí bất kỳ mặt Trái Đất được chia thành bao nhiêu múi? → Đáp án đúng: 60 múi Câu 50: Điều nào sau đây đúng với phép chiếu Gauss-Kruger? → Đáp án đúng: Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang Câu 51: Các công nghệ tích hợp dữ liệu, các hệ thống rút trích dữ liệu và phần mềm mô hình hóa giúp cho chính phủ hoặc các tổ chức đã phát triển: → Đáp án đúng: Sử dụng công nghệ mới một cách linh hoạt hơn Câu 52: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là: → Đáp án đúng: FormBuilder Dưới đây là đáp án cho các câu hỏi hiển thị trên ảnh: Câu 53: Ứng dụng giúp thu thập dữ liệu kiến thức về nông thôn là: → Đáp án đúng: VERCON Câu 54: Mạng nào cho phép chia sẻ tệp tin? → Đáp án đúng: Layer",
@@ -1327,7 +2031,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trên hình ảnh đã có vùng chọn,..."
   },
   {
-    "id": 88,
+    "id": 152,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào? → Đáp án đúng: Magic wand tool Câu 56: Vai trò của ICT với các dịch vụ tư vấn và khuyến nông gồm: → Đáp án đúng: Cả ba đều đúng (Lý do: ICT hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn) Câu 57: Đặc điểm của mô hình DEM được biểu diễn thông qua các đường bình độ? → Đáp án đúng: Các điểm tọa độ có độ cao khác nhau cùng nằm trên một đường Nếu cần giải thêm phần nào, bạn gửi tiếp ảnh nhé! Câu 57: Đặc điểm của mô hình DEM được biểu diễn thông qua các đường bình độ? → Đáp án đúng: Các điểm trên lớp có độ cao khác nhau cùng nằm trên một đường Câu 58: Trong CSS, thuộc tính font-style là để:",
@@ -1338,7 +2042,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bộ chọn các đối tượng dạng màu..."
   },
   {
-    "id": 89,
+    "id": 153,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Làm thế nào thêm màu nền cho tất cả các phần tử <h1>? → Đáp án đúng: h1 { background-color: #FFFFFF } Câu 72: Công cụ Dodge tool dùng để làm gì? → Đáp án đúng: Tạo độ sáng nét cho vùng ảnh Câu 73: Trong những thông tin sau, thông tin nào không phải là thông tin của dữ liệu không gian? → Đáp án đúng: Hành động Câu 74: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý? → Đáp án đúng: Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD) Câu 75: Vì lý do nào dưới đây không phải là bài toán phân tích mạng lưới trong GIS? → Đáp án đúng: Truyền tuyến đường truyền (VRP) Câu 76: Trong truy vấn dữ liệu thuộc tính, có năm quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?",
@@ -1349,7 +2053,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Làm thế nào thêm màu nền cho t..."
   },
   {
-    "id": 90,
+    "id": 154,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân? → Đáp án đúng: Tất cả các phương án trên (Global positioning system, Geographical information systems, Wifi và SMS) Câu 80: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. → Đáp án đúng: Sai",
@@ -1360,7 +2064,18 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ nào có thể phổ biến kế..."
   },
   {
-    "id": 91,
+    "id": 155,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "📊 BÁO CÁO ĐỐI SOÁT ĐÁP ÁN FILE GỐC VS FORMAT MỚI",
+    "answer": "đúng... | `Đang cập nhật` | `A. Đang cập nhật` | 🟢 KHỚP 100% |",
+    "options": [],
+    "type": "short_answer",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: 📊 BÁO CÁO ĐỐI SOÁT ĐÁP ÁN FILE GỐC VS FORMAT MỚI",
+    "memory_hook": "💡 Ghi nhớ từ khóa: 📊 BÁO CÁO ĐỐI SOÁT ĐÁP ÁN FILE..."
+  },
+  {
+    "id": 156,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ĐỀ TIN HỌC LÝ THUYẾT MỚI (ĐÃ LÀM SẠCH VÀ CHUẨN HÓA)",
@@ -1371,7 +2086,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ĐỀ TIN HỌC LÝ THUYẾT MỚI (ĐÃ L..."
   },
   {
-    "id": 92,
+    "id": 157,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Lượng cacbon hữu cơ có trong đất phụ thuộc vào",
@@ -1387,7 +2102,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Lượng cacbon hữu cơ có trong đ..."
   },
   {
-    "id": 93,
+    "id": 158,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER",
@@ -1403,7 +2118,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Kiểu tệp nào sau đây không phả..."
   },
   {
-    "id": 94,
+    "id": 159,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Tổ hợp phím tắt Ctrl + N trong Photoshop dùng để làm gì?",
@@ -1419,7 +2134,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tổ hợp phím tắt Ctrl + N trong..."
   },
   {
-    "id": 95,
+    "id": 160,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Dodge Tool dùng để làm gì?",
@@ -1435,7 +2150,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Dodge Tool dùng để làm..."
   },
   {
-    "id": 96,
+    "id": 161,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để bật/tắt Tools Box ta chọn lệnh nào?",
@@ -1451,7 +2166,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để bật/tắt Tools Box ta chọn l..."
   },
   {
-    "id": 97,
+    "id": 162,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Mã màu #FFFFFF trong Photoshop là mã của màu gì?",
@@ -1467,7 +2182,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu #FFFFFF trong Photoshop..."
   },
   {
-    "id": 98,
+    "id": 163,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để xóa bỏ vùng ranh giới không cần thiết giữa các vùng liền kề có cùng tính chất, chúng ta sử dụng kỹ thuật phân tích nào?",
@@ -1483,7 +2198,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để xóa bỏ vùng ranh giới không..."
   },
   {
-    "id": 99,
+    "id": 164,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ nào?",
@@ -1499,7 +2214,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML để chèn âm thanh và..."
   },
   {
-    "id": 100,
+    "id": 165,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khi tạo file ảnh mới, để thiết lập độ phân giải cho hình ảnh ta thiết lập tham số nào?",
@@ -1515,7 +2230,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, để thiết..."
   },
   {
-    "id": 101,
+    "id": 166,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Menu nào để thao tác làm việc với các lớp ảnh (layer)?",
@@ -1531,7 +2246,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác làm việc ..."
   },
   {
-    "id": 102,
+    "id": 167,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh nào?",
@@ -1547,7 +2262,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT đang tích hợp vào các dịch..."
   },
   {
-    "id": 103,
+    "id": 168,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "URL bao gồm các thành phần được sắp xếp theo trật tự nào sau đây?",
@@ -1563,7 +2278,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: URL bao gồm các thành phần đượ..."
   },
   {
-    "id": 104,
+    "id": 169,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Bộ công cụ Marquee Tool có thể tạo vùng chọn theo những hình dạng nào?",
@@ -1579,23 +2294,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bộ công cụ Marquee Tool có thể..."
   },
   {
-    "id": 105,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Với múi chiếu 3 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi?",
-    "answer": "đúng**: `A. 120 múi`",
-    "options": [
-      "A. 120 múi",
-      "B. 30 múi",
-      "C. 90 múi",
-      "D. 60 múi"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Với múi chiếu 3 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Với múi chiếu 3 độ thì bề mặt ..."
-  },
-  {
-    "id": 106,
+    "id": 170,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Để tạo ra bản đồ đầu ra chứa một phần bản đồ gốc chúng ta sử dụng kỹ thuật phân tích liền kề nào?",
@@ -1611,23 +2310,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để tạo ra bản đồ đầu ra chứa m..."
   },
   {
-    "id": 107,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Các đường vĩ tuyến có đặc điểm gì?",
-    "answer": "đúng**: `C. Là các đường tròn theo hướng Đông Tây`",
-    "options": [
-      "A. Là các nửa đường tròn theo hướng Đông Tây",
-      "B. Là các đường tròn theo hướng Bắc Nam",
-      "C. Là các đường tròn theo hướng Đông Tây",
-      "D. Là các nửa đường tròn theo hướng Bắc Nam"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các đường vĩ tuyến có đặc điểm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các đường vĩ tuyến có đặc điểm..."
-  },
-  {
-    "id": 108,
+    "id": 171,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng Stroke tạo hiệu ứng gì cho lớp ảnh (layer)?",
@@ -1643,7 +2326,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Stroke tạo hiệu ứng ..."
   },
   {
-    "id": 109,
+    "id": 172,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nông nghiệp (hay canh tác) chính xác là gì?",
@@ -1659,7 +2342,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nông nghiệp (hay canh tác) chí..."
   },
   {
-    "id": 110,
+    "id": 173,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào?",
@@ -1675,7 +2358,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS được lưu giữ trong..."
   },
   {
-    "id": 111,
+    "id": 174,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Đâu là ví dụ về thu thập dữ liệu cho quá trình lập mô hình DEM?",
@@ -1691,7 +2374,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là ví dụ về thu thập dữ li..."
   },
   {
-    "id": 112,
+    "id": 175,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để phân tích số ca tử vong trong khu vực xảy ra dịch tả chúng ta sử dụng kỹ thuật phân tích chồng lớp nào?",
@@ -1707,7 +2390,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để phân tích số ca tử vong tro..."
   },
   {
-    "id": 113,
+    "id": 176,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
@@ -1723,7 +2406,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML để tô màu nền cho t..."
   },
   {
-    "id": 114,
+    "id": 177,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Thiết bị nào hỗ trợ cho việc nhập dữ liệu GIS?",
@@ -1739,23 +2422,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào hỗ trợ cho việc n..."
   },
   {
-    "id": 115,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Số nhóm ứng dụng của GIS là bao nhiêu?",
-    "answer": "đúng**: `A. 5 nhóm`",
-    "options": [
-      "A. 5 nhóm",
-      "B. 4 nhóm",
-      "C. 3 nhóm",
-      "D. 2 nhóm"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng của GIS là bao nhiêu?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Số nhóm ứng dụng của GIS là ba..."
-  },
-  {
-    "id": 116,
+    "id": 178,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Move Tool trong Photoshop có tác dụng gì?",
@@ -1771,7 +2438,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Move Tool trong Photos..."
   },
   {
-    "id": 117,
+    "id": 179,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Phân tích dữ liệu GIS là gì?",
@@ -1787,7 +2454,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Phân tích dữ liệu GIS là gì?..."
   },
   {
-    "id": 118,
+    "id": 180,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML phát biểu nào sau đây là sai?",
@@ -1803,7 +2470,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML phát biểu nào sau đ..."
   },
   {
-    "id": 119,
+    "id": 181,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mạng lưới các thủ đô của các quốc gia trên thế giới biểu diễn như thế nào trong GIS?",
@@ -1819,7 +2486,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng lưới các thủ đô của các q..."
   },
   {
-    "id": 120,
+    "id": 182,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các công cụ giúp người dùng nhận được các thông tin sau phân tích bao gồm",
@@ -1835,7 +2502,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các công cụ giúp người dùng nh..."
   },
   {
-    "id": 121,
+    "id": 183,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "SQL là gì?",
@@ -1851,7 +2518,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: SQL là gì?..."
   },
   {
-    "id": 122,
+    "id": 184,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chỉ ra đâu không phải là một lý do để ứng dụng công nghệ thông tin trong nông nghiệp?",
@@ -1867,7 +2534,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chỉ ra đâu không phải là một l..."
   },
   {
-    "id": 123,
+    "id": 185,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để định dạng chữ in nghiêng cho văn bản ta dùng thuộc tính nào?",
@@ -1883,7 +2550,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để định dạng chữ in ..."
   },
   {
-    "id": 124,
+    "id": 186,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Bản đồ mô tả các loại hình sử dụng đất của Việt Nam được biểu diễn dưới dạng nào trong GIS?",
@@ -1899,7 +2566,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bản đồ mô tả các loại hình sử ..."
   },
   {
-    "id": 125,
+    "id": 187,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ý nghĩa của việc quản lý dinh dưỡng tối ưu là gì?",
@@ -1915,7 +2582,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ý nghĩa của việc quản lý dinh ..."
   },
   {
-    "id": 126,
+    "id": 188,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để thiết lập màu sắc của cả 4 đường biên cho một thành phần trong một khai báo ta dùng thuộc tính nào?",
@@ -1931,7 +2598,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để thiết lập màu sắc..."
   },
   {
-    "id": 127,
+    "id": 189,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "WSN là viết tắt của cụm từ nào?",
@@ -1947,7 +2614,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: WSN là viết tắt của cụm từ nào..."
   },
   {
-    "id": 128,
+    "id": 190,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Đâu là cách viết đúng của một địa chỉ URL?",
@@ -1963,7 +2630,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là cách viết đúng của một ..."
   },
   {
-    "id": 129,
+    "id": 191,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chương trình được sử dụng để truy cập vào các trang Web gọi là gì?",
@@ -1979,7 +2646,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chương trình được sử dụng để t..."
   },
   {
-    "id": 130,
+    "id": 192,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Quản lý thủy lợi là một tính năng của hệ thống nào?",
@@ -1995,7 +2662,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Quản lý thủy lợi là một tính n..."
   },
   {
-    "id": 131,
+    "id": 193,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "WSN là gì?",
@@ -2011,7 +2678,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: WSN là gì?..."
   },
   {
-    "id": 132,
+    "id": 194,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Mặt nào được coi là mặt xấp xỉ tốt nhất dạng hình học thực của Trái Đất?",
@@ -2027,7 +2694,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mặt nào được coi là mặt xấp xỉ..."
   },
   {
-    "id": 133,
+    "id": 195,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Mã màu RGB(0,0,0) là mã màu của màu gì?",
@@ -2043,23 +2710,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu RGB(0,0,0) là mã màu củ..."
   },
   {
-    "id": 134,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thao tác vào View / Show / Grid để hiển thị cái gì?",
-    "answer": "đúng**: `D. Hiện lưới (Grid)`",
-    "options": [
-      "A. Hiện thanh công cụ",
-      "B. Hiện thanh thước",
-      "C. Hiện bảng màu",
-      "D. Hiện lưới (Grid)"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Show / Grid để hiển thị cái gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào View / Show / Gri..."
-  },
-  {
-    "id": 135,
+    "id": 196,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML thuộc tính nào của thẻ đoạn văn cho phép căn lề cho một đoạn văn bản?",
@@ -2075,7 +2726,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML thuộc tính nào của ..."
   },
   {
-    "id": 136,
+    "id": 197,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để ẩn hoặc hiện thanh công cụ trong Photoshop ta làm cách nào?",
@@ -2091,7 +2742,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để ẩn hoặc hiện thanh công cụ ..."
   },
   {
-    "id": 137,
+    "id": 198,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng thông qua kênh nào?",
@@ -2107,7 +2758,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT rất quan trọng trong việc ..."
   },
   {
-    "id": 138,
+    "id": 199,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "HTML có mấy kiểu danh sách liệt kê?",
@@ -2123,7 +2774,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: HTML có mấy kiểu danh sách liệ..."
   },
   {
-    "id": 139,
+    "id": 200,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Burn Tool trong Photoshop dùng để làm gì?",
@@ -2139,7 +2790,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Burn Tool trong Photos..."
   },
   {
-    "id": 140,
+    "id": 201,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mạng lưới các con sông ở Việt Nam được biểu diễn như thế nào trong GIS?",
@@ -2155,7 +2806,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng lưới các con sông ở Việt ..."
   },
   {
-    "id": 141,
+    "id": 202,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công nghệ cảm biến nitơ được sử dụng để làm gì?",
@@ -2171,23 +2822,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công nghệ cảm biến nitơ được s..."
   },
   {
-    "id": 142,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
-    "answer": "đúng**: `D. display`",
-    "options": [
-      "A. position",
-      "B. block",
-      "C. style",
-      "D. display"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để thiết lập kiểu hi..."
-  },
-  {
-    "id": 143,
+    "id": 203,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu?",
@@ -2203,7 +2838,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các nhà nghiên cứu sử dụng ICT..."
   },
   {
-    "id": 144,
+    "id": 204,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Menu nào để thao tác lưu tập tin trong Photoshop?",
@@ -2219,7 +2854,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tập t..."
   },
   {
-    "id": 145,
+    "id": 205,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong nông nghiệp / công nghiệp?",
@@ -2235,7 +2870,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dịch vụ nào KHÔNG THỂ là ứng d..."
   },
   {
-    "id": 146,
+    "id": 206,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Khi truy vấn dữ liệu từ thuộc tính trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian tương ứng. Phát biểu này Đúng hay Sai?",
@@ -2249,7 +2884,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ thuộc ..."
   },
   {
-    "id": 147,
+    "id": 207,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chế độ hiển thị màn hình Full Screen là chế độ hiển thị như thế nào?",
@@ -2265,7 +2900,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chế độ hiển thị màn hình Full ..."
   },
   {
-    "id": 148,
+    "id": 208,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để thiết lập chiều rộng cho một phần tử ta dùng thuộc tính nào?",
@@ -2281,7 +2916,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để thiết lập chiều r..."
   },
   {
-    "id": 149,
+    "id": 209,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công cụ Brightness and Contrast dùng để làm gì?",
@@ -2297,7 +2932,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Brightness and Contras..."
   },
   {
-    "id": 150,
+    "id": 210,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Địa chỉ https://vnua.edu.vn được gọi là gì?",
@@ -2313,7 +2948,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Địa chỉ https://vnua.edu.vn đư..."
   },
   {
-    "id": 151,
+    "id": 211,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
@@ -2329,7 +2964,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML để tô màu đường viề..."
   },
   {
-    "id": 152,
+    "id": 212,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "TIN NÔNG NGHIỆP (Đáp án)",
@@ -2340,7 +2975,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: TIN NÔNG NGHIỆP (Đáp án)..."
   },
   {
-    "id": 153,
+    "id": 213,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng của ICT cho nông nghiệp",
@@ -2356,7 +2991,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dịch vụ nào KHÔNG THỂ là ứng d..."
   },
   {
-    "id": 154,
+    "id": 214,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nhiệm vụ của các quốc gia để khuyến khích CNTT ứng dụng trong nông nghiệp là gì?",
@@ -2372,7 +3007,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nhiệm vụ của các quốc gia để k..."
   },
   {
-    "id": 155,
+    "id": 215,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chỉ ra đâu không phải là 1 lý do để ứng dụng công nghệ thông tin trong nông nghiệp =>>> Tập trung hóa thông",
@@ -2383,7 +3018,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chỉ ra đâu không phải là 1 lý ..."
   },
   {
-    "id": 156,
+    "id": 216,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Hiện tại, thiết bị nào thích hợp nhất cho nông dân ở các nước đang phát triển sử dụng trong việc tiếp nhận các thông tin, tiến bộ kỹ thuật, công nghệ ứng dụng trong nông nghiệp",
@@ -2399,7 +3034,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hiện tại, thiết bị nào thích h..."
   },
   {
-    "id": 157,
+    "id": 217,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thuật ngữ nào thuộc sự tiến bộ trong lưu trữ và trao đổi dữ liệu",
@@ -2415,7 +3050,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thuật ngữ nào thuộc sự tiến bộ..."
   },
   {
-    "id": 158,
+    "id": 218,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Ứng dụng nào của CNTT và truyền thông giúp những người sản xuất nhỏ tăng cơ hội có kiến thức, kỹ năng từ nghiên cứu nông nghiệp?",
@@ -2431,7 +3066,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng nào của CNTT và truyề..."
   },
   {
-    "id": 159,
+    "id": 219,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của nông nghiệp",
@@ -2447,7 +3082,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của nông nghiệp..."
   },
   {
-    "id": 160,
+    "id": 220,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các yếu tố góp phần làm giảm năng suất trong nông nghiệp là:",
@@ -2463,7 +3098,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các yếu tố góp phần làm giảm n..."
   },
   {
-    "id": 161,
+    "id": 221,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thách thức đối với vấn đề an ninh lương thực là:",
@@ -2479,7 +3114,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thách thức đối với vấn đề an n..."
   },
   {
-    "id": 162,
+    "id": 222,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là:",
@@ -2495,7 +3130,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các chiến lược để tăng năng su..."
   },
   {
-    "id": 163,
+    "id": 223,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Ở cấp quốc gia hoặc khu vực các mô hình được tạo ra từ bản đồ đất kỹ thuật số có thể được sử dụng để:",
@@ -2511,7 +3146,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ở cấp quốc gia hoặc khu vực cá..."
   },
   {
-    "id": 164,
+    "id": 224,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công nghệ cảm biến nitơ được sử dụng để:",
@@ -2527,7 +3162,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công nghệ cảm biến nitơ được s..."
   },
   {
-    "id": 165,
+    "id": 225,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Quản lý nitơ thành công có ý nghĩa ntn?",
@@ -2543,7 +3178,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Quản lý nitơ thành công có ý n..."
   },
   {
-    "id": 166,
+    "id": 226,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ý nghĩa của việc quản lý dinh dưỡng tối ưu là:",
@@ -2559,7 +3194,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ý nghĩa của việc quản lý dinh ..."
   },
   {
-    "id": 167,
+    "id": 227,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Hàm lượng cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng?",
@@ -2575,7 +3210,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hàm lượng cacbon hữu cơ trong ..."
   },
   {
-    "id": 168,
+    "id": 228,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Canh tác chính xác cung cấp những thông tin gì giúp người nông dân đưa ra quyết định quản lý và sản xuất phù hợp",
@@ -2591,7 +3226,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Canh tác chính xác cung cấp nh..."
   },
   {
-    "id": 169,
+    "id": 229,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Canh tác chính xác có thể được thực hiện",
@@ -2607,7 +3242,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Canh tác chính xác có thể được..."
   },
   {
-    "id": 170,
+    "id": 230,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Mạng cảm biến không dây (WSN) có thể được ứng dụng vào đâu?",
@@ -2623,7 +3258,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng cảm biến không dây (WSN) ..."
   },
   {
-    "id": 171,
+    "id": 231,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Việc thiết kế và thực hiện WSN đòi hỏi những tính năng quan trọng nào?",
@@ -2638,7 +3273,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Việc thiết kế và thực hiện WSN..."
   },
   {
-    "id": 172,
+    "id": 232,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Điền vào chỗ trống: hệ thống định vị toàn cầu ( GPS), radio, điện thoại di động, bản đồ đất kỹ thuật số và các loại ICT khác cung cấp cho …. Thông tin để sử dụng công nghệ sinh lý một cách thích hợp.",
@@ -2654,7 +3289,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: hệ thống đ..."
   },
   {
-    "id": 173,
+    "id": 233,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các công nghệ khai thác dữ liệu, các hệ thống hỗ trợ quyết định và phần mềm mô hình hóa giúp cho chính phủ hoặc các đối tác phát triển",
@@ -2670,7 +3305,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các công nghệ khai thác dữ liệ..."
   },
   {
-    "id": 174,
+    "id": 234,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công cụ thu thập dữ liệu nông nghiệp là:",
@@ -2686,7 +3321,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ thu thập dữ liệu nông ..."
   },
   {
-    "id": 175,
+    "id": 235,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công cụ phân tích dữ liệu là:",
@@ -2700,7 +3335,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ phân tích dữ liệu là:..."
   },
   {
-    "id": 176,
+    "id": 236,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nghiên cứu nông nghiệp là 1 hoạt động quan trọng để:",
@@ -2716,7 +3351,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nghiên cứu nông nghiệp là 1 ho..."
   },
   {
-    "id": 177,
+    "id": 237,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của ICT với nghiên cứu nông nghiệp?",
@@ -2732,7 +3367,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của ICT với nghiên cứu..."
   },
   {
-    "id": 178,
+    "id": 238,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với",
@@ -2748,7 +3383,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
   },
   {
-    "id": 179,
+    "id": 239,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Điền vào chỗ trống: &hellip, &hellip, đã làm cho quá trình nghiên cứu nông nghiệp và các mối quan hệ đối tác được hình thành, duy trì và hướng tới các mục tiêu phát",
@@ -2759,7 +3394,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: &hellip, &..."
   },
   {
-    "id": 180,
+    "id": 240,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thay vì thực hiện thu thập dữ liệu thu thập bằng tay hoặc khảo sát trên giấy, các nhà nghiên cứu có thể thu thập dữ liệu thông qua:",
@@ -2773,7 +3408,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thay vì thực hiện thu thập dữ ..."
   },
   {
-    "id": 181,
+    "id": 241,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: Ngoài việc thu thập dữ liệu chính, các nhà nghiên cứu thường dựa vào….để hoàn thành các phân tích của họ",
@@ -2789,7 +3424,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Ngoài việc..."
   },
   {
-    "id": 182,
+    "id": 242,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: Công nghệ….khiến việc lưu trữ và chia sẻ dữ liệu và thông tin trở nên ít tốn kém hơn",
@@ -2805,7 +3440,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Công nghệ…..."
   },
   {
-    "id": 183,
+    "id": 243,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là:",
@@ -2821,7 +3456,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một trong những khoản đầu tư h..."
   },
   {
-    "id": 184,
+    "id": 244,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chức năng của các công nghệ và thiết bị ICT trong dịch vụ tư vấn nông thôn là:",
@@ -2837,7 +3472,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng của các công nghệ và..."
   },
   {
-    "id": 185,
+    "id": 245,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các dịch vụ tư vấn nông thôn truyền thống thường được thực hiện thông qua:",
@@ -2853,7 +3488,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các dịch vụ tư vấn nông thôn t..."
   },
   {
-    "id": 186,
+    "id": 246,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT đang tích hợp các dịch vụ tư vấn nông thông qua các kênh:",
@@ -2869,7 +3504,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT đang tích hợp các dịch vụ ..."
   },
   {
-    "id": 187,
+    "id": 247,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Vai trò của các ICT với các dịch vụ tư vấn và khuyến nông gồm:",
@@ -2885,7 +3520,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của các ICT với các dị..."
   },
   {
-    "id": 188,
+    "id": 248,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chọn phát biểu đúng :",
@@ -2901,7 +3536,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chọn phát biểu đúng :..."
   },
   {
-    "id": 189,
+    "id": 249,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thế khai thác phạm vi chuyên môn …và cung cấp lời khuyên….",
@@ -2917,7 +3552,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
   },
   {
-    "id": 190,
+    "id": 250,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "VERCON là gì?",
@@ -2933,7 +3568,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: VERCON là gì?..."
   },
   {
-    "id": 191,
+    "id": 251,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Tăng năng suất nông nghiệp théo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư liên tục vào…",
@@ -2949,7 +3584,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tăng năng suất nông nghiệp thé..."
   },
   {
-    "id": 192,
+    "id": 252,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ưu điểm của học tập điện tử (e-learning) là:",
@@ -2965,7 +3600,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ưu điểm của học tập điện tử (e..."
   },
   {
-    "id": 193,
+    "id": 253,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Sao chép một layer ta dùng tổ hợp phím tắt nào =>> Ctrl J.",
@@ -2976,7 +3611,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Sao chép một layer ta dùng tổ ..."
   },
   {
-    "id": 194,
+    "id": 254,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Đường lưới trong Photoshop & Portable có màu: ===> xanh lơ",
@@ -2987,7 +3622,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đường lưới trong Photoshop & P..."
   },
   {
-    "id": 195,
+    "id": 255,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Làm sao để mỗi từ trong 1 dòng đều viết hoa ở đầu từ ===> text-transform: uppercase.",
@@ -2998,7 +3633,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Làm sao để mỗi từ trong 1 dòng..."
   },
   {
-    "id": 196,
+    "id": 256,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để quay lại một số bước trước đó đã thực hiện ta cần sử dụng ===> ctrl Z",
@@ -3009,7 +3644,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để quay lại một số bước trước ..."
   },
   {
-    "id": 197,
+    "id": 257,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trang Web (Web page) là gì? ===> tất cả đều đúng.",
@@ -3020,7 +3655,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trang Web (Web page) là gì? ==..."
   },
   {
-    "id": 198,
+    "id": 258,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ĐỀ TIN LÝ THUYẾT MỚI",
@@ -3031,7 +3666,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ĐỀ TIN LÝ THUYẾT MỚI..."
   },
   {
-    "id": 199,
+    "id": 259,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Tổ hợp phím tắt ctrl+n trong Photoshop dùng để làm gì?",
@@ -3042,7 +3677,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tổ hợp phím tắt ctrl+n trong P..."
   },
   {
-    "id": 200,
+    "id": 260,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Mạng cầu bến không dây WSN là gì?",
@@ -3053,7 +3688,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng cầu bến không dây WSN là ..."
   },
   {
-    "id": 201,
+    "id": 261,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công Cụ dodge took dùng để làm gì?",
@@ -3064,7 +3699,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công Cụ dodge took dùng để làm..."
   },
   {
-    "id": 202,
+    "id": 262,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách A Tăng nguồn nhân lực cho sản xuất nông nghiệp B tăng diện tích đất cho sản xuất nông nghiệp C Liên kết công nghệ cho năng suất nông nghiệp với nghệ thông tin và truyền thông (ICT) D Xóa bỏ dần các hình thức hộ gia đình và thay vào đó là các trang trại tập trung Câu 13:Mã máu #FFFFFF là mã của màu gì? trong photoshop là:",
@@ -3075,7 +3710,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: các đối tác phát triển và chín..."
   },
   {
-    "id": 203,
+    "id": 263,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để xóa bỏ vùng ranh giới không cần thiết giữa các vùng liên kề có cùng tính chất, chúng ta sử dụng kĩ thuật phân tích nào? ( A hoặc C- Các em cùng tìm hiểu rồi báo lại anh đáp án nha)",
@@ -3086,7 +3721,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để xóa bỏ vùng ranh giới không..."
   },
   {
-    "id": 204,
+    "id": 264,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight",
@@ -3097,7 +3732,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, để thiết..."
   },
   {
-    "id": 205,
+    "id": 265,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Menu nào để thao tác với các lớp ảnh",
@@ -3108,7 +3743,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác với các l..."
   },
   {
-    "id": 206,
+    "id": 266,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "bộ công cụ marquee tool có thể tạo vùng chọn theo:",
@@ -3119,7 +3754,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: bộ công cụ marquee tool có thể..."
   },
   {
-    "id": 207,
+    "id": 267,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Với múi chiều 3 độ thì bề mặt trái đất được chia thành bao nhiêu múi ( tìm hiểu thêm cho anh- k chắc chắn)",
@@ -3130,7 +3765,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Với múi chiều 3 độ thì bề mặt ..."
   },
   {
-    "id": 208,
+    "id": 268,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "nông nghiệp (haycanh tác) chính xác là gì",
@@ -3141,7 +3776,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: nông nghiệp (haycanh tác) chín..."
   },
   {
-    "id": 209,
+    "id": 269,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "chúc năng Inner shadow để tạo hiệu ứng gì cho lớp ảnh",
@@ -3152,7 +3787,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: chúc năng Inner shadow để tạo ..."
   },
   {
-    "id": 210,
+    "id": 270,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "trong HTML Để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bản ta dùng thuộc tính",
@@ -3163,7 +3798,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: trong HTML Để tô màu nền cho t..."
   },
   {
-    "id": 211,
+    "id": 271,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng, thông qua",
@@ -3178,7 +3813,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT rất quan trọng trong việc ..."
   },
   {
-    "id": 212,
+    "id": 272,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "HTLM có mấy kiểu danh sách liệt kê",
@@ -3194,7 +3829,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: HTLM có mấy kiểu danh sách liệ..."
   },
   {
-    "id": 213,
+    "id": 273,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Burn tool dùng để làm gì?",
@@ -3205,7 +3840,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Burn tool dùng để làm ..."
   },
   {
-    "id": 214,
+    "id": 274,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
@@ -3216,7 +3851,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS,để thiết lập kiểu hi..."
   },
   {
-    "id": 215,
+    "id": 275,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Menu nào để thao tác lưu tập tin",
@@ -3232,7 +3867,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tập t..."
   },
   {
-    "id": 216,
+    "id": 276,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
@@ -3248,7 +3883,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dịch vụ nào KHÔNG THỂ là ứng d..."
   },
   {
-    "id": 217,
+    "id": 277,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian",
@@ -3259,7 +3894,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ không ..."
   },
   {
-    "id": 218,
+    "id": 278,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
@@ -3275,7 +3910,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chế độ hiển thị màn hình full ..."
   },
   {
-    "id": 219,
+    "id": 279,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "<u>[https://vnua.edu.vn](https://vnua.edu.vn)</u> được gọi là",
@@ -3289,7 +3924,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: <u>[https://vnua.edu.vn](https..."
   },
   {
-    "id": 220,
+    "id": 280,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML,để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính",
@@ -3305,7 +3940,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML,để tô màu đường viề..."
   },
   {
-    "id": 221,
+    "id": 281,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Định dạng file chuẩn của photoshop là** PSD **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu** → Text –Transform:Uppercase",
@@ -3316,7 +3951,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Định dạng file chuẩn của photo..."
   },
   {
-    "id": 222,
+    "id": 282,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Một số ứng dụng ICT hiện đại nhất trong phân tích dữ liệu là:mô hình hóa, mô phỏng, trực quan hóa và điện toán đám mây",
@@ -3327,7 +3962,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một số ứng dụng ICT hiện đại n..."
   },
   {
-    "id": 223,
+    "id": 283,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chọn phát biểu đúng: ICT giúp huy động và xây dựng tài liệu kiến thức bản địa",
@@ -3338,7 +3973,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chọn phát biểu đúng: ICT giúp ..."
   },
   {
-    "id": 224,
+    "id": 284,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để trình bày một đoạn văn bản trong tài liệu HTML ta dùng thẻ: <P>",
@@ -3349,7 +3984,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để trình bày một đoạn văn bản ..."
   },
   {
-    "id": 225,
+    "id": 285,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là: lựa chọn cây trồng cho sản phẩm có giá trị dinh dưỡng cao",
@@ -3360,7 +3995,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các chiến lược để tăng năng su..."
   },
   {
-    "id": 226,
+    "id": 286,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để tạo các sản phẩm dành cho in ấn, người ta thường lựa chọn chế độ màu: CMYK",
@@ -3371,7 +4006,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để tạo các sản phẩm dành cho i..."
   },
   {
-    "id": 227,
+    "id": 287,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để liên kết các layer ta dùng tổ hợp phím nào: Ctr+E",
@@ -3382,7 +4017,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết các layer ta dùng ..."
   },
   {
-    "id": 228,
+    "id": 288,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Tag nào dùng để chèn 1 hình vào wed: <img src= “image.gif” >",
@@ -3393,7 +4028,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tag nào dùng để chèn 1 hình và..."
   },
   {
-    "id": 229,
+    "id": 289,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Phím tắt nào được gắn đúng tên chức năng của nó: phím C: cắt ảnh",
@@ -3404,7 +4039,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Phím tắt nào được gắn đúng tên..."
   },
   {
-    "id": 230,
+    "id": 290,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thuộc tính nào đ",
@@ -3415,7 +4050,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính nào đ..."
   },
   {
-    "id": 231,
+    "id": 291,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "RoadType là một trường thuộc tính có ba giá trị là: collector, arterial, freeway. Vậy cột RoadType là chứa dữ liệu kiểu chữ: Đúng hay sai ?????",
@@ -3426,7 +4061,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: RoadType là một trường thuộc t..."
   },
   {
-    "id": 232,
+    "id": 292,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mô hình DEM biểu diễn raster của 1 khu vực trong đó mỗi ô lưới chứa 1 giá trị về độ cao: Đúng",
@@ -3437,7 +4072,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mô hình DEM biểu diễn raster c..."
   },
   {
-    "id": 233,
+    "id": 293,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Phân tích các ngôi nhà nằm trong vùng có nguy cơ ngập lụt là một bài toán về: Phân tích chồng xếp",
@@ -3448,7 +4083,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Phân tích các ngôi nhà nằm tro..."
   },
   {
-    "id": 234,
+    "id": 294,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "2 hệ màu thường được sử dụng khi thiết kế đồ họa là RGB và CMYK. Điều nào sau đây là sai khi nói về 2 chế độ màu này.:RGB và CMYK đều sử dụng 3 kênh màu",
@@ -3459,7 +4094,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: 2 hệ màu thường được sử dụng k..."
   },
   {
-    "id": 235,
+    "id": 295,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các yếu tố góp phần làm giảm năng suất trong nông nghiệp là:sự xâm nhập",
@@ -3470,7 +4105,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các yếu tố góp phần làm giảm n..."
   },
   {
-    "id": 236,
+    "id": 296,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Linear Gradient để tô màu theo dạng: Màu biến thiên từ điểm đầu tới điểm cuối của hình ảnh",
@@ -3481,7 +4116,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Linear Gradient để tô màu theo..."
   },
   {
-    "id": 237,
+    "id": 297,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML, nếu ta không thiết lập thuộc tính target của thẻ tạo liên kết trang thì khi người dùng nhấn chuột vào đường link sẽ có: Trang wed mới xuất hiện vào chính cửa sổ hiện hành",
@@ -3492,7 +4127,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, nếu ta không thiết..."
   },
   {
-    "id": 238,
+    "id": 298,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Phát biểu nào sau đây là sai để đổ màu cho vùng chọn: Image/Dulipcate",
@@ -3503,7 +4138,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Phát biểu nào sau đây là sai đ..."
   },
   {
-    "id": 239,
+    "id": 299,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Một ảnh chứa càng nhiều pixel thì: Chất lượng ảnh càng cao",
@@ -3514,7 +4149,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một ảnh chứa càng nhiều pixel ..."
   },
   {
-    "id": 240,
+    "id": 300,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS, để thiết lập lề cho mô hình hộp ta dùng thuộc tính:Margin",
@@ -3525,7 +4160,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập lề cho..."
   },
   {
-    "id": 241,
+    "id": 301,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư liên tục vào: phát triển nguồn nhân lực trong nông nghiệp",
@@ -3536,7 +4171,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tăng năng suất nông nghiệp the..."
   },
   {
-    "id": 242,
+    "id": 302,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Healing tool đc sử dụng để: **Đ/A: XOÁ/ CHE KHUYẾT ĐIỂM** Câu 7: Mạng cảm biến không dây ( WSN ) có thể được ứng dụng vào đâu ? **Đ/A: - quản lí thiên tai và đánh giá môi trường** -**Phát hiện hoạt động của núi lửa** -**Kiểm tra chất lượng và canh tác chính xác.** Câu 8: Trực quan hoá là một trong các chức năng của GIS. Trực quan hoá nghĩa là gì? **Đ/A: nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy đc** **mối quan hệ giữa chúng.** Câu 9: Một số ứng dụng ICT hiện đại nhất trong phân tích dự liệu là: **Đ/A: Mô hình hoá, mô phỏng, trực quan hoá và điện toán đám mây.** Câu 10: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới: **Đ/A: IN ẤN** Câu 11: Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt sẽ cho kết quả: **Đ/A: Trừ hai vùng chọn**",
@@ -3547,7 +4182,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Healing tool đc sử dụng để: **..."
   },
   {
-    "id": 243,
+    "id": 303,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Loại CSS nào không có tính kế thừa ( tức là phải khai báo lại thông tin định dạng cho từng thẻ HTML) **Đ/A: - inline style** -**External style sheet** -**Internal style sheet** Câu 13: Công cụ thu thập dữ liệu nông nghiệp là: **Đ/A: geographical information systems (GIS) và gobal positioning system** **(GPS)** Câu 14: Ý nghĩa của việc quản lý dinh dưỡng tối ưu là: **Đ/A: - tăng năng suất, cải thiện sức khoẻ đất** -**Làm giảm chi phí đầu tư vào phân bón** -**Hạn chế sản xuất sinh khối cây trồng và làm giảm hàm lg carbon**",
@@ -3558,7 +4193,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Loại CSS nào không có tính kế ..."
   },
   {
-    "id": 244,
+    "id": 304,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điều phát biểu nào sau đây là sai:",
@@ -3574,7 +4209,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điều phát biểu nào sau đây là ..."
   },
   {
-    "id": 245,
+    "id": 305,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của nông nghiệp **Đ/A: - cung cấp nguồn lương thực** -**Nôg nghiệp là một lĩnh vực cung cấp cho vc làm cho phần...nông** **thôn** -**Nông nghiệp là một lĩnh vực quan trọng cho sự tăng trg bền vững** **của các nước đang pt, đặc biệt là các nc nông nghiệp như ở các nc cận Sahara Châu phi**",
@@ -3585,7 +4220,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của nông nghiệp **Đ/A:..."
   },
   {
-    "id": 246,
+    "id": 306,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khi bạn thực hiện một truy vấn không gian, cần phải chỉ rõ các đối tg cần tìm kiếm và lớp chứa các đối tg có liên quan và ? **Đ/A: mối quan hệ không gian mà bạn muốn ptich**",
@@ -3596,7 +4231,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi bạn thực hiện một truy vấn..."
   },
   {
-    "id": 247,
+    "id": 307,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Thuật ngữ nào dưới đây được sd khi ước tính giá trị chưa biết trên bề mặt từ các giá trị mẫu đã biết? **Đ/A: ước lg không gian** Câu 24: Mặc định số mũ được sử dụng trog pp IDW để tính trọng số các điểm mẫu là? **Đ/A: 2** Câu 25: Công cụ Lasso tool là: **Đ/A: công cụ tạo vùng chọn tự do** Câu 26: Việc sử dụng các phần mềm hỗ trợ thiết kế đồ hoạ trên máy tính giúp cho: **Đ/A: - giảm chi phí khi sản xuất sản phẩm** -**Các nhà nghệ thuật dễ dàng thay đổi những hiệu ứng độc đáo trên** **sp** -**Dễ dàng chỉnh sửa tác phẩm hơn khi dùng thủ công** Câu 27: Công cụ Brush là công cụ: **Đ/A: là công cụ tô vẽ bằng màu foreground** Câu 28: Một mạng lưới các đường dây dẫn điện có thể được biểu hiện dưới dạng hình học vector nào dưới đây: **Đ/A: KIỂU ĐƯỜNG/POLYLINE**",
@@ -3607,7 +4242,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thuật ngữ nào dưới đây được sd..."
   },
   {
-    "id": 248,
+    "id": 308,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML, để khai báo một danh sách do người dùng tự định nghĩa ta dùng thẻ: **Đ/A: <UL>** Câu 30: Thẻ <input type=”button”…> dùng để làm gì? **Đ/A: tạo một nút lệnh lên trên form** Câu 31: Phòng cứu hoả thành phố đang xác định nơi đặt trạm cứu hoả mới để tăng cường cho 2 trạm đã có sẵn. Một nhân tố có thể không ảnh hưởng tới quy mô của trạm mới đó là? **Đ/A: số lg các họng nc cứu hoả** Câu 32: Phát biểu nào sau đây sai đê đổ màu cho vùng chọn **Đ/A: image/Dulipcate** Câu 33: CSS dùng đ",
@@ -3618,7 +4253,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để khai báo một da..."
   },
   {
-    "id": 249,
+    "id": 309,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dựa vào dữ liệu điều tra mẫu, John đã ước tính mức độ nghèo đói trong cả khu vực nghiên cứu. Loại phân tích nào anh ta đã sử dụng để giúp đưa ra quyết định? **Đ/A: kiểm định giả thuyết** Câu 50: Vai trò của ICT với nghiên cứu nông nghiệp? **Đ/A: - là côg cụ chia sẻ tri thức trong nghiên cứu** -**Thu thập và phân tích dữ liệu nghiên cứu** -**ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với các bên liên** **quan và hiểu nhu cầu của họ, do đó tăng cường hiệu quả nghiên cứu**",
@@ -3629,7 +4264,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dựa vào dữ liệu điều tra mẫu, ..."
   },
   {
-    "id": 250,
+    "id": 310,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Cấu trúc đơn giản của một trang HTML được khai báo theo thứ tự là: **Đ/A: HTML, HEAD, BODY.**",
@@ -3640,7 +4275,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Cấu trúc đơn giản của một tran..."
   },
   {
-    "id": 251,
+    "id": 311,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Ứng dụng giúp thu thập dữ liệu khảo sát nông nghiệp là: **Đ/A: Iformbuilder** Câu 53: Chọn câu tl đúng dưới đây để có được vùng chọn hình tròn: **Đ/A: A. sd Eliptical Marquee tool kết hợp giữ phím ctirl**",
@@ -3651,7 +4286,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu..."
   },
   {
-    "id": 252,
+    "id": 312,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để tạo được một đường kẻ ngang trên trang web ta dùng thẻ **Đ/A: <HR>** Câu 55: Ứng dụng được sd để phân tích dữ liệu là: **Đ/A: genstat** Câu 56: Phát biểu nào đúng trong mô hình dữ liệu Vector **Đ/A: chồng xếp các vector là rất phức tạp** Câu 57: Trong CSS, để quy định đường biên của mô hình hộp có độ rộng 5px ta dùng **Đ/A:** Câu 58: Thay vì thu thập dữ liệu bằng tay hoặc khảo sát trên giấy các nhà nghiên cứu có thể thu thập dữ liệu thông qua:",
@@ -3662,7 +4297,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để tạo được một đường kẻ ngang..."
   },
   {
-    "id": 253,
+    "id": 313,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Nếu muốn tìm các thửa đất của các hộ dân nằm bên trong một vùng đệm, thì sẽ thực hiện như thế nào? **Đ/A: sd chồng lớp các thửa đất và tìm những thửa đất nằm bên trong vùng đệm.**",
@@ -3673,7 +4308,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nếu muốn tìm các thửa đất của ..."
   },
   {
-    "id": 254,
+    "id": 314,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Bài toán tối ưu trong GIS được sử dụng trong ví dụ nào dưới đây **Đ/A: dịch vụ giao nhận xác định một tuyến dường từ các tuyến đường tiềm** **năng bởi vì chi phí vận chuyển trên tuyến đường đó là thấp nhất.** Câu 65: Khái niệm typography là để chỉ? **Đ/A: Nghệ thuật sắp đặt và ghép chữ** Câu 66: SP nào không phải là sp của thiết kế đồ hoạ được kết hợp trong sản xuất sách báo giai đoạn trước năm 1530 sau công nguyên (AD). **Đ/A: CÁC CHỮ NGHỆ THUẬT.** Câu 67: Thuộc tính nào định nghĩa CSS ngay trong 1 tag? **Đ/A: style** Câu 68: Biểu diễn một khu vực địa lý bằng cách chia thành ma trận các ô vuông là gì? **Đ/A: raster**",
@@ -3684,7 +4319,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bài toán tối ưu trong GIS được..."
   },
   {
-    "id": 255,
+    "id": 315,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Một định nghĩa đơn giản về phân tích không gian là? **Đ/A:** Câu 70: Trong HTML để gộp 2 hay nhiều cột liên tiếp trong cùng một dòng của bảng thành cột duy nhất ta dùng thuộc tính: **Đ/A: colspan** Câu 71: Wordpress sd hệ quản trị cơ sở dữ liệu **Đ/A: MYSOL** Câu 72: Công cụ phân tích dữ liệu là **Đ/A: mô hình không gian ( spatial modeling) và khai phá dữ liệu ( date mining).**",
@@ -3695,7 +4330,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một định nghĩa đơn giản về phâ..."
   },
   {
-    "id": 256,
+    "id": 316,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mộ lớp bản đồ dùng để biểu diễn các quận của thành phố thì loại dữ liệu nào thích hợp nhất",
@@ -3706,7 +4341,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mộ lớp bản đồ dùng để biểu diễ..."
   },
   {
-    "id": 257,
+    "id": 317,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Wordpress dùng để **Đ/A: tạo một website** Câu 75: Thuộc tính nào thay đổi kích cỡ chữ **Đ/A: font-size** Câu 76: Cho 2 phát biểu về Ruler như sau: “ Phát biểu 1: có 2 thanh thước đo, 1 nằm ngang phía trên file ảnh và một nằm dọc phía dưới file ảnh”, “ phát biểu 2: mặc định gốc toạ độ sẽ trùng với góc trái của file ảnh, nếu ảnh bị xoay một góc nào đó thì góc toạ độ sẽ trùng với góc trên trái của khung tứ giác bao quanh file ảnh”. **Đ/A: 2 phát biểu đều đúng.** Câu 77: Trong năm thành phần cấu thành GIS: PHẦN MỀM, PHẦN CỨNG, DỮ LIẸU. Thành phần nào qtrong nhất **Đ/A: dữ liệu** Câu 78: đâu là tag tạo ra liên kết đến email? **Đ/A: <a href=”xxx@yyy”>** Câu 79: hệ thống gis là gì **Đ/A: một hệ thống thông tin địa lý cung cấp các công cụ để tạo, phân tích,** **và chia sẻ thông tin địa lý giúp trả lời các câu hỏi và đưa ra quyết định địa lý.**",
@@ -3717,7 +4352,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Wordpress dùng để **Đ/A: tạo m..."
   },
   {
-    "id": 258,
+    "id": 318,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "để liên kết các layer thành một layer ta dùng tổ hợp phím nào? **Đ/A: ctrl + shift + E**",
@@ -3728,7 +4363,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: để liên kết các layer thành mộ..."
   },
   {
-    "id": 259,
+    "id": 319,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS, để quy định một thành phần sẽ không được hiển thị ta dùng: <u>display :nono</u>",
@@ -3739,7 +4374,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để quy định một thà..."
   },
   {
-    "id": 260,
+    "id": 320,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "bật tắt biểu tượng con mắt trên thanh layer palette để ? <u>ẩn hiện layer</u> Câu 8: để tạo các sản phẩm trong in ấn người ta thường lựa chọn chế độ màu ?<u>cmyk</u> Câu 9: để có thể tạo khung bố cục ( lưới ) trong photoshop6 portable ta có thể? Câu 10: các công nghệ khai thác dữ liệu các hệ thống hỗ trợ quyết định và phần mềm mô hình hoá giúp cho chính phụ hoặc các đối tác phát triển ? <u>có kn hiểu các tác động của những cn</u> <u>tăng ns mà nông dân sd</u> Câu 11: nghiên cứu nông nghiệp là hoạt động quan trọng để? <u>Cải thiện năng suất và kn duy trì của ngành nn</u> Câu 12: sản phẩm nào không phải sản phẩm thiết kế đồ hoạ máy tính? <u>Tranh sơn dầu</u> Câu 13: phòng cứu hoả thành phố đang xác định nơi đặt trạm cứu hoả mới để tăng cường cho hai trạm có sẵn. Một nhân tố có thể không ảnh hưởng tới quy mô của trạm mới đó là?",
@@ -3750,7 +4385,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: bật tắt biểu tượng con mắt trê..."
   },
   {
-    "id": 261,
+    "id": 321,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Hai kiểu thông tin mà một hệ thống GIS lưu trữ là các đối tượng địa lý và dữ liệu thuộc tính ?SAI",
@@ -3761,7 +4396,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hai kiểu thông tin mà một hệ t..."
   },
   {
-    "id": 262,
+    "id": 322,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để căn chỉnh lề của văn bản trong một thành phần ta dùng thuộc tính ?<u>text-align</u> Câu 16: Thay vì thực hiện thu nhập lập thu nhập dữ liệu bằng tay hoặc khảo sát trên giấy các nhà nghiên cứu có thể thu nhập dữ liệu thông qua ?<u>sms hoặc công cụ…</u>",
@@ -3772,7 +4407,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để căn chỉnh lề của ..."
   },
   {
-    "id": 263,
+    "id": 323,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "trong HTML đề gộp hai hay nhiều cột liên tiếp trong cùng một dòng của bảng thành cột duy nhất ta dùng thuộc tính ? <u>rowspan</u>",
@@ -3783,7 +4418,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: trong HTML đề gộp hai hay nhiề..."
   },
   {
-    "id": 264,
+    "id": 324,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để ghép các đối tượng được lưu trong các layer khác nhau lưu file tài liệu khác nhau ta có thể?",
@@ -3794,7 +4429,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để ghép các đối tượng được lưu..."
   },
   {
-    "id": 265,
+    "id": 325,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "mô hình Dữ liệu chính được sử dụng trong GIS là vector và raster .chọn phương án đúng nhất. Mô tả đặc trưng của mô hình dữ liệu vector ? <u>thích hợp cho việc phân tích</u> <u>mạng lưới.</u>",
@@ -3805,7 +4440,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: mô hình Dữ liệu chính được sử ..."
   },
   {
-    "id": 266,
+    "id": 326,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ảnh trong máy tính được tạo bởi ? <u>các pixcel</u>",
@@ -3816,7 +4451,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ảnh trong máy tính được tạo bở..."
   },
   {
-    "id": 267,
+    "id": 327,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "năng lượng Cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng ? <u>Hàm lượng cacbon hữu cơ</u>",
@@ -3827,7 +4462,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: năng lượng Cacbon hữu cơ trong..."
   },
   {
-    "id": 268,
+    "id": 328,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các yếu tố góp phần làm giảm năng suất nông nghiệp",
@@ -3838,7 +4473,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các yếu tố góp phần làm giảm n..."
   },
   {
-    "id": 269,
+    "id": 329,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "kết quả của truy vấn thuộc tính là một tập các đối tượng và các bản ghi được chọn chọn",
@@ -3849,7 +4484,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: kết quả của truy vấn thuộc tín..."
   },
   {
-    "id": 270,
+    "id": 330,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "người được mệnh danh là cha đẻ của thiết kế đồ họa hiện đại là william morris",
@@ -3860,7 +4495,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: người được mệnh danh là cha đẻ..."
   },
   {
-    "id": 271,
+    "id": 331,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Phát biểu đúng",
@@ -3871,7 +4506,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Phát biểu đúng..."
   },
   {
-    "id": 272,
+    "id": 332,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của ICT với nghiên cứu nông nghiệp ? Dài nhất Câu 46:Nếu muốn tìm các thửa đất của các hộ dân nằm bên trong một vùng đệm thì sẽ thực hiện như thế nào",
@@ -3882,7 +4517,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của ICT với nghiên cứu..."
   },
   {
-    "id": 273,
+    "id": 333,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong thể tạo bảng của HTML để thiết lập độ dày đường viền cho bảng ta dùng thuộc tính",
@@ -3893,7 +4528,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong thể tạo bảng của HTML để..."
   },
   {
-    "id": 274,
+    "id": 334,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Làm thế nào để hiển thị một phần tử với kích thước đường viền như sau sau khi THE TOP BORDER= 10 PIXELS………..: <u>5-20-10-1</u>",
@@ -3904,7 +4539,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Làm thế nào để hiển thị một ph..."
   },
   {
-    "id": 275,
+    "id": 335,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để copy 1 layer trường hợp nào sau đây không đúng ? <u>giữ ctrl và kéo đến….</u>",
@@ -3915,7 +4550,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để copy 1 layer trường hợp nào..."
   },
   {
-    "id": 276,
+    "id": 336,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Nếu bạn cần tìm tất cả các tỉnh tiếp giáp với thành phố Hà Nội bạn có thể sử dụng truy vấn thuộc tính :đúng",
@@ -3926,7 +4561,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn cần tìm tất cả các tỉn..."
   },
   {
-    "id": 277,
+    "id": 337,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Bài toán tối ưu trong Gis được sử dụng trong ví dụ nàoPHOTO MẠNH HÀO dưới đây ? **dịch vụ giao nhận xác định một tuyến dường từ các tuyến** **đường tiềm năng bởi vì chi phí vận chuyển trên tuyến đường đó là thấp nhất.**",
@@ -3937,7 +4572,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bài toán tối ưu trong Gis được..."
   },
   {
-    "id": 278,
+    "id": 338,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "thực trạng nào ảnh hưởng lớn đến lĩnh vực nông nghiệp ? All",
@@ -3948,7 +4583,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: thực trạng nào ảnh hưởng lớn đ..."
   },
   {
-    "id": 279,
+    "id": 339,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Bộ công cụ marquee có thể tạo vùng chọn theo: cả hai",
@@ -3959,7 +4594,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bộ công cụ marquee có thể tạo ..."
   },
   {
-    "id": 280,
+    "id": 340,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Eyedropper Tool cho phép lấy mẫu máu tại: Điêmkr bất kỳ",
@@ -3970,7 +4605,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Eyedropper Tool cho phép lấy m..."
   },
   {
-    "id": 281,
+    "id": 341,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Giả sử bạn có một lớp về chỉ số môi trường sống và một lớp vẻ bề mặt địa hình muốn biết những loại hình về mặt nào thuộc môi trường sống cụ thể và giá trị của chúng là bao nhiêu bạn cần phải thực hiện kỹ thuật GIS nào dưới đây?",
@@ -3981,7 +4616,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Giả sử bạn có một lớp về chỉ s..."
   },
   {
-    "id": 282,
+    "id": 342,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Lượng cácbon hữu cơ trong đất phụ thuộc? All",
@@ -3992,7 +4627,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Lượng cácbon hữu cơ trong đất ..."
   },
   {
-    "id": 283,
+    "id": 343,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mô hình Dữ liệu vector biểu diễn các đối tượng không liên tục trên bề mặt trái đất như:",
@@ -4003,7 +4638,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mô hình Dữ liệu vector biểu di..."
   },
   {
-    "id": 284,
+    "id": 344,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Việc sử dụng Negative space là việc:sử dụng khoảng trắng(không nhất thiết là màu trắng)",
@@ -4014,7 +4649,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Việc sử dụng Negative space là..."
   },
   {
-    "id": 285,
+    "id": 345,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Www là viết tắt của :Word wide wed",
@@ -4025,7 +4660,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Www là viết tắt của :Word wide..."
   },
   {
-    "id": 286,
+    "id": 346,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Một trong những khoản đầu tư hữu ít nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là : đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số của mình Câu 61:Thiết lập giá trị cho tham số số resolution thông thường người ta sẽ lựa chọn giá trị bao nhiêu cho sản phẩm được hiển thị trên các thiết bị điện tử ?",
@@ -4036,7 +4671,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một trong những khoản đầu tư h..."
   },
   {
-    "id": 287,
+    "id": 347,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Sử dụng vị trí của khách hàng và dữ liệu đường phố để xác định tuyến đường giao hàng là loại phân tích không gian nào?",
@@ -4047,7 +4682,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Sử dụng vị trí của khách hàng ..."
   },
   {
-    "id": 288,
+    "id": 348,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Tag nào tạo ra 1 text input field?",
@@ -4058,7 +4693,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tag nào tạo ra 1 text input fi..."
   },
   {
-    "id": 289,
+    "id": 349,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Giao thức dùng để trao đổi thông tin giữa wed brower với web server là:",
@@ -4069,7 +4704,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Giao thức dùng để trao đổi thô..."
   },
   {
-    "id": 290,
+    "id": 350,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vercon là gì?mạng truyền thông nghiên cứu và khuyến nông ảo.",
@@ -4080,7 +4715,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vercon là gì?mạng truyền thông..."
   },
   {
-    "id": 291,
+    "id": 351,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu ? ALL giai đoạn Câu 67:Trong CSS để tạo hiệu ứng đổi màu chữ cho đường link sang màu đỏ khi link đó đã được mở ra ta dùng:",
@@ -4091,7 +4726,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các nhà nghiên cứu sử dụng ICT..."
   },
   {
-    "id": 292,
+    "id": 352,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Lập bản đồ mức độ phì nhiêu của một cánh đồng từ một tập các điểm lấy mẫu đất cần sử dụng cách thức nào dưới đây ? nội suy không gian",
@@ -4102,7 +4737,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Lập bản đồ mức độ phì nhiêu củ..."
   },
   {
-    "id": 293,
+    "id": 353,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Bộ lọc nào tăng độ nhiễu cho bức ảnh bằng các hạt lấm tấm?",
@@ -4113,7 +4748,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bộ lọc nào tăng độ nhiễu cho b..."
   },
   {
-    "id": 294,
+    "id": 354,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Wordpress sử dụng hệ quản trị cơ sở dữ liệu : <u>MySQL</u> Câu 72:Làm sao để tạo chữ đậm ?",
@@ -4124,7 +4759,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Wordpress sử dụng hệ quản trị ..."
   },
   {
-    "id": 295,
+    "id": 355,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Mặc định số mũ được sử dụng trong phương pháp IDW để tính trọng số các điểm mẫu đó là",
@@ -4135,7 +4770,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mặc định số mũ được sử dụng tr..."
   },
   {
-    "id": 296,
+    "id": 356,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Tốt nhất nên sử dụng mô hình dữ liệu raster khi thực hiện các phép đo chính xác : đúng",
@@ -4146,7 +4781,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tốt nhất nên sử dụng mô hình d..."
   },
   {
-    "id": 297,
+    "id": 357,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML chèn hình ảnh vào trang web ta dùng thẻPHOTO MẠNH HÀO : Câu 76:Tạo ra tiêu đề wed kích cỡ lớn nhất",
@@ -4157,7 +4792,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML chèn hình ảnh vào t..."
   },
   {
-    "id": 298,
+    "id": 358,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trang web là gì ? **Đ/A: là một tài liệu HTML, trong đó lưu trữ các nội dung và** **định dạng văn bản, hình ảnh, âm thanh, …. Theo định dạng** **HTML.**",
@@ -4168,7 +4803,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trang web là gì ? **Đ/A: là mộ..."
   },
   {
-    "id": 299,
+    "id": 359,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điều gì sau đây là đúng :",
@@ -4179,7 +4814,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điều gì sau đây là đúng :..."
   },
   {
-    "id": 300,
+    "id": 360,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Hiển thị đúng dạng văn bản đã soạn( khoảng trắng ,xuống dòng,tag …)_",
@@ -4190,7 +4825,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hiển thị đúng dạng văn bản đã ..."
   },
   {
-    "id": 301,
+    "id": 361,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "công nghệ thông tin và Truyền thông có thể có vai trò gì trong việc giải quyết những thách thức của nông nghiệp?Là một giải pháp cho những thách thức ngắn hạn và dài hạn",
@@ -4201,7 +4836,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công nghệ thông tin và Truyền ..."
   },
   {
-    "id": 302,
+    "id": 362,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "công nghệ thông tin và Truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào? Thiết bị công cụ ứng dụng",
@@ -4212,7 +4847,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công nghệ thông tin và Truyền ..."
   },
   {
-    "id": 303,
+    "id": 363,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: hệ thống định vị toàn cầu radio điện thoại di động và các loại ICT khác cung cấp cho ……...thông tin để sử dụng công nghệ sinh lý một cách thích hợp ?Nông dân",
@@ -4223,7 +4858,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: hệ thống đ..."
   },
   {
-    "id": 304,
+    "id": 364,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "các công nghệ khai thác dữ liệu các hệ thống hỗ trợ quyết định và phần mềm mô hình hóa giúp cho chính phủ hoặc cácPHOTO MẠNH HÀO đối tác phát triển: biết nông dân đang sử dụng các công nghệ tăng cường năng suất nào",
@@ -4234,7 +4869,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: các công nghệ khai thác dữ liệ..."
   },
   {
-    "id": 305,
+    "id": 365,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "công cụ thu thập dữ liệu nông nghiệp là GIS và GPS.",
@@ -4245,7 +4880,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công cụ thu thập dữ liệu nông ..."
   },
   {
-    "id": 306,
+    "id": 366,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công nghệ Thông tin và Truyền thông gồm các thành phần cho phép trao đổi học tập hợp thông tin nào ?",
@@ -4256,7 +4891,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công nghệ Thông tin và Truyền ..."
   },
   {
-    "id": 307,
+    "id": 367,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Hiện tại thiết bị nào thích hợp cho nông dân ở các nước đang phát triển sử dụng trong việc tiếp nhận các thông tin tiến bộ kỹ thuật công nghệ ứng dụng trong nông nghiệp ? Điện thoại thông minh",
@@ -4267,7 +4902,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hiện tại thiết bị nào thích hợ..."
   },
   {
-    "id": 308,
+    "id": 368,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thuật ngữ nào thuộc sự tiến bộ trong lưu trữ và trao đổi dữ liệu? Điện toán đám mây",
@@ -4278,7 +4913,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thuật ngữ nào thuộc sự tiến bộ..."
   },
   {
-    "id": 309,
+    "id": 369,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Ứng dụng nào của công nghệ thông tin và Truyền thông giúp cho những người sản xuất nhỏ tăng cơ hội có kiến thức kỹ thuật từ nghiên cứu nông nghiệp ?hệ thống elearning",
@@ -4289,7 +4924,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng nào của công nghệ thô..."
   },
   {
-    "id": 310,
+    "id": 370,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thách thức đối với vấn đề an ninh lương thực là: ALL",
@@ -4300,7 +4935,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thách thức đối với vấn đề an n..."
   },
   {
-    "id": 311,
+    "id": 371,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách: tăng diện tích dất cho sx và liên kết công nghệ cho ns nn với cntt và truyền thông:",
@@ -4311,7 +4946,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các đối tác phát triển và chín..."
   },
   {
-    "id": 312,
+    "id": 372,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là:quản lý thủy lợi, công nghệ sinh học, quản lý sâu bệnh và đánh giddatsaats ……...",
@@ -4322,7 +4957,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các chiến lược để tăng năng su..."
   },
   {
-    "id": 313,
+    "id": 373,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Quốc gia hoặc khu vực các mô hình được tạo ra từ bản đồ đất kỹ thuật số có thể được sử dụng để:ALL",
@@ -4333,7 +4968,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Quốc gia hoặc khu vực các mô h..."
   },
   {
-    "id": 314,
+    "id": 374,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công nghệ cảm biến Nitơ được sử dụng để?◦quản lý chất dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng.",
@@ -4344,7 +4979,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công nghệ cảm biến Nitơ được s..."
   },
   {
-    "id": 315,
+    "id": 375,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Quản lý Nitơ thành công có ý nghĩa như thế nào?cung cấp đủ nitơ cho cây trồng để tối ưu hóa năng suất và lợi nhuận trong khi giảm thiểu thiệt hại cho nước và không khí.",
@@ -4355,7 +4990,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Quản lý Nitơ thành công có ý n..."
   },
   {
-    "id": 316,
+    "id": 376,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ý nghĩa của việc quản lý dinh dưỡng tối ưu là:-Tăng ns,cải thiện sk đất -Làm giảm chi phí đầu tư vào phân bón.",
@@ -4366,7 +5001,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ý nghĩa của việc quản lý dinh ..."
   },
   {
-    "id": 317,
+    "id": 377,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Hàm lượng Cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng?◦Hàm lượng cacbon hữu cơ trong đất cao là rất quan trọng đối với năng suất nông nghiệp và bảo tồn môi trường.",
@@ -4377,7 +5012,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hàm lượng Cacbon hữu cơ trong ..."
   },
   {
-    "id": 318,
+    "id": 378,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Cacbon hữu cơ có trong đất phụ thuộc vào : ALL",
@@ -4388,7 +5023,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Cacbon hữu cơ có trong đất phụ..."
   },
   {
-    "id": 319,
+    "id": 379,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nông nghiệp hay canh tác chính xác là gì?Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản lý về các lĩnh vực riêng biệt về khu vực",
@@ -4399,7 +5034,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nông nghiệp hay canh tác chính..."
   },
   {
-    "id": 320,
+    "id": 380,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Canh tác chính xác cung cấp những thông tin gì giúp người nông dân đưa ra quyết định quản lý và sản xuất phù hợp? cả 2 đều đúngPHOTO MẠNH HÀO",
@@ -4410,7 +5045,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Canh tác chính xác cung cấp nh..."
   },
   {
-    "id": 321,
+    "id": 381,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Canh tác chính xác có thể được thực hiện thông qua? cả 2 đều đúng",
@@ -4421,7 +5056,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Canh tác chính xác có thể được..."
   },
   {
-    "id": 322,
+    "id": 382,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "mạng cảm biến không dây<wsn> là gì? dài nhất",
@@ -4432,7 +5067,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: mạng cảm biến không dây<wsn> l..."
   },
   {
-    "id": 323,
+    "id": 383,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Mạng cảm biến không dây có thể được ứng dụng vào đâu?ALL",
@@ -4443,7 +5078,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng cảm biến không dây có thể..."
   },
   {
-    "id": 324,
+    "id": 384,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "việc thiết kế và thực hiện wsn đòi hỏi những tính năng quan trọng nào?All",
@@ -4454,7 +5089,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: việc thiết kế và thực hiện wsn..."
   },
   {
-    "id": 325,
+    "id": 385,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "công nghệ vệ tinh sử dụng những công nghệ nào sau đây? GPS ,GIS và công nghệ tỷ lệ biens đổi",
@@ -4465,7 +5100,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công nghệ vệ tinh sử dụng nhữn..."
   },
   {
-    "id": 326,
+    "id": 386,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Điền vào chỗ trống hệ thống định vị toàn cầu radio điện thoại di động bản đồ đất kỹ thuật số và các loại Exciter khác cung cấp cho <u>nông dân</u> cho thông tin để sử dụng công nghệ sinh lý một cách thích hợp.",
@@ -4476,7 +5111,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống hệ thống đị..."
   },
   {
-    "id": 327,
+    "id": 387,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "các công nghệ khai thác dữ liệu các hệ thống hỗ trợ quyết định và phần mềm mô hình hóa giúp cho chính phủ hoặc các",
@@ -4487,7 +5122,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: các công nghệ khai thác dữ liệ..."
   },
   {
-    "id": 328,
+    "id": 388,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "công cụ thu thập dữ liệu nông nghiệp?GIS,GPS",
@@ -4498,7 +5133,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công cụ thu thập dữ liệu nông ..."
   },
   {
-    "id": 329,
+    "id": 389,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "công cụ dùng để phổ biến kết quả sau khi phân tích dữ liệu đến những người cần là?wifi và sms",
@@ -4509,7 +5144,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công cụ dùng để phổ biến kết q..."
   },
   {
-    "id": 330,
+    "id": 390,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "công cụ được sử dụng để trong quản lý thủy lợi là? ALL",
@@ -4520,7 +5155,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: công cụ được sử dụng để trong ..."
   },
   {
-    "id": 331,
+    "id": 391,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ICT có thể giúp ngăn ngừa thiệt hại do dịch và sâu bệnh do:giúp người chăm gs và ngư dân dành tài nguyuee…...PHOTO MẠNH HÀO",
@@ -4531,7 +5166,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT có thể giúp ngăn ngừa thiệ..."
   },
   {
-    "id": 332,
+    "id": 392,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT có thể được sử dụng có dưới đây liên quan đến kiến thức nông nghiệp và hệ thống thông tin? ALL",
@@ -4542,7 +5177,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ICT có thể được sử dụng có dướ..."
   },
   {
-    "id": 333,
+    "id": 393,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nghiên cứu nông nghiệp là một hoạt động quan trọng để:để cải thiện năng suất và khả năng duy trì của ngành nông nghiệp.",
@@ -4553,7 +5188,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nghiên cứu nông nghiệp là một ..."
   },
   {
-    "id": 334,
+    "id": 394,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của ICT với nghiên cứu nông nghiệp?dài nhất",
@@ -4564,7 +5199,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của ICT với nghiên cứu..."
   },
   {
-    "id": 335,
+    "id": 395,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ứng dụng được sử dụng để phân tích dữ liệu là:génstat",
@@ -4575,7 +5210,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: ứng dụng được sử dụng để phân ..."
   },
   {
-    "id": 336,
+    "id": 396,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "một số ứng dụng ict hiện đại nhất trong phân tích dữ liệu là: mô hình hóa, mô phỏng, trực quan hóa và điện toán đám mây",
@@ -4586,7 +5221,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: một số ứng dụng ict hiện đại n..."
   },
   {
-    "id": 337,
+    "id": 397,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu: trong suốt quá trình nghiên cứu",
@@ -4597,7 +5232,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Các nhà nghiên cứu sử dụng ICT..."
   },
   {
-    "id": 338,
+    "id": 398,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: công nghệ<u>lưu trữ đám mây</u> khiến việc lưu trữ và chia sẻ dữ liệu và thông tin trở nên ít tốn kém hơn.",
@@ -4608,7 +5243,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: công nghệ<..."
   },
   {
-    "id": 339,
+    "id": 399,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chức năng của cácPHOTO MẠNH HÀOcông nghệ và thiết bị ICT trong dịch vụ tư vấn nông thôn là :ALL",
@@ -4619,7 +5254,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng của cácPHOTO MẠNH HÀ..."
   },
   {
-    "id": 340,
+    "id": 400,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "dịch vụ tư vấn nông thôn truyền thống thường được thực hiện thông qua : radio, TV, video, bản in, thư viện",
@@ -4630,7 +5265,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: dịch vụ tư vấn nông thôn truyề..."
   },
   {
-    "id": 341,
+    "id": 401,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "vai trò của ICT với các dịch vụ tư vấn và Khuyến Nông gồm: all",
@@ -4641,7 +5276,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: vai trò của ICT với các dịch v..."
   },
   {
-    "id": 342,
+    "id": 402,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chọn phát biểu đúng:ALL",
@@ -4652,7 +5287,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chọn phát biểu đúng:ALL..."
   },
   {
-    "id": 343,
+    "id": 403,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: nhờ có ict, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn <u>rộng hơn nhiều</u>. và cung cấp lời khuyên <u>cụ thểr,chính xác hơn</u>",
@@ -4663,7 +5298,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: nhờ có ict..."
   },
   {
-    "id": 344,
+    "id": 404,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "vercon là gì? Khuyển nông ảo",
@@ -4674,7 +5309,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: vercon là gì? Khuyển nông ảo..."
   },
   {
-    "id": 345,
+    "id": 405,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chọn phát biểu đúng:tốn kém do phải thuê chuyên gia",
@@ -4685,7 +5320,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chọn phát biểu đúng:tốn kém do..."
   },
   {
-    "id": 346,
+    "id": 406,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư liên tục vào : đòi hỏi phải đầu",
@@ -4696,7 +5331,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: tăng năng suất nông nghiệp the..."
   },
   {
-    "id": 347,
+    "id": 407,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số của mình <u>Đề 5</u>",
@@ -4707,7 +5342,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một trong những khoản đầu tư h..."
   },
   {
-    "id": 348,
+    "id": 408,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Đâu là tag tạo ra 1 danh sách đứng đầu bởi dấu chấm? Đ/á: <ul>",
@@ -4718,7 +5353,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là tag tạo ra 1 danh sách ..."
   },
   {
-    "id": 349,
+    "id": 409,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Täng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư liên tục vào...? Phát triển nguồn nhân lực trong nông nghiệp. Câu 3: Mặc định khi lấy mẫu màu bằng Eyedropper Tool thì Palette Color sẽ hiển thị giá trị màu trên kênh: Black/white Câu 4: Màu ngầm định trong photoshop (Foreground/ background) là: Đen/ Trắng",
@@ -4729,7 +5364,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Täng năng suất nông nghiệp the..."
   },
   {
-    "id": 350,
+    "id": 410,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thẻ nào sau đây dùng để chèn file video vào trang web báng ngôn ngữ HTML 5 để xem, mà trình duyệt người dùng không cần cài plugin: <video src=\"movie.mp4\" type=\"video/mp4\" width=\"320\" height=\"240\" ></video> src=\"movie.mp4\" Câu 6: Định dạng file chuẩn của Photoshop là: PSD Câu 7: Bài toán tối ưu trong GIS được sử dụng trong ví dụ nào dưới đây? Dịch vụ giao nhận xác định một tuyến đường từ các tuyến đường tiềm năng b",
@@ -4740,7 +5375,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ nào sau đây dùng để chèn f..."
   },
   {
-    "id": 351,
+    "id": 411,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thách thức đối với vấn đề an ninh lương thực là: Tất cả đáp án trên",
@@ -4751,7 +5386,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thách thức đối với vấn đề an n..."
   },
   {
-    "id": 352,
+    "id": 412,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng của ICT cho nông nghiệp ? Chuyển phát thư",
@@ -4762,7 +5397,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dịch vụ nào KHÔNG THỂ là ứng d..."
   },
   {
-    "id": 353,
+    "id": 413,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Shift sẽ cho kết quả: Cộng 2 vùng chọn Câu 11: css dùng để định nghĩa Style khác nhau cho cùng một loại thẻ HTMI bằng cách sử dụng? Class selector",
@@ -4773,7 +5408,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trên hình ảnh đã có vùng chọn,..."
   },
   {
-    "id": 354,
+    "id": 414,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: .... đã làm cho quá trình nghiên",
@@ -4784,18 +5419,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: .... đã là..."
   },
   {
-    "id": 355,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ <input type=\"text\".> dùng để làm gì?",
-    "answer": "Đang cập nhật",
-    "options": [],
-    "type": "short_answer",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\".> dùng để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\".> dùng ..."
-  },
-  {
-    "id": 356,
+    "id": 415,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là một ví dụ của phân tích không giang? Sai",
@@ -4806,7 +5430,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Xác định vị trí thích hợp nhất..."
   },
   {
-    "id": 357,
+    "id": 416,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của ICT với nghiên cứu nông nghiệp? Thu thập phân tích chia sẻ giúp tổ chức nghiên cứu",
@@ -4817,7 +5441,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của ICT với nghiên cứu..."
   },
   {
-    "id": 358,
+    "id": 417,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công cụ được sử dụng để trong quản lý thủy lợi là: Lidar, DOQ, máy ảnh gps Câu 18: Canh tác chính xác có thể được thực hiện thông qua: Mạng cảm biến và công nghệ vệ tinh Câu 19: Những thực trạng nào ảnh hưởng lớn đến lĩnh vực nông nghiệp? Dân số tăng, giá tăng, thiết hụt đất, biến đổi khí hậu",
@@ -4828,7 +5452,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ được sử dụng để trong ..."
   },
   {
-    "id": 359,
+    "id": 418,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Truy vấn thuộc tính nào dưới đây sẽ giúp chọn ra các cửa hàng bán lẻ có doanh thu hàng năm ít nhất $1.000.000 Loại_cửa_hàng = Bán lẻ AND Doanh thu>= 1000000 Câu 21: Nếu bạn thay đổi tỷ lệ bản đồ Canada từ 1: 1.000 thành 1: 100.000, Canada sẽ hiển thị nhỏ hơn? Đúng",
@@ -4839,7 +5463,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Truy vấn thuộc tính nào dưới đ..."
   },
   {
-    "id": 360,
+    "id": 419,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Mã màu trắng trong Photoshop là: FFFFFF",
@@ -4850,7 +5474,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu trắng trong Photoshop l..."
   },
   {
-    "id": 361,
+    "id": 420,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS, để quy định đường biên của hộp mô hình có độ rộng 5px ta sử dụng: Border: 5px",
@@ -4861,7 +5485,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để quy định đường b..."
   },
   {
-    "id": 362,
+    "id": 421,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML, để khai báo một danh sách do người dùng tự định nghĩa ta dùng thẻ: <DL> Câu 25: Với ngôn ngữ HTML5 để tạo textbox chỉ cho phép nhập giá trị số từ 0 đến 10 cú pháp nào sau đây là đúng:",
@@ -4872,7 +5496,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để khai báo một da..."
   },
   {
-    "id": 363,
+    "id": 422,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Muốn tô màu ảnh Grayscale thì ta cần: Chuyển hệ màu Grayscale sang RGB rồi chọn màu và công cụ thích hợp để tô Câu 27: Phát biểu nào sau đây chưa đúng? Không thể biến Layer Background thành layer thường. Câu 28: Điều gì đúng về hệ màu Grayscale trong Photoshop là: Hệ màu đa mức xám",
@@ -4883,7 +5507,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Muốn tô màu ảnh Grayscale thì ..."
   },
   {
-    "id": 364,
+    "id": 423,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Một mạng lưới các đường dây dẫn điện có thể được",
@@ -4894,7 +5518,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
   },
   {
-    "id": 365,
+    "id": 424,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Dòng nào được sử dụng để thay đổi nền màu? Background-color Câu 31: Đường giao tiếp nên là dữ liệu kiểu nào sau đây? Line Câu 32: Để truy cập vào các wedsite trên internet, người sử dụng cần cài đặt phần mềm nào trên máy tính? Wed browser",
@@ -4905,7 +5529,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dòng nào được sử dụng để thay ..."
   },
   {
-    "id": 366,
+    "id": 425,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSs, để thiết lập vùng đệm cho hộp mô hình? Padding Câu 34: Bật tắt biểu tượng con mắt trên thanh Layer Palette Ẩn/hiện Layer Câu 35: Để nghịch đảo vùng chọn ta dùng tổ hợp phím tắt nào? Ctrl + Shift + I Câu 36: Tag nào dùng để chèn 1 hình vào web? <image src=”image.gif”> Câu 37: ICT có thể được sử dụng trong thành phần nào có dưới đây liên quan đến kiến thức nông nghiệp và hệ thống thông tin?",
@@ -4916,7 +5540,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSs, để thiết lập vùng đ..."
   },
   {
-    "id": 367,
+    "id": 426,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công cụ dùng để phổ biến kết quả sau khi phân tích dữ liệu đến những người cần là: wifi và sms",
@@ -4927,7 +5551,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ dùng để phổ biến kết q..."
   },
   {
-    "id": 368,
+    "id": 427,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Trong biểu diễn raster tất cả các đường có được khi női các điểm bằng các đoạn thẳng.",
@@ -4938,7 +5562,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong biểu diễn raster tất cả ..."
   },
   {
-    "id": 369,
+    "id": 428,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Trong các ví dụ dưới đây, đầu là chuyển đối dữ liệu? Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập Câu 41: VERCON là gì? Mạng truyền thông nghiên cứu và khuyến nông ảo Câu 42: Mô hình DEM biểu diễn raster của một khu vực trong đó mỏi ô lưới chứa một giá trị về độ cao ? Đúng",
@@ -4949,7 +5573,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đầu ..."
   },
   {
-    "id": 370,
+    "id": 429,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để liên kết tới External Style sheet ta sử dụng thẻ ? Link Câu 44: Để hủy vùng chọn ta dùng tổ hợp phím tắt nào? Ctrl + D Câu 45: Hàm lượng cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng? Hàm lượng cacbon hữu cơ trong đất cao là rất quan trong đối với năng suất nông nghiệp và bảo tồn môi trường Câu 46: Các file css được lưu trữ với phần mở rộng là ? HTM Câu 47: Dựa vào dữ liệu điều tra mẫu, John đã ước tính mức độ đói nghèo trong cả khu vực nghiên cứu. Loại phân tích nào anh ta đã sử dụng để giúp đưa ra quyết định? Kiểm định giả thuyết Câu 48: Ứng dụng giúp thu thập dữ liệu khảo sát nông thôn là: iFormBuilder",
@@ -4960,7 +5584,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết tới External Style..."
   },
   {
-    "id": 371,
+    "id": 430,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điều gì dưới đây sẽ có tác động nhiều nhất tới mức độ chính xác của quá trình nội suy?",
@@ -4971,7 +5595,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Điều gì dưới đây sẽ có tác độn..."
   },
   {
-    "id": 372,
+    "id": 431,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Một cửa hàng bánh muốn xác định tuyến đường ngắn nhất từ cửa hàng tới các khách hàng thường xuyên của họ và quay trở lại cửa hàng là một ví dụ về? Bài toán tìm đường đi ngắn nhất. Câu 51: Công nghệ cảm biến nitơ được sử dụng để: Quản lí chất dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng",
@@ -4982,7 +5606,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một cửa hàng bánh muốn xác địn..."
   },
   {
-    "id": 373,
+    "id": 432,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác ? Sai Câu 53: Đầu là tag tạo ra liên kết đến email? <a href= <u>mailto:xxx@yyy</u>> Câu 54: Trong CSS, đề chuyển đổi kỹ tự trong một thành phần thành chữ in hoa ta dùng thuộc tính ? Text-transform: uppercase Câu 55: Lập bản đồ mức độ phì nhiêu đất của một cánh đồng từ một tập các điểm lấy mẫu đất cần sử dụng cách thức nào dưới đây? Nội suy không gian Câu 56: Vai trò của ICT với các dịch vụ tư vấn và khuyến nông? Làm cho thông tin, sử dụng radio, thông báo cho đại lí khuyến nông Câu 57: Tag nào dùng để tạo hình nền cho web? <Body background=”background.gif”>",
@@ -4993,7 +5617,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tốt nhất nên sử dụng mô hình d..."
   },
   {
-    "id": 374,
+    "id": 433,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Hiệu ứng \"Glitch\" nói về: Hiệu ứng nhiễu sóng Câu 59: Việc sử dụng các phần mềm hỗ trợ thiết kế đồ họa trên máy tính giúp cho: Dễ dàng chỉnh sửa, giảm chi phí, hiệu ứng độc đáo Câu 60: Giải quyết bài toán giảm thiểu tổng quãng đường di chuyển trên một mạng lưới, các nút (Node) trong bài toán này là loại dữ liệu điểm nào sau đây?",
@@ -5004,7 +5628,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Hiệu ứng \"Glitch\" nói về: Hiệu..."
   },
   {
-    "id": 375,
+    "id": 434,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để quay lại một số bước trước đó đã thực hiện ta cần sử dụng ? Ctrl + Z Câu 62: Đâu là tag tạo ra liên kết (links) trong web? <a href= <u>[http://www.w3schools.com](http://www.w3schools.com)</u> >w3Schools</a> Câu 63: Phím tắt nào được gán đúng tên chức năng của nó: Phím D: di chuyển Câu 64: Thay vì thực hiện thu thập dữ liệu bằng tay hoặc khảo sát trên giấy,các nhà nghiên cứu có thể thu thập dữ liệu thông qua: Sms hoặc các công cụ thu thập dữ liệu kĩ thuật số di động Thẻ nhận dạng tần số vô tuyến Câu 65: Nếu bạn cần tìm tất cả các tỉnh tiếp giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính ? Sai Câu 66: Web tĩnh là ?",
@@ -5015,7 +5639,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để quay lại một số bước trước ..."
   },
   {
-    "id": 376,
+    "id": 435,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong css, đề chuyến đối kỹ tự trong một thành phần thành chữ in thường ta dùng thuộc tính ? text-transform: lowercase; Câu 68: Sử dụng vị trí của khách hàng và dữ liệu đường phố để xác định tuyến đường giao hàng là loại phân tích không gian nào? Phân tích chồng xếp",
@@ -5026,7 +5650,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong css, đề chuyến đối kỹ tự..."
   },
   {
-    "id": 377,
+    "id": 436,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Theo World bank (2008), có bao nhiêu phần trăm dân số làm nông nghiệp tại các nước có thu nhập bình quân 400- 1800 usd/năm? 0,4 Câu 71: Phím tắt L là của nhóm công cụ: Tạo vùng chọn tự do Câu 72: Việc sử dụng Negative Space là việc: Sử dụng khoảng trắng ( không nhất thiết là màu trắng) Câu 73: Giá trị của Tolerance càng lớn thì: Không có đáp án nào đúng Câu 74: Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là: Đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số của mình. Cầu 75: Hai mô hình dữ liệu chính được sử dụng trong vector và raster. Chọn phương án đúng nhất mo đặc trưng của mô hình dữ liệu RASTER? Yêu cầu dung lượng dữ trữ lớn.",
@@ -5037,7 +5661,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Theo World bank (2008), có bao..."
   },
   {
-    "id": 378,
+    "id": 437,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ứng dụng được sử dụng để phân tích dữ liệu là: Genstat Câu 77: Điều nào sau đây là đúng: Câu 78: Nếu bạn chọn ba mảnh đất khác nhau từ một lớp đối tượng mảnh đất, bao nhiêu bản ghi sẽ được chọn từ bảng thuộc tính gắn kèm với lớp đối tượng này ?",
@@ -5048,7 +5672,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng được sử dụng để phân ..."
   },
   {
-    "id": 379,
+    "id": 438,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để thay đổi màu đã tô tại một vùng nào đó ta cần:",
@@ -5059,7 +5683,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để thay đổi màu đã tô tại một ..."
   },
   {
-    "id": 380,
+    "id": 439,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Sao chép một layer ta dùng tổ hợp phím nào? **Đ/A: ctrl + J** Câu 2: Đường lưới trong photoshop 6 portable có màu: **Đ/A: tím than** Câu 3: Làm sao để mỗi từ trong một dòng đều viết hoa ở đầu từ? **Đ/A: text transform uppercase** Câu 4: Để quay lại một số bước trước đó đã thực hiện ta cần sử dụng **Đ/A: ctrl + Z** Câu 5: Trang web (web page) là gì: **Đ/A: là một tài liệu HTML, trong đó lưu trữ các nội dung và** **định dạng văn bản, hình ảnh, âm thanh, …. Theo định dạng** **HTML.**",
@@ -5070,7 +5694,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Sao chép một layer ta dùng tổ ..."
   },
   {
-    "id": 381,
+    "id": 440,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Healing tool đc sử dụng để: **Đ/A: XOÁ/ CHE KHUYẾT ĐIỂM**",
@@ -5081,7 +5705,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Healing tool đc sử dụng để: **..."
   },
   {
-    "id": 382,
+    "id": 441,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mạng cảm biến không dây ( WSN ) có thể được ứng dụng vào đâu ? **Đ/A: - quản lí thiên tai và đánh giá môi trường** -**Phát hiện hoạt động của núi lửa** -**Kiểm tra chất lượng và canh tác chính xác.** Câu 8: Trực quan hoá là một trong các chức năng của GIS. Trực quan hoá nghĩa là gì? **Đ/A: nhìn vào dữ liệu trên bản đồ để nắm bắt được thông** **tin và thấy đc mối quan hệ giữa chúng.** Câu 9: Một số ứng dụng ICT hiện đại nhất trong phân tích dự liệu là:",
@@ -5092,7 +5716,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng cảm biến không dây ( WSN ..."
   },
   {
-    "id": 383,
+    "id": 442,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới: **Đ/A: IN ẤN** Câu 11: Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt sẽ cho kết quả: **Đ/A: Trừ hai vùng chọn** Câu 12: Loại CSS nào không có tính kế thừa ( tức là phải khai báo lại thông tin định dạng cho từng thẻ HTML) **Đ/A: - inline style** -**External style sheet** -**Internal style sheet** Câu 13: Công cụ thu thập dữ liệu nông nghiệp là: **Đ/A: geographical information systems (GIS) và gobal positioning system (GPS)**",
@@ -5103,7 +5727,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Sự phát minh ra giấy giúp hình..."
   },
   {
-    "id": 384,
+    "id": 443,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để liên kết tới External style sheet ta sử dụng thẻ **Đ/A: <link>** Câu 17: Công nghệ vệ tinh sử dụng những công nghệ nào sau đây?",
@@ -5114,7 +5738,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết tới External style..."
   },
   {
-    "id": 385,
+    "id": 444,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Mạng cảm biến không dây ( WSN ) là gì? **Đ/A: WSN là một nhóm các đơn vị cảm biến nhỏ or các nút** **thu thập dữ liệu ở một vị trí nhất định. Các nút này sau đó** **gửi dữ liệu thô đến một trạm cơ sở trong mang sau đó dữ** **liệu đk truyền đến một máy tính trung tâm thực hiện phân tích và trích xuất**",
@@ -5125,7 +5749,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mạng cảm biến không dây ( WSN ..."
   },
   {
-    "id": 386,
+    "id": 445,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "VERCON là gì ? **Đ/A: mạng truyền thông nghiên cứu và khuyến nông ảo**",
@@ -5136,7 +5760,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: VERCON là gì ? **Đ/A: mạng tru..."
   },
   {
-    "id": 387,
+    "id": 446,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khi bạn thực hiện một truy vấn không gian, cần phải chỉ rõ các đối tg cần tìm kiếm và lớp chứa các đối tg có liên quan và ?",
@@ -5147,7 +5771,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi bạn thực hiện một truy vấn..."
   },
   {
-    "id": 388,
+    "id": 447,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Thuật ngữ nào dưới đây được sd khi ước tính giá trị chưa biết trên bề mặt từ các giá trị mẫu đã biết? **Đ/A: ước lg không gian** Câu 24: Mặc định số mũ được sử dụng trog pp IDW để tính trọng số các điểm mẫu là? **Đ/A: 2** Câu 25: Công cụ Lasso tool là: **Đ/A: công cụ tạo vùng chọn tự do** Câu 26: Việc sử dụng các phần mềm hỗ trợ thiết kế đồ hoạ trên máy tính giúp cho: **Đ/A: - giảm chi phí khi sản xuất sản phẩm** -**Các nhà nghệ thuật dễ dàng thay đổi những hiệu** **ứng độc đáo trên sp** -**Dễ dàng chỉnh sửa tác phẩm hơn khi dùng thủ công** Câu 27: Công cụ Brush là công cụ:",
@@ -5158,7 +5782,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thuật ngữ nào dưới đây được sd..."
   },
   {
-    "id": 389,
+    "id": 448,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu hiện dưới dạng hình học vector nào dưới đây: **Đ/A: KIỂU ĐƯỜNG/POLYLINE** Câu 29: Trong HTML, để khai báo một danh sách do người dùng tự định nghĩa ta dùng thẻ: **Đ/A: <UL>** Câu 30: Thẻ <input type=”button”…> dùng để làm gì? **Đ/A: tạo một nút lệnh lên trên form** Câu 31: Phòng cứu hoả thành phố đang xác định nơi đặt trạm",
@@ -5169,7 +5793,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
   },
   {
-    "id": 390,
+    "id": 449,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Web tĩnh là gì: **Đ/A:** Câu 40: Phím tắt W là của nhóm công cụ: **Đ/A: tạo vùng chọn theo màu** Câu 41: Canh tác chính xác có thể được thực hiện thông qua: **Đ/A: - cảm biến mạng không giây** -**Công nghệ vệ tinh** Câu 42: Mệnh đề nào sau đây nói về tỉ lệ bản đồ: **Đ/A: tỉ lệ miêu tả mức độ thu nhỏ giữa bản đồ và thế giới thực**",
@@ -5180,7 +5804,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Web tĩnh là gì: **Đ/A:** Câu 4..."
   },
   {
-    "id": 391,
+    "id": 450,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Đâu là tag tạo ra tiêu đề web kích cỡ nhỏ nhất: **Đ/A: <h6>** Câu 44: SP nào không phải là sp của thiết kế đồ hoạ máy tính: **Đ/A: tranh sơn dầu** Câu 45: Trong HTML, để gộp hai hay nhiều dòng liên tiếp trong cùng một cột của bảng thành một dòng duy nhất ta dùng thuộc tính: **Đ/A: Rowspan** Câu 46: Một lớp đối tượng địa lý là một tập dữ liệu mà có thể miêu tả như một lớp trên bản đồ GIS.",
@@ -5191,7 +5815,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là tag tạo ra tiêu đề web ..."
   },
   {
-    "id": 392,
+    "id": 451,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Trên bản đồ chuyên đề, các đối tượng được biểu tượng hoá dựa trên thuộc tính của chúng **Đ/A:** Câu 48: Bền mặt địa hình chỉ có thể được xây dựng từ mô hình các điểm lấy mẫu **Đ/A:** Câu 49: Dựa vào dữ liệu điều tra mẫu, John đã ước tính mức độ nghèo đói trong cả khu vực nghiên cứu. Loại phân tích nào anh ta đã sử dụng để giúp đưa ra quyết định? **Đ/A: kiểm định giả thuyết** Câu 50: Vai trò của ICT với nghiên cứu nông nghiệp? **Đ/A: - là côg cụ chia sẻ tri thức trong nghiên cứu** -**Thu thập và phân tích dữ liệu nghiên cứu** -**ICT giúp các tổ chức nghiên cứu dễ dàng liên kết** **với các bên liên quan và hiểu nhu cầu của họ, do đó tăng cường hiệu quả nghiên cứu**",
@@ -5202,7 +5826,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trên bản đồ chuyên đề, các đối..."
   },
   {
-    "id": 393,
+    "id": 452,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Cấu trúc đơn giản của một trang HTML được khai báo theo thứ tự là: **Đ/A: HTML, HEAD, BODY.** Câu 52: Ứng dụng giúp thu thập dữ liệu khảo sát nông nghiệp là: **Đ/A: Iformbuilder** Câu 53: Chọn câu tl đúng dưới đây để có được vùng chọn hình tròn: **Đ/A: A. sd Eliptical Marquee tool kết hợp giữ phím ctirl**",
@@ -5213,7 +5837,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Cấu trúc đơn giản của một tran..."
   },
   {
-    "id": 394,
+    "id": 453,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để tạo được một đường kẻ ngang trên trang web ta dùng thẻ **Đ/A: <HR>** Câu 55: Ứng dụng được sd để phân tích dữ liệu là: **Đ/A: genstat** Câu 56: Phát biểu nào đúng trong mô hình dữ liệu Vector **Đ/A: chồng xếp các vector là rất phức tạp** Câu 57: Trong CSS, để quy định đường biên của mô hình hộp có độ rộng 5px ta dùng **Đ/A:** Câu 58: Thay vì thu thập dữ liệu bằng tay hoặc khảo sát trên giấy các nhà nghiên cứu có thể thu thập dữ liệu thông qua: **Đ/A: -SMS hoặc các côg cụ thu thập dữ liệu kĩ thuạt số di động**",
@@ -5224,7 +5848,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để tạo được một đường kẻ ngang..."
   },
   {
-    "id": 395,
+    "id": 454,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Bài toán tối ưu trong GIS được sử dụng trong ví dụ nào dưới đây **Đ/A: dịch vụ giao nhận xác định một tuyến dường từ các** **tuyến đường tiềm năng bởi vì chi phí vận chuyển trên tuyến đường đó là thấp nhất.**",
@@ -5235,7 +5859,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Bài toán tối ưu trong GIS được..."
   },
   {
-    "id": 396,
+    "id": 455,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khái niệm typography là để chỉ? **Đ/A: Nghệ thuật sắp đặt và ghép chữ**",
@@ -5246,7 +5870,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khái niệm typography là để chỉ..."
   },
   {
-    "id": 397,
+    "id": 456,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "SP nào không phải là sp của thiết kế đồ hoạ được kết hợp trong sản xuất sách báo giai đoạn trước năm 1530 sau công nguyên (AD). **Đ/A: CÁC CHỮ NGHỆ THUẬT.** Câu 67: Thuộc tính nào định nghĩa CSS ngay trong 1 tag? **Đ/A: style** Câu 68: Biểu diễn một khu vực địa lý bằng cách chia thành ma trận các ô vuông là gì? **Đ/A: raster** Câu 69: Một định nghĩa đơn giản về phân tích không gian là?",
@@ -5257,7 +5881,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: SP nào không phải là sp của th..."
   },
   {
-    "id": 398,
+    "id": 457,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để gộp 2 hay nhiều cột liên tiếp trong cùng một dòng của bảng thành cột duy nhất ta dùng thuộc tính: **Đ/A: colspan** Câu 71: Wordpress sd hệ quản trị cơ sở dữ liệu **Đ/A: MYSOL** Câu 72: Công cụ phân tích dữ liệu là **Đ/A: mô hình không gian ( spatial modeling) và khai phá dữ liệu ( date mining).**",
@@ -5268,7 +5892,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML để gộp 2 hay nhiều ..."
   },
   {
-    "id": 399,
+    "id": 458,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Mộ lớp bản đồ dùng để biểu diễn các quận của thành phố thì loại dữ liệu nào thích hợp nhất **Đ/A: point** Câu 74: Wordpress dùng để **Đ/A: tạo một website** Câu 75: Thuộc tính nào thay đổi kích cỡ chữ **Đ/A: font-size**",
@@ -5279,7 +5903,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Mộ lớp bản đồ dùng để biểu diễ..."
   },
   {
-    "id": 400,
+    "id": 459,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Cho 2 phát biểu về Ruler như sau: “ Phát biểu 1: có 2 thanh thước đo, 1 nằm ngang phía trên file ảnh và một nằm dọc phía dưới file ảnh”, “ phát biểu 2: mặc định gốc toạ độ sẽ trùng với góc trái của file ảnh, nếu ảnh bị xoay một góc nào đó thì góc toạ độ sẽ trùng với góc trên trái của khung tứ giác bao quanh file ảnh”. **Đ/A: 2 phát biểu đều đúng.** Câu 77: Trong năm thành phần cấu thành GIS: PHẦN MỀM, PHẦN CỨNG, DỮ LIẸU. Thành phần nào qtrong nhất **Đ/A: dữ liệu** Câu 78: đâu là tag tạo ra liên kết đến email?",
@@ -5290,7 +5914,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Cho 2 phát biểu về Ruler như s..."
   },
   {
-    "id": 401,
+    "id": 460,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "hệ thống gis là gì **Đ/A: một hệ thống thông tin địa lý cung cấp các công cụ** **để tạo, phân tích, và chia sẻ thông tin địa lý giúp trả lời các** **câu hỏi và đưa ra quyết định địa lý.**",
@@ -5301,7 +5925,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: hệ thống gis là gì **Đ/A: một ..."
   },
   {
-    "id": 402,
+    "id": 461,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khi Mean và Median xấp xỉ nhau --> số liệu cân đối, ngược lại --> số liệu không cân đối. + Vì Mean = ……xấp xỉ Median …..nên số liệu …… là cân đối. + Vì Mean = ……khác Median …..nên số liệu …… là không cân đối.",
@@ -5312,7 +5936,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi Mean và Median xấp xỉ nhau..."
   },
   {
-    "id": 403,
+    "id": 462,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Tính hệ số biến động CV = Standard Deviation/Mean. Nếu CV <=0.3 --> số liệu là tập trung, ngược lại --> số liệu là phân tán. + Vì hệ số biến động CV =……. <0.3 è nên số liệu …….. là tập trung. + Vì hệ số biến động CV =……. >=0.3 è nên số liệu …….. là phân tán",
@@ -5323,7 +5947,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tính hệ số biến động CV = Stan..."
   },
   {
-    "id": 404,
+    "id": 463,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "+ Vì Kurtosis = ……. thuộc đoạn [….,…] nên độ nhọn xấp xỉ chuẩn. + Vì Kurtosis = ……..không thuộc đoạn [….,…] nên độ nhọn không + Vì Kurtosis < 0 nên đường mật độ phân phối của số liệu Dài bông tù hơn so với đường mật độ phân phối chuẩn. + Vì Kurtosis > 0 nên đường mật độ phân phối của số liệu Dài bông nhọn hơn so với đường mật độ phân phối chuẩn. + Vì Skewness = …….thuộc đoạn [….,…] nên độ lệch xấp xỉ chuẩn. + Vì Skewness = …….không thuộc đoạn [….,…] nên độ lệch không + Vì Skewness =…….> 0 nên đường mật độ phân phối của số liệu Dài bông",
@@ -5334,7 +5958,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: + Vì Kurtosis = ……. thuộc đoạn..."
   },
   {
-    "id": 405,
+    "id": 464,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khoảng tin cậy cho giá trị trung bình Mean: (Cận dưới, Cận trên) + Cận dưới: =Mean-Confidence Level + Cận trên: =Mean+Confidence Level",
@@ -5345,7 +5969,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Khoảng tin cậy cho giá trị tru..."
   },
   {
-    "id": 406,
+    "id": 465,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Tần suất xuất hiện của số liệu được đặt ngang hàng với cận trên của khoảng. Ví dụ, tần suất xuất hiện của số liệu trong khoảng (…, …] là H.",
@@ -5356,7 +5980,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tần suất xuất hiện của số liệu..."
   },
   {
-    "id": 407,
+    "id": 466,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Số liệu tập trung nhiều nhất trong các khoảng (…,…] và (…,…].",
@@ -5367,7 +5991,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Số liệu tập trung nhiều nhất t..."
   },
   {
-    "id": 408,
+    "id": 467,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Dựa vào tổ chức đồ, ta thấy số liệu trên tuân theo phân phối chuẩn (do đồ thị có dạng hình chuông). ***Hồi quy tuyến tính** -Bố trí dữ liệu: Dữ liệu của các nhân tố chỉ được phép bố trí theo cột, không được bố trí theo dòng. -Vào thẻ DATA --> Data Analysis --> Regression --> OK. -Input Y..: Chọn trường cần tính. -Input X…: Chọn trường",
@@ -5378,7 +6002,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dựa vào tổ chức đồ, ta thấy số..."
   },
   {
-    "id": 409,
+    "id": 468,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "+ Vì Multiple R = ….. >= 0.7 nên mô hình hồi quy tuyến tính là thích hợp. + Vì Multiple R = ….. < 0.7 nên mô hình hồi quy tuyến tính là không thích hợp.",
@@ -5389,7 +6013,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: + Vì Multiple R = ….. >= 0.7 n..."
   },
   {
-    "id": 410,
+    "id": 469,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Vì R Square = …… nên …….% sự biến động của ….. là do các yếu tố…..gây ra + Vì Adjusted R Square = ……. không sát gần với R Square nên không phải tất cả các biến độc lập đưa vào đều thực sự cần thiết. + Vì Adjusted R Square = ……. sát gần với R Square nên tất cả các biến độc lập đưa vào là cần thiết.",
@@ -5400,7 +6024,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Vì R Square = …… nên …….% sự b..."
   },
   {
-    "id": 411,
+    "id": 470,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "+ Vì Significance F = ……< mức ý nghĩa 0.05 nên phương trình hồi quy tuyến tính được chấp nhận. + Vì Significance F = ……> mức ý nghĩa 0.05 nên phương trình hồi quy tuyến tính không được chấp nhận.",
@@ -5411,7 +6035,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: + Vì Significance F = ……< mức ..."
   },
   {
-    "id": 412,
+    "id": 471,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Viết phương trình dựa vào các hệ số trong cột Coefficients. + Trường cần tính = trường phụ thuộc + Intercept (VD: năng suất = 0.02 SPHOTO MẠNH HÀOố bông + 0.07568 P1000 +",
@@ -5422,7 +6046,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Viết phương trình dựa vào các ..."
   },
   {
-    "id": 413,
+    "id": 472,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Một trong những cách mà ICT có thể giúp ngăn ngừa và giảm tổn thất cho cây trồng **Lên kế hoạch tưới nước** Câu 2: ICT đang tích hợp vào các dịnh vụ tư vấn nông thôn qua các kênh **Tất cả các phương án trên** Câu 3: Trong HTML để định dạng tên font. Chữ cho đoạn văn bản ‘Arial’ Ta dùng cú pháp **<font-family= ‘Arial”>** Câu 5: Trong CSS Để định dạng ký tự thành ký tự in thường ta dùng cú pháp nào **Text- transform; lowercase** Câu 6: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới **In ấn** Câu 7: Mạng cảm biến không dây WSN là gì? **WSN là một nhóm các thiết bị cảm biến nhỏ hoặc các nút, thu thập dữ liệu ở**PHOTO MẠNH HÀO **một vị trí nhất định. Các nút này sau đó gửi dữ liệu thô đến một trạm cơ sở** **trong mạng, sau đó dữ liệu được truyền đến một máy tính trung tâm thực** **hiện phân tích và trích xuất thôn**",
@@ -5433,7 +6057,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Một trong những cách mà ICT có..."
   },
   {
-    "id": 414,
+    "id": 473,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Nội suy không gian là gi? **Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết** Câu 9: Trong khi thiết kế form để tạo tùy chọn radio button ta dùng cú pháp nào? **<input type=\"radio\">** Câu 10: Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây? **Tạo đa giác Thiessen (Sơ đồ Voronal)**",
@@ -5444,7 +6068,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nội suy không gian là gi? **Ướ..."
   },
   {
-    "id": 415,
+    "id": 474,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Quản lí thủy lợi DOQ là 1 tính năng của **GIS** Câu 13: Mã màu #FFFFFF là mã của màu gì? trong photoshop là: **White** Câu 14: Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến? **Thời tiết** Câu 15: Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ? **<bgsound>**",
@@ -5455,7 +6079,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Quản lí thủy lợi DOQ là 1 tính..."
   },
   {
-    "id": 416,
+    "id": 475,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để ẩn hoặc hiện thanh công cụ thì làm cách nào? **View/tool box** Câu 17: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? **Resolution** Câu 18: Công nghệ thông tin và truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào? **Thiết bị, công cụ và ứng dụng** Câu 19: ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh? **Tất cả các phương án trên** Câu 20: Ví dụ nào dưới đây không phải là bài toán phân tích mạng lưới trong GIS? **Tạo vùng đệm** Câu 21: Bộ công cụ marquee tool có thể tạo vùng chọn theo:",
@@ -5466,7 +6090,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để ẩn hoặc hiện thanh công cụ ..."
   },
   {
-    "id": 417,
+    "id": 476,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Đâu là ví dụ về ứng dụng của GIS **Tất cả các đáp án trên** Câu 23: Để tạo ra bản đồ đầu ra chứa một phần bản đồ gốc chúng ta sử dụng kĩ thuật phân tích liền kề nào? **kĩ thuật cắt ( clip)** Câu 24: Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ \"Tìm kiếm\" ta dùng cú pháp nào sau đây ? **<input type=\"submit\" value=\"Tim kiếm'>** Câu 25: Phần mềm nào dưới đây là trình duyệt Web **Google chrome** Câu 26: Thao tác vào menu Select/Deselection để làm gì? **Hủy vùng chọn** Câu 27: Đâu là ví dụ về ứng dụng của mô hình DEM? **tất cả các Ý trên** Câu 28: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin này không được hiển thị lên trang web) được đặt trong **Cặp thẻ <head>** Câu 29: Để cắt xén vùng ảnh ta chọn công cụ nào? **Crop tool** Câu 30: Trong HTML, để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tỉnh **bgcolor**",
@@ -5477,7 +6101,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là ví dụ về ứng dụng của G..."
   },
   {
-    "id": 418,
+    "id": 477,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Đâu là ví dụ về thu nhập dữ liệu cho quá trình lập mô hình DEM ? **Tất cả các đáp án trên** Câu 32: Chức năng Gradient overlay tạo hiệu ứng gì cho lớp ảnh **Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp** Câu 33: Chức năng Inner shadow để tạo hiệu ứng gì cho lớp ảnh **Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp** Câu 34: Để biểu diễn một điểm trong mô hình cấu trúc Spaghetti ta làm thế nào? **Một cấp toạ độ x,y** Câu 35: Các đường kinh tuyến có đặc điểm gì? **Là các nửa đường tròn theo hướng bắc- nam** Câu 36: xác định tuyến đường cho các xe của một công ty để phân phối sản phẩm đến các đại lý là bài toàn phân tích gì? **Định tuyến phương tiện** 37 Thiết bị nào hỗ trợ cho việc nhập dữ liệu GIS?PHOTO MẠNH HÀO **Tất cả các đáp án trên** 38Phần mềm nào dưới đây là trình duyệt web **Google Chrome** Câu 40: Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là: **Quản lý thủy lợi, công nghệ sinh học, quản lý sâu bệnh và đánh giá đất, cải** **thiện chất dinh dưỡng và quản lý đất đai, cải thiện thị trường và các cơ sở lưu** **trữ sáng tạo.**",
@@ -5488,7 +6112,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là ví dụ về thu nhập dữ li..."
   },
   {
-    "id": 419,
+    "id": 478,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Nhóm công cụ vùng chọn Lassol Tool gồm có các công cụ vùng chọn nào: **Lassol tool, Polygonal lassol tool** Câu 80: Chọn đáp án đúng nhất: RML là viết tắt của từ nào",
@@ -5499,7 +6123,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nhóm công cụ vùng chọn Lassol ..."
   },
   {
-    "id": 420,
+    "id": 479,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng Stroke tạo hiệu ứng gì cho lớp ảnh?",
@@ -5510,7 +6134,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Stroke tạo hiệu ứng ..."
   },
   {
-    "id": 421,
+    "id": 480,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER **SHP** Câu 5: Chương trình được sử dụng để truy cập vào các trang web được gọi là **Trình duyệt Web** Tổ hợp phím tắt Ctrl+N trong Photoshop dùng để làm gì? **Tạo tiệp tin mới**",
@@ -5521,7 +6145,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Kiểu tệp nào sau đây không phả..."
   },
   {
-    "id": 422,
+    "id": 481,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "SQL là gì **Ngôn ngữ truy vấn có cấu trúc**",
@@ -5532,7 +6156,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: SQL là gì **Ngôn ngữ truy vấn ..."
   },
   {
-    "id": 423,
+    "id": 482,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để phân tích số ca tử vong trong khu vực xảy ra dịch tả chúng ta sử dụng kĩ thuật phân tích chồng lớp nào? **Tất cả các đáp án trên**",
@@ -5543,7 +6167,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Để phân tích số ca tử vong tro..."
   },
   {
-    "id": 424,
+    "id": 483,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML khi thiết kế bảng dữ liệu để tạo một ô của bảng Ta dùng thẻ nào sau đây **<td>**",
@@ -5554,7 +6178,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML khi thiết kế bảng d..."
   },
   {
-    "id": 425,
+    "id": 484,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Tại sao CNTT ứng dụng trong nông nghiệp? Chọn phương án sai **Mô hình kinh doanh và quan hệ đối tác sáng tạo**",
@@ -5565,7 +6189,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Tại sao CNTT ứng dụng trong nô..."
   },
   {
-    "id": 426,
+    "id": 485,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML, cú pháp nào sau đây để tạo danh sách liệt kê mà ở đầu mỗi phần tử được đánh dấu (bullet) bằng một biểu tượng hình vuông **<UL type='square'>**",
@@ -5576,7 +6200,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, cú pháp nào sau đâ..."
   },
   {
-    "id": 427,
+    "id": 486,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Dự án Dải tần số thấp được thí điểm ở đâu **Hà Lan**",
@@ -5587,7 +6211,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Dự án Dải tần số thấp được thí..."
   },
   {
-    "id": 428,
+    "id": 487,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nông nghiệp chính xác đã được áp dụng cho?",
@@ -5598,7 +6222,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nông nghiệp chính xác đã được ..."
   },
   {
-    "id": 429,
+    "id": 488,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "mạng lưới các thủ đô của các quốc gia trên thế giới biểu diễn như thế nào trong GIS **dạng điểm**",
@@ -5609,7 +6233,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: mạng lưới các thủ đô của các q..."
   },
   {
-    "id": 430,
+    "id": 489,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để định dạng chữ in nghiêng cho văn bản ta dùng thuộc tínhPHOTO MẠNH HÀO nào **font- style**",
@@ -5620,7 +6244,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để định dạng chữ in ..."
   },
   {
-    "id": 431,
+    "id": 490,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS, để thiết lập vùng đệm dày cho mô hình hộp ta dùng thuộc tính nào? **padding-bottom**",
@@ -5631,7 +6255,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập vùng đ..."
   },
   {
-    "id": 432,
+    "id": 491,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chức năng Rotate 90CW có tác dụng để làm gì?",
@@ -5642,7 +6266,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Rotate 90CW có tác d..."
   },
   {
-    "id": 433,
+    "id": 492,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Quản lý thuỷ lợi là một tính năng của ? **GIS**",
@@ -5653,7 +6277,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Quản lý thuỷ lợi là một tính n..."
   },
   {
-    "id": 434,
+    "id": 493,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào? **border-left-width**",
@@ -5664,7 +6288,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để chỉ thiết lập duy..."
   },
   {
-    "id": 435,
+    "id": 494,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thao tác vào view/show/grid để hiển thị cái gì?",
@@ -5675,7 +6299,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào view/show/grid để..."
   },
   {
-    "id": 436,
+    "id": 495,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Nhóm công cụ vùng chọn Marquee Tool gồm có các công cụ vùng chọn nào **Rectangular maquee tool, Elliptical maquee tool,**",
@@ -5686,7 +6310,7 @@ const KNOWLEDGE_DATA = [
     "memory_hook": "💡 Ghi nhớ từ khóa: Nhóm công cụ vùng chọn Marquee..."
   },
   {
-    "id": 437,
+    "id": 496,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Với múi chiếu 6 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi? **60 múi**PHOTO MẠNH HÀO âu 77: Các nhà phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
