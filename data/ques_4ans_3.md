@@ -1,19 +1,17 @@
-ĐỀ TIN LÝ THUYẾT MỚI Câu 1: Một Trong những cách mà ICT có thể giúp ngăn ngừa và giảm tổn thất cho cây trồng
-
+ĐỀ TIN LÝ THUYẾT MỚI 
+Câu 1: Một Trong những cách mà ICT có thể giúp ngăn ngừa và giảm tổn thất cho cây trồng
 - A.Các khoản đầu tư được lên kế hoạch tốt
 - B.Xử lý đất
 - C.Lên kế hoạch tưới nước
 - D.Các cảnh báo địa chấn
+
 Câu 2: lượng cacbon hữu cơ có trong đất phụ thuộc vào
-
 - Lược nước
-# PHOTO MẠNH HÀO
-
 - Loại đất
 - Phương pháp canh tác
 - Tất cả đáp án trên
-Câu 3: Trong HTML Để định dạng tên font. Chữ cho đoạn văn bản ‘Arial’ Ta dùng cú pháp
 
+Câu 3: Trong HTML Để định dạng tên font. Chữ cho đoạn văn bản ‘Arial’ Ta dùng cú pháp
 - <font-family= ‘Arial”> <font-face= ‘Arial”>
 - <font-name= ‘Arial”>
 - <font= ‘Arial”> Câu 4: Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER JPEG
@@ -23,27 +21,22 @@ Câu 3: Trong HTML Để định dạng tên font. Chữ cho đoạn văn bản 
 Câu5: trong CSS Để định dạng ký tự thành ký tự in thường ta dùng cú pháp nào
 
 - Text-transform; lowercase
-#### PHOTO MẠNH HÀO-Zalo: 0969354013
-
 - Font-style; lowercase
 - Tool-style; lowercase
 - Text-transform; uppercase
-Câu 6: Tổ hợp phím tắt ctrl+n trong Photoshop dùng để làm gì?
 
+Câu 6: Tổ hợp phím tắt ctrl+n trong Photoshop dùng để làm gì?
 - A.Đóng tiệp tin đang mở
 - B lưu tệp tin
 - C Tạo tiệp tin mới
 - D Mở tệp tin ảnh đã có trong máy tính
 Câu 7:Mạng cầu bến không dây WSN là gì?
-
-# PHOTO MẠNH HÀO
-
 - Là các thiết bị được cắm vào để xác định độ ẩm của đất
 - Là chương trình Ứng dụng người nông dân đăng ký sử dụng trên điện thoại để biết giá của nông sản hằng ngày
 - Là một nhóm các thiết bị cảm biến nhỏ hoặc các nút
 - đáp án dài nhất là khoanh nhé.
-Câu 8: Công Cụ dodge took dùng để làm gì?
 
+Câu 8: Công Cụ dodge took dùng để làm gì?
 - A Tạo vết xước
 - B tạo độ sáng
 - C tạo độ mờ.
@@ -65,12 +58,9 @@ Câu 11: Chức năng Gradient overlay tạo hiệu ứng gì cho lớp ảnh
 
 - Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp
 - Tạo hiệu ứng phủ màu trơn/trăng cho phần ảnh của lớp
-- Tạo hiệu đường vi
-# PHOTO MẠNH HÀO
-
-ền cho phần ảnh của lớp
-
+- Tạo hiệu đường viền cho phần ảnh của lớp
 - Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp
+
 Câu 12: các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách A Tăng nguồn nhân lực cho sản xuất nông nghiệp B tăng diện tích đất cho sản xuất nông nghiệp C Liên kết công nghệ cho năng suất nông nghiệp với nghệ thông tin và truyền thông (ICT) D Xóa bỏ dần các hình thức hộ gia đình và thay vào đó là các trang trại tập trung Câu 13:Mã máu #FFFFFF là mã của màu gì? trong photoshop là:
 
 - White
@@ -84,19 +74,20 @@ Câu 14: Để xóa bỏ vùng ranh giới không cần thiết giữa các vùn
 - phép phân tích hoà tan
 - phép phân tích loại bỏ
 - phép phân tích cắt
-Câu 15: Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ? A <bg-sound>
-
-# PHOTO MẠNH HÀO
-
-B <sound> C <blackground-sound> D <bgsound> Câu 16:ICT có thể ngăn ngừa và giảm tổn thất cho cây trồng thông qua?
+Câu 15: Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ? 
+A <bg-sound>
+B <sound> 
+C <blackground-sound> 
+D <bgsound> 
+Câu 16:ICT có thể ngăn ngừa và giảm tổn thất cho cây trồng thông qua?
 
 - A các cảnh báo thảm họa hoặc các cảnh báo tức thời nhạy cảm về thời gian
 - B Các cảnh báo phòng chống dịch bệnh
 - C Các khoản đầu tư được lên kế hoạch tốt và các cảnh báo thảm họa Hoặc các cảnh báo thảm họa tức thời nhạy cảm về thời gian
 - D các khoản đầu tư Được lên kế hoạch tốt
-Câu 17: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolution
+Câu 17: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight 
 
-height Câu 18.Menu nào để thao tác với các lớp ảnh
+Câu 18.Menu nào để thao tác với các lớp ảnh
 
 - A View
 - B window
@@ -104,9 +95,7 @@ height Câu 18.Menu nào để thao tác với các lớp ảnh
 - D layer
 Câu 19: ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh?
 
-- Tin nhắn văn bản/ video
-# PHOTO MẠNH HÀO
-
+- A Tin nhắn văn bản/ video
 - B Internet/ mobile
 - C radio/ tv/ video/ bản in/ thư viện
 - D tất cả các phương án trên
@@ -135,7 +124,7 @@ Câu 23 để tạo ra bản đồ đầu ra chứa một phần bản đồ g�
 - B kĩ thuật hòa tan ( dissolve)
 - C kĩ thuật cắt ( clip)
 - D kĩ thuật trộn (merge)
-# PHOTO MẠNH HÀO
+
 
 Câu 24: các đường vĩ tuyến có đặc điểm gì?
 
@@ -158,21 +147,15 @@ Câu 27. Đâu là ví dụ về ứng dụng của mô hình DEM?
 - tất cả các Ý trên
 Câu 28: nông nghiệp (haycanh tác) chính xác là gì
 
-# PHOTO MẠNH HÀO
+
 
 - nuôi trồng theo đúng mật độ/ khoảng cách yêu cầu
 - Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản lý lĩnh vực riêng biệt về khu vực
 - Sử dụng phân bón, thuốc bảo vệ thực vật hữu cơ
 - Gồm tất cả các phương án trên
-Câu 29: để cắt xén vùng ảnh ta chọn công cụ nào
 
-#### Crop tool
 
-Opacity
 
-#### Clone stamp tool
-
-#### Eraser tool
 
 Câu 30: dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào
 
@@ -189,7 +172,7 @@ Câu 30: dữ liệu GIS được lưu giữ trong máy tính dưới dạng nà
 - Tất cả các đáp án trên
 32 Để phân tích số ca tử vong trong khu vực xảy ra dịch tả chúng ta sử dụng kĩ thuật phân tích chồng lớp nào?
 
-# PHOTO MẠNH HÀO
+
 
 - trồng lớp vùng trên vùng o Chồng lớp điểm trong vùng o Chồng lớp đường trong vùng o Tất cả các đáp án trên
 Câu 33: chúc năng Inner shadow để tạo hiệu ứng gì cho lớp ảnh
@@ -211,11 +194,7 @@ Câu 35: các đường kinh tuyến có đặc điểm gì?
 - Là các đường tròn theo hướng bắc nam
 - Là các đường tròn theo hướng đông tây
 - Là các nửa đường tròn theo hướng đông tây
-Câu 36: trong HTML Đ
-
-# PHOTO MẠNH HÀO
-
-ể tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bản ta dùng thuộc tính
+Câu 36: trong HTML Để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bản ta dùng thuộc tính
 
 - color
 - bgcolor
@@ -228,98 +207,96 @@ Câu 37: thiết bị nào hỗ trợ cho việc nhập dữ liệu GIS
 - Microphone
 - Tất cả các đáp án trên
 Câu:38 số nhóm ứng dụng của GIS là bao nhiêu
-
-- 5 •
-
+- 4
+- 5 
 - 3
 - 2
-39 công cụ move tool có tác dụng
-
+Câu 39 công cụ move tool có tác dụng
 - Tạo viên vùng ảnh
 - di chuyển ảnh.
 - Tô vẽ hình ảnh
 - sao chép ảnh
-40 Phân tích dữ liệu GIS là gì
 
-# PHOTO MẠNH HÀO
-
+Câu 40 Phân tích dữ liệu GIS là gì
 - Là quá trình thu nhập dữ liệu để phục vụ cho việc đưa ra thông tin hữu ích
 - Là quá trình lưu trữ dữ liệu nhằm phục vụ cho quá trình triển khai hoạt động GIS
 - Là quá trình kiểm tra làm sạch chuyển đổi và mô hình hoá dữ liệu GIS
 - Tất cả các phương án trên
-41 Trong HTML phát biểu nào sau đây là sai
+Câu 41 Trong HTML phát biểu nào sau đây là sai
 
 - có một số trường hợp thẻ HTML chỉ có thẻ mở không cần thẻ đóng
 - HTML cho phép các thẻ được lồng nhau nhiều cấp độ
 - HTML không phân biệt chữ hoa và chữ thường
 - Thẻ HTML bắt buộc phải có một cặp thẻ gồm thẻ mở vào thẻ đóng
-42 dự án Dải tần số thấp được thí điểm ở đâu
 
+Câu 42 dự án Dải tần số thấp được thí điểm ở đâu
 - Hà Lan
 - Nhật Bản
 - Hoa Kỳ
 - Đan Mạch
 
-43 có bao nhiêu bài toán phân tích chồng lớp trong GIS
-
+Câu 43 có bao nhiêu bài toán phân tích chồng lớp trong GIS
 - 3
 - 5
 - 4
 - 2
-44 mạng lưới các thủ đô của các quốc gia trên thế giới biểu diễn như thế nào trong GIS
+Câu 44 mạng lưới các thủ đô của các quốc gia trên thế giới biểu diễn như thế nào trong GIS
 
-- dạng vùng
-# PHOTO MẠNH HÀO
-
+- dạng vùn
 - dạng điểm
 - dạng đường
 - tất cả các đáp án trên
-45 các công cụ giúp người dùng nhận được các thông tin sau phân tích:
+
+Câu 45 các công cụ giúp người dùng nhận được các thông tin sau phân tích:
 
 - SMS, Radio, Knowledge management system, Wifi
 - Radio, Knowledge management system
 - SMS, Wifi
 - SMS, Bluetooth
-#### 46 SQL LÀ GÌ ?
+
+Câu 46 SQL LÀ GÌ ?
 
 - Ngôn ngữ truy vấn không gian
 - ngôn ngữ truy vấn có cấu trúc
 - Hệ quản trị dữ liệu không gian
 - tất cả các đáp án trên đều đúng
-47 Chỉ ra đâu không phải là một lý do để ứng dụng công nghệ thông tin trong nông nghiệp
+
+Câu 47 Chỉ ra đâu không phải là một lý do để ứng dụng công nghệ thông tin trong nông nghiệp
 
 - các công cụ thích ứng và giá cả phải chăng
 - Kết nối chi phí thấp và phổ biến
 - tập trung hóa thông tin
 - Những tiến bộ trong lưu trữ và trao đổi dữ liệu
 - Mô hình kinh doanh và quan hệ đối tác sáng tạo
-48 Trong CSS để định dạng chữ in nghiêng cho văn bản ta dùng thuộc tính nào
+Câu 48 Trong CSS để định dạng chữ in nghiêng cho văn bản ta dùng thuộc tính nào
 
 - font-size
 - font- italic
 - font- decorationPHOTO MẠNH HÀO
 - font-style
-49 Bản đồ mô tả các loại hình sử dụng đất của Việt Nam được biểu diễn dưới dạng nào
+Câu 49 Bản đồ mô tả các loại hình sử dụng đất của Việt Nam được biểu diễn dưới dạng nào
 
 - dạng đường
 - dạng điểm
 - dạng vùng
-- tất cả đáp án trên đều đúng 50 Ý nghĩa của việc quản lý dinh dưỡng tối ưu là
+- tất cả đáp án trên đều đúng 
+
+Câu 50 Ý nghĩa của việc quản lý dinh dưỡng tối ưu là
 - A.Tăng năng suất, cải thiện sức khỏe đất
 - B.Làm giảm chi phí đầu tư vào phân bón
 - C.Hạn chế sản xuất sinh khối cây trồng và làm giảm hàm lượng cacbon trong đất
 - Cả hai đáp án A và B đều đúng
 - cả hai đáp án A B và C đều đúng
 
-51 Trong CSS để thiết lập màu sắc của cả 4 đường biên cho một thành phần trong một khai báo ta dùng
+Câu 51 Trong CSS để thiết lập màu sắc của cả 4 đường biên cho một thành phần trong một khai báo ta dùng
 
 - Color
 - Style-color
 - Border-color
 - Color-Border
-52 WSN là viết tắt của
+Câu 52 WSN là viết tắt của
 
-# PHOTO MẠNH HÀO
+
 
 - Wireless Sensor Network
 - Wireless Sensors Network
@@ -331,28 +308,26 @@ Câu:38 số nhóm ứng dụng của GIS là bao nhiêu
 - Lassol tool; Polygonal Lassol tool;
 - Magic wand tool; Quick selection tool
 - Rectangular maquee tool; Elliptical maquee tool;
-54 đâu là cách viết đúng của một địa chỉ URL
+Câu 54 đâu là cách viết đúng của một địa chỉ URL
 
 - https.vnua.edu.vn
 - [https://vnua.edu.vn](https://vnua.edu.vn)
 - https:vnua.edu.vn
 - https//vnua.edu.vn
 
-55 chương trình được sử dụng để truy cập vào các trang Web gọi là
+Câu 55 chương trình được sử dụng để truy cập vào các trang Web gọi là
 
 - Trình duyệt Web
 - trình lướt Web
 - chương trình xem Web
 - Bộ duyệt web
-56 quản lý thuỷ lợi là một tính năng của ?
+Câu 56 quản lý thuỷ lợi là một tính năng của ?
 
 - ARTEMIS
 - GIS
-# PHOTO MẠNH HÀO
-
 - GPS
 - NOAA
-#### 57 WSN là gì?
+Câu 57 WSN là gì?
 
 A WSN là chạm cơ sở hoạt động như một cánh cửa vào internet ( thường là mạng cục bộ) cung cấp Cho các nhà khai thác quyền truy cập từ xa vào dữ liệu
 
@@ -364,75 +339,91 @@ D.WSN là Một nhóm các thiết bị cảm biến nhỏ hoặc các nút thu 
 - Blue
 - Whrite
 - Black
-60 thao tác vào view/show/grid để hiển thị cái gì?
+Câu 60 thao tác vào view/show/grid để hiển thị cái gì?
 
 - Hiện thanh công cụ
 - Hiện thanh thước
 - Hiện bảng màu
 - Hiện lướiPHOTO MẠNH HÀO
-61 Trong HTML thuộc tính nào của thẻ đoạn văn cho phép căn lề cho một đoạn văn bản
+Câu 61 Trong HTML thuộc tính nào của thẻ đoạn văn cho phép căn lề cho một đoạn văn bản
 
 A. align B align-text C valign D text-align
-62. đề ẩn hoặc hiện thanh công cụ ta làm cách nào? A File/ Tool box B Layer/ Tool box C Window/ Tool box D view/Tool box
-63.ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng, thông qua
-A.SMS B Internet, bảng tin trực tuyến, email, SMS C. Email D. Internet
-64. HTLM có mấy kiểu danh sách liệt kê
-A.2 B. 3 C. 4 D. 5
-65. Công cụ Burn tool dùng để làm gì?
+Câu 62 đề ẩn hoặc hiện thanh công cụ ta làm cách nào? 
+A File/ Tool box 
+B Layer/ Tool box 
+C Window/ Tool box 
+D view/Tool box
+
+Câu 63.ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng, thông qua
+A.SMS 
+B Internet, bảng tin trực tuyến, email, SMS 
+C. Email 
+D. Internet
+Câu 64. HTLM có mấy kiểu danh sách liệt kê
+A.2 
+B. 3 
+C. 4 
+D. 5
+Câu 65. Công cụ Burn tool dùng để làm gì?
 A.Tạo độ tối B. Tạo độ sắc nét cho vùng ảnh C. Tạo viết xước D. tạo độ mờ
 66.mạng lưới các con sông ở Việt Nam được biểu diễn như thế nào trong GIS?
 
 A Dạng vùng B Dạng đường C Dạng điểm D. Tất cả đáp án trên
 
-67. Công nghệ cảm biến nitơ được sử dụng để:
+Câu 67. Công nghệ cảm biến nitơ được sử dụng để:
 A.quản lý chất lượng dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng
 B.quản lý chất dinh dưỡng của cây trồng, vật nuôi
 C.lập bản đồ đất kỹ thuật số
 D. Tất cả các đáp án trên đều sai
-# PHOTO MẠNH HÀO
 
-68.Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?
+
+Câu 68.Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?
 A. position B blook C style D display
-69.Công nghệ Thông tin và Truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào?
+Câu 69.Công nghệ Thông tin và Truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào?
 A. thiết bị, công cụ và ứng dụng
 B.Thiết bị
 C.thiết bị, công cụ, ứng dụng và con người
 D. Thiết bị và công vụ
-70.Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu
+Câu 70.Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu
 A. Trong suốt quá trình nghiên cứu
 B. giai đoạn lập kế hoạch nghiên cứu
 
 C.Giai đoạn phổ biến kết quả nghiên cứu
 D. Giai đoạn thực hiện nghiên cứu
-71. Menu nào để thao tác lưu tập tin
+Câu 71. Menu nào để thao tác lưu tập tin
 A.Window
 B. view
 C. layer
 D. File
-# PHOTO MẠNH HÀO
 
-72.Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?
-A. Cảm biến từ xa B. Dự báo thời tiết C. Chuyển phát thư D. Hệ thống định vị toàn cầu
-73.Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian
-#### SAI Đúng
 
-74.Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)
+Câu 72.Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?
+A. Cảm biến từ xa 
+B. Dự báo thời tiết 
+C. Chuyển phát thư 
+D. Hệ thống định vị toàn cầu
+Câu 73.Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian
+Chưa có đáp án
+
+Câu 74.Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)
 A. Chế độ hiển thị toàn màn hình có kèo theo hiển thị Menu
 B. Chế độ hiển thị thông thường
 C. Chế độ hiển trị toàn màn hình
 D. Tất cả đều đúng
-75.Trong CSS để thiết lập chiều rộng cho một phần tử ta dùng thuộc tính nào?
+Câu 75.Trong CSS để thiết lập chiều rộng cho một phần tử ta dùng thuộc tính nào?
 
 A. padding B width C. margin D. height
-76. Công cụ Brightness and Contrast dùng để làm gì?
+Câu 76. Công cụ Brightness and Contrast dùng để làm gì?
 A. Tạo độ sáng theo kênh màu
 B. Đo độ sáng và độ tương phản
 C.Tạo độ sáng theo đồ thị
-D. Tất cả đều đúng Câu 79. <u>[https://vnua.edu.vn](https://vnua.edu.vn)</u> được gọi là
-# PHOTO MẠNH HÀO
+D. Tất cả đều đúng 
+Câu 79. <u>[https://vnua.edu.vn](https://vnua.edu.vn)</u> được gọi là
 
-A. tên miền B địa chỉ URL C. tên sever D tên giao thức
-80.Trong HTML,để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính
+A. tên miền B địa chỉ URL 
+C. tên sever D tên giao thức
+
+Câu 80.Trong HTML,để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính
 A. bordercolor B color C border-color D. Tất cả đều sai
 
 ### Đề cương tin đầu ra
@@ -440,34 +431,50 @@ A. bordercolor B color C border-color D. Tất cả đều sai
 #### Câu 1 : Dòng nào tuân theo đúng cú pháp của GSS ?
 
 #### A.body {color : black }
-
 C. {body:color = black(body }
-B. {body; color : black } D. body : color = black **Câu 2 : Trong HTML, để tạo một dòng trong bảng cho trang web ta dùng thẻ**
+B. {body; color : black } 
+D. body : color = black 
+
+**Câu 2 : Trong HTML, để tạo một dòng trong bảng cho trang web ta dùng thẻ**
 A.<TD> **C.<TR>**
-B.<Table> D.<TH> **Câu 3: Chức năng nào tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp**
-A.Inner shadow C.Satin
+B.<Table> D.<TH> 
+
+**Câu 3: Chức năng nào tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp**
+A.Inner shadow 
+C.Satin
 #### B. Drop shadow
 
 D. Outer glow
-# PHOTO MẠNH HÀO
+
 
 #### Câu 4 : Thao tác vào menu Select/load selection để làm gì ?
 
-A.Lựa vùng chọn đã chọn C.Hủy vùng chọn
+A.Lựa vùng chọn đã chọn 
+C.Hủy vùng chọn
 #### B.Lấy lại vùng chọn đã lưu
 
 D. Nghịch đảo vùng chọn
 #### Câu 5 : Thuộc tính nào làm chữ trong tag p trở thành chữ đậm
 
-A.{text-size: bold} **C.p{front-weight:bold}**
-B.<p style “front-size :bold”> D.<p style =“text-size :bold”> **Câu 6: Mặc định số mũ được sử dụng trong phương pháp IDW để tính** **trọng số các điểm mẫu là**
+A.{text-size: bold} 
+**C.p{front-weight:bold}**
+B.<p style “front-size :bold”> 
+D.<p style =“text-size :bold”>
+
+ **Câu 6: Mặc định số mũ được sử dụng trong phương pháp IDW để tính** **trọng số các điểm mẫu là**
 **A.Tạo vùng đêm ( Buffer)**
 C.Kỹ thuật cắt (Clip)
-B. Kỹ thuật trộn (Mege) D. Kỹ thuật hòa tan (Dissolve) **Câu 7 : Trong cấu trúc 1 tài liệu HTML, để quy định phần bắt đầu và kết** **thúc một trang web ta dùng cặp thẻ**
+B. Kỹ thuật trộn (Mege) D. Kỹ thuật hòa tan (Dissolve) 
+
+**Câu 7 : Trong cấu trúc 1 tài liệu HTML, để quy định phần bắt đầu và kết** **thúc một trang web ta dùng cặp thẻ**
 **A.cặp thẻ <html>**
 C.cặp thẻ <body>
-B. cặp thẻ <title> D. cặp thẻ <head> **Câu 8: Số nhóm ứng dụng của GIS là bao nhiêu**
-A.2 B.3 **C.4** D.5 **Câu 9 : Thao tác vào view/show/grid để hiển thị cái gì ?**
+B. cặp thẻ <title> D. cặp thẻ <head> 
+
+**Câu 8: Số nhóm ứng dụng của GIS là bao nhiêu**
+A.2 B.3 **C.4** D.5 
+
+**Câu 9 : Thao tác vào view/show/grid để hiển thị cái gì ?**
 A.hiện bảng màu C.hiện thanh trước
 
 #### B. hiện lưới
@@ -478,21 +485,32 @@ D. Hiện thanh công cụ
 #### A.Grams per square meter
 
 C.Grams per Cubic meter
-B. Grams per square D. Grams per square mile **Câu 11 : Chọn đáp án đúng nhất ,RML viết tắt của từ gì ?**
-#### A.Reuters market light
+B. Grams per square 
+D. Grams per square mile *
 
+*Câu 11 : Chọn đáp án đúng nhất ,RML viết tắt của từ gì ?**
+A.Reuters market light
 C.Ray mallock Ltd
-B. Right middle love D. Cả 3 đán trên **Câu 12 : Điền vào chỗ trống : Nhờ có ICT, dịch vụ tư vấn có thể khai thác**
+B. Right middle love 
+D. Cả 3 đán trên 
+
+**Câu 12 : Điền vào chỗ trống : Nhờ có ICT, dịch vụ tư vấn có thể khai thác**
 **phạm vi chuyên môn .........và cung cấp lời khuyên .........**
 
-A.hẹp/cụ thể hơn **C.rộng hơn / cụ thể, chính xác hơn**
-B. hẹp hơn / chính xác hơn D. Rộng hơn / tổng quát hơn
-# PHOTO MẠNH HÀO
+A.hẹp/cụ thể hơn 
+**C.rộng hơn / cụ thể, chính xác hơn**
+B. hẹp hơn / chính xác hơn 
+D. Rộng hơn / tổng quát hơn
+
 
 **Câu 13: Chọn đán đúng nhất. Các vấn đề của ICT ở vùng nông thôn ?**
 
-A.các thiết bị C.cơ sở hạ tầng
-B. dịch vụ **D. Cả 3 đán trên** **Câu 14 : Nông nghiệp ( hay canh tác ) chính xác là gì ?**
+A.các thiết bị 
+C.cơ sở hạ tầng
+B. dịch vụ 
+**D. Cả 3 đán trên** 
+
+**Câu 14 : Nông nghiệp ( hay canh tác ) chính xác là gì ?**
 A.sử dụng phân bón, thuốc bảo vệ thực vật hữu cơ
 B. Nuôi / trồng theo đúng mật độ / khoảng cách yêu cầu
 C.Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản li về các licnh vực riêng về khu vựcn
@@ -500,72 +518,93 @@ C.Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyế
 
 #### Câu 15 : Để bật / tắt tool box ta chọn lệnh
 
-A.Window/tools C.window/navigator
+A.Window/tools 
+C.window/navigator
 #### B. Window/tool box
-
 D. Cả 3 đán trên
 #### Câu 16: số nhóm ứng dụng của GIS là bao nhiêu
 
-A.3 **B.4** C.5 D.2 **Câu 17: Ngôn ngữ siêu văn bản được viết tắt là**
+A.3 **B.4** C.5 D.2 
+
+**Câu 17: Ngôn ngữ siêu văn bản được viết tắt là**
 A.URL **C.HTML**
-B. HTTP D. WWW **Câu 18: Trong khi thiết kế form, tạo 1 nút submit hiện thị trên trang web** **có chữ “Tìm kiếm” ta dùng cú pháp nào sau đây**
+B. HTTP D. WWW 
+
+**Câu 18: Trong khi thiết kế form, tạo 1 nút submit hiện thị trên trang web** **có chữ “Tìm kiếm” ta dùng cú pháp nào sau đây**
 
 A.<input type = ‘submit’ string= ‘tìm kiếm’>
 #### B.<input type = ‘submit’ value = ‘tìm kiếm’>
+C.<input type = ‘submit’ string= ‘tìm kiếm’>
+D<submit name = ‘ tìm kiếm’ >
 
-C.<input type = ‘submit’ string= ‘tìm kiếm’> D<submit name = ‘ tìm kiếm’ > **Câu 19 : Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí** **hậu đòi hỏi phải đầu tư liên tục**
+ **Câu 19 : Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí** **hậu đòi hỏi phải đầu tư liên tục**
 A.hệ thống giáo dục chính quy
 B. hệ thống giáo dục khing chính quy
 C.Phát triển nguồn nhân lực ngành CNTT
 #### D. phát triển nguồn nhânn lực nông nghiệp
 
+// Đây là câu tự luận 
 **Câu 20 : Điền vào chỗ trống : Nhờ có ICT, dich vục tư vấn có thể khai thác**
-
-# PHOTO MẠNH HÀO
-
 #### ấp lời khuyên cụ thể, chính xác hơn.
-
-|phạm vi chuyên môn .....và cung c||
-|---|---|
-|A.chính xác hơn|C.rộng hơn|
-|B.hẹp hơn|D. Tổng quát hơn|
 
 #### Câu 21 : phát biểu nào sau đây sai :
 
 **A.tên của layer mặc định hệ thống đặt khi tạo ra 1 layer mới là ‘layer...**’
 B. khi mở 1 file nào đó ra mặc định hệ thống sẽ coi nó là layer background
 C.có thể thay đổi tên mặc định thành tên phù hợp với đối tượng được lưu trữ trong layer đó
-D. tên của các layer trong 1 file tài liệu không được phép trùng nhau **Câu 22 : Canh tác qua công nghệ vệ tinh sử dụng công nghệ nào ?**
-A.GPS C.GIS
-B.công nghệ tỉ lệ biến đổi **D. Cả 3 đán trên** **Câu 23: ứng dụng được sử dụng để phân tích dữ liệu**
-A.Google Driver C.Wiki
-B.iFromBuilder **D. Genstat** **Câu 24 : C S S dùng để áp dụng duy nhất cho 1 thẻ trên web là**
-#### A.ID selector
+D. tên của các layer trong 1 file tài liệu không được phép trùng nhau 
 
+
+**Câu 22 : Canh tác qua công nghệ vệ tinh sử dụng công nghệ nào ?**
+A.GPS C.GIS
+B.công nghệ tỉ lệ biến đổi **D. Cả 3 đán trên** *
+
+*Câu 23: ứng dụng được sử dụng để phân tích dữ liệu**
+A.Google Driver 
+C.Wiki
+B.iFromBuilder 
+**D. Genstat** **
+
+Câu 24 : C S S dùng để áp dụng duy nhất cho 1 thẻ trên web là**
+** A.ID selector
 C.Html element selector
-B. Name selector D. Class selector
+B. Name selector 
+D. Class selector
 
 **Câu 25 : Trong HTML, khi thiết kế bảng dữ liệu, để tạo ra một ô của bảng** **ta dùng thẻ nào sau đây ?**
 
-A.<tr> C.<cell>
-**B.<td>** D. <table-cell> **Câu 26 : Nhóm công cụ vùng chọn Lassol tool gồm có các công cụ vùng chọn nào :**
+A.<tr> 
+C.<cell>
+**B.<td>** 
+D. <table-cell> 
+
+**Câu 26 : Nhóm công cụ vùng chọn Lassol tool gồm có các công cụ vùng chọn nào :**
 A.Rectangular maquee tool; Elliptical maquee tool
 B. Magic wand tool; Quick selection tool
 C.Magnetic tool; Polygonal lassol tool
-**D. tất cả các đán trên** **Câu 27: Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là 1** **ví dụ của phân tích không giang**
-# PHOTO MẠNH HÀO
+**D. tất cả các đán trên** *
 
-A.sai **B. Đúng** **Câu 28 : Để tạo hành lang 20m xung quanh chân đê nhằm tạo danh giới** **bảo vệ đê .Chúng ta sử dụng kĩ thuật phân tích nào ?**
+*Câu 27: Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là 1** **ví dụ của phân tích không giang**
+
+
+A.sai 
+***B. Đúng** *
+*Câu 28 : Để tạo hành lang 20m xung quanh chân đê nhằm tạo danh giới** **bảo vệ đê .Chúng ta sử dụng kĩ thuật phân tích nào ?**
 **A.tạo vùng đệm (buffer )**
 C.kĩ thuật hòa tan ( Dissolve)
-B.kĩ thuật trộn ( merge ) D. Kĩ thuật cắt (clip) **Câu 29 : Nhóm công cụ vùng chọn Marquee Tool gồm các công cụ vùng chọn nào ?**
+B.kĩ thuật trộn ( merge ) D. Kĩ thuật cắt (clip) 
+
+**Câu 29 : Nhóm công cụ vùng chọn Marquee Tool gồm các công cụ vùng chọn nào ?**
 A.Magic wand tool, Quick selection tool
 B. Lassol tool; Polygonal lassol tool
 #### C. Rectangular maquee tool; Elliptical maquee tool
+D. tất cả đều sai 
 
-D. tất cả đều sai **Câu 30 : Thuộc tính nào thay đổi cỡ chữ**
+**Câu 30 : Thuộc tính nào thay đổi cỡ chữ**
 **A.front-size** C.front –style
-B. text – size D. Text –style **Câu 31 : Trong C S S, để thiết lập màu sắc của cả 4 đường biên cho 1** **thành phần trong 1 khai kháo ta dùng**
+B. text – size D. Text –style
+
+ **Câu 31 : Trong C S S, để thiết lập màu sắc của cả 4 đường biên cho 1** **thành phần trong 1 khai kháo ta dùng**
 A.color **C.color –border**
 B. style – color D. Bgcolor
 
@@ -581,7 +620,7 @@ C. Tạo hiệu ứng phủ màu trơn / phẳng cho phần ảnh của lớp
 #### Câu 34 : Nội suy không gian là gì ?
 
 A.Thu thập dữ liệu mẫu để tạo thành bộ dữ liệu
-# PHOTO MẠNH HÀO
+
 
 **B. Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết**
 C. Tính toán chính xác những giá trị chưa biết dựa trên những giá trị đã biết
@@ -613,7 +652,7 @@ B.Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp
 #### C. tạo hiệu ứng đường viền cho phần ảnh của lớp
 
 D.Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp **Câu 40 : Chế độ 4 màu CMYK với K là màu nào dưới nào ?**
-# PHOTO MẠNH HÀO
+
 
 **A.Đen** C. Xanh
 B. Tím D. Trắng **Câu 41 : Đâu là ví dụ về ứng dụng của GIS**
@@ -639,7 +678,7 @@ A.Biểu tượng (logo)
 B. Chữ giải thích dữ liệu bản đồ
 C. Mũi tên chỉ hướng
 **D. Thân bản đồ** **Câu 46 : Trong C S S, nếu ta viết thuộc tính là border : 2px solid red thì có** **ý nghĩa**
-# PHOTO MẠNH HÀO
+
 
 **A.Thiết lập cho cả 4 đường biên phía của 1 phần tử có độ dày 2px, kiểu** **dáng solid và màu sắc red**
 B. Sai cú pháp
@@ -667,7 +706,7 @@ D.Tất cả các đán trên **Câu 51 : Trong C S S, để thiết lập vùng
 **A.margin –bottom** C.padding-bottom
 B.margin – top D.padding-top **Câu 52 : ‘Tập tin HTML có phần mở rộng là gì ?**
 A.‘.pdf C. ‘.XML
-# PHOTO MẠNH HÀO
+
 
 #### B. ‘.html và .htm
 
@@ -678,7 +717,11 @@ D.tất cả đều sai
 
 B.mô hình chính xác các đối tượng địa lí
 C. chồng xếp các lớp vector là rất phức tạp
-D.xác định được đường biên **Câu 54 : công cụ vùng Lassol tool có chứng năng gì** Công cụ tạo vùng tự chọn **Câu 55: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính:** Tranh sơn dầu **Câu 56 : Mã màu #FFFFF là mà màu gì trong photoshop ?** Màu trắng **Câu 57: Định dạng file chuẩn của photoshop là** PSD **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu** → Text –Transform:Uppercase
+D.xác định được đường biên **
+
+Câu 54 : công cụ vùng Lassol tool có chứng năng gì** Công cụ tạo vùng tự chọn **Câu 55: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính:** Tranh sơn dầu **Câu 56 : Mã màu #FFFFF là mà màu gì trong photoshop ?** Màu trắng **
+
+Câu 57: Định dạng file chuẩn của photoshop là** PSD **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu** → Text –Transform:Uppercase
 
 TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **Câu 60: dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào** Số nhị phân **Câu 61: Thẻ html định dạng tiêu đề nhỏ nhất** <h6> **Câu 62: hai mô hình dữ liệu chính được sử dụng tromg GIS là vector và** **raster. Chọn phương án đúng cho vector** Thích hợp cho các sự vật hiện tượng biến đổi liên tục **Câu 63: Trong HTML để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột** **của bảng thành 1 dòng duy nh**PHOTO MẠNH HÀO**ất ta dùng thuộc tính** Rowpan **Câu 64: Định dạng file chuẩn của photoshop là:** PSD
 
@@ -739,7 +782,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 |b,|Doanh thu trung bình của cửa hàng 2|101||||
 |Doanh thu trung bình của cửa hàng 3|82.33|||||
 
-# PHOTO MẠNH HÀO
+
 
 |c,|Tổng doanh thu của cửa hàng 1|260||||||||
 |---|---|---|---|---|---|---|---|---|---|
@@ -770,7 +813,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 |8|CH3|Xăng dầu|77|95||||||
 |9 II. MỘT SỐ HÀM TÀI CHÍNH 2.1 Hàm FV (Feture Value) Hàm này dùng để tính giá trị tương lại của 1 đầu tư cố định, lãi suất cố định, thanh toán theo định kỳ cố định Cú pháp: =FV(Rate, Nper, Pmt, Pv, Type), trong đó: Rate: Lãi suất chiết khấu, thường dùng bằng lãi bình quân tiền gửi ngân hàng Nper: Thời gian thanh toán = số kỳ thanh toán. Kỳ là khoảng thời gian có giao dịch thanh toán thường xuyên có thể là tuần, tháng, quý hoặc năm Pmt: Tiền thanh toán/kỳ, có thể âm (chi ra), bằng 0 hoặc dương (nhận về) Type: Quy định phương thức thanh toán; Type=1 --> Thanh toán đầu kỳ|CH3|Quần áo|80|90||||||
 
-# PHOTO MẠNH HÀO
+
 
 |Type=0 --> Thanh toán cuối kỳ|||||
 |---|---|---|---|---|
@@ -834,7 +877,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 |7% /năm||Lãi suất chiết khấu|||
 |-2000 trđ||Đầu tư ban đầu|||
 
-# PHOTO MẠNH HÀO
+
 
 |200 trđ||NPV<0 --> Dự án đầu tư không hiệu quả|Thu nhập năm 1|
 |---|---|---|---|
@@ -853,7 +896,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 |Phương thức tahnh toán|0|||
 |Tiền phải trả mỗi tháng|trđ|||
 
-# PHOTO MẠNH HÀO
+
 
 1. Một số ứng dụng ICT hiện đại nhất trong phân tích dữ liệu là:mô hình hóa, mô phỏng, trực quan hóa và điện toán đám mây
 2. Chọn phát biểu đúng: ICT giúp huy động và xây dựng tài liệu kiến thức bản địa
@@ -864,7 +907,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 7. Tag nào dùng để chèn 1 hình vào wed: <img src= “image.gif” >
 8. Phím tắt nào được gắn đúng tên chức năng của nó: phím C: cắt ảnh
 9. Thuộc tính nào đ
-# PHOTO MẠNH HÀO
+
 
 ịnh nghĩa CSS ngay trong 1 tag: Style
 
@@ -887,7 +930,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 25.Thẻ **<input type= “submit” ... )**dùng để làm gì: Tạo một nút lệnh dùng để gửi tin trong form đi
 26.Ứng dụng nào của cntt và truyền thông giúp những người sản xuất nhỏ tăng cơ hội có kiến thức kỹ năng từ nghiên cứu nông nghiệp:Hệ thống elearning
 27.(Chọn nhiều) nhiệm vụ của các quốc gia để khuyến khích CNTT ứng dụng trong nông nghiệp là gì <chọn 2> :B: hỗ trợ nông dân nghèo các tài sản dịch vụ ICT. D:Khai thác ICT 1 cách hi
-# PHOTO MẠNH HÀO
+
 
 ệu quả
 
@@ -913,7 +956,7 @@ TEXT TRANFROM CAPITALZE **Câu 59: WSNS là gì?** Mạng cảm biến k dây **
 44.Điều gì sau đây là đúng: ????
 45.Css dùng để áp dụng duy nhất cho 1 thẻ trên trang wed: ID selector
 46.Chỉ ra đâu ko ph
-# PHOTO MẠNH HÀO
+
 
 ải là 1 lý do để ud cntt trong nông nghiệp: Tập trung hóa thông tin
 
@@ -938,7 +981,7 @@ tiêu chí do người ............
 62.Vai trò của ICT với các dịch vụ tư vấn và khuyến nông gồm : Tất cả các phương án trên
 63.Biểu diễn một khu vực địa lý bằng cách chia thành mà trận các ô vuông là gì: Raster
 64.Đặt dòng liên kế
-# PHOTO MẠNH HÀO
+
 
 t với file CSS ở vùng nào trong file HTML: <head>
 
@@ -962,11 +1005,11 @@ sở lưu trữ và thị trường yếu
 78.Geogre muốn xác định và lập bản đồ vùng an toàn 300mét xung quanh các trường học trong thành phố anh ta sinh sống. Giải pháp GIS nào sẽ đáp ứng được yêu cầu của anh ấy: Tạo vùng đệm( buffering)
 79.Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (**từ cao đến** **thấp)**: Inline Style, Internal Style Sheet, External Style Sheet, Browser default.
 80. Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư liên tục vào: phát triển nguồn nhân lực trong nông nghiệp
-# PHOTO MẠNH HÀO
+
 
 ĐỀ 3: TIN HỌC ĐẦU RA Câu 1: Sao chép một layer ta dùng tổ hợp phím nào? **Đ/A: ctrl + J** Câu 2: Đường lưới trong photoshop 6 portable có màu: **Đ/A: tím than** Câu 3: Làm sao để mỗi từ trong một dòng đều viết hoa ở đầu từ? **Đ/A: text transform uppercase** Câu 4: Để quay lại một số bước trước đó đã thực hiện ta cần sử dụng **Đ/A: ctrl + Z** Câu 5: Trang web (web page) là gì: **Đ/A: là một tài liệu HTML, trong đó lưu trữ các nội dung và định dạng văn**
 
-# PHOTO MẠNH HÀO
+
 
 #### bản, hình ảnh, âm thanh, …. Theo định dạng HTML.
 
@@ -974,7 +1017,7 @@ Câu 6: Healing tool đc sử dụng để: **Đ/A: XOÁ/ CHE KHUYẾT ĐIỂM**
 
 Câu 12: Loại CSS nào không có tính kế thừa ( tức là phải khai báo lại thông tin định dạng cho từng thẻ HTML) **Đ/A: - inline style** -**External style sheet** -**Internal style sheet** Câu 13: Công cụ thu thập dữ liệu nông nghiệp là: **Đ/A: geographical information systems (GIS) và gobal positioning system** **(GPS)** Câu 14: Ý nghĩa của việc quản lý dinh dưỡng tối ưu là: **Đ/A: - tăng năng suất, cải thiện sức khoẻ đất** -**Làm giảm chi phí đầu tư vào phân bón** -**Hạn chế sản xuất sinh khối cây trồng và làm giảm hàm lg carbon**
 
-# PHOTO MẠNH HÀO
+
 
 **trong đất** Câu 15: Điều nào sau đây đúng: **Đ/A: không nên tô màu trực tiếp lên ảnh gốc, có thể tô màu trên các layer** Câu 16: Để liên kết tới External style sheet ta sử dụng thẻ **Đ/A: <link>** Câu 17: Công nghệ vệ tinh sử dụng những công nghệ nào sau đây? **Đ/A: GPS, GIS và công nghệ tỉ lệ biến đổi** Câu 18: Mạng cảm biến không dây ( WSN ) là gì? **Đ/A: WSN là một nhóm các đơn vị cảm biến nhỏ or các nút thu thập dữ** **liệu ở một vị trí nhất định. Các nút này sau đó gửi dữ liệu thô đến một trạm** **cơ sở trong mang sau đó dữ liệu đk truyền đến một máy tính trung tâm** **thực hiện phân tích và trích xuất**
 
@@ -994,19 +1037,19 @@ Câu 21: Vai trò của nông nghiệp **Đ/A: - cung cấp nguồn lương th�
 
 Câu 22: Khi bạn thực hiện một truy vấn không gian, cần phải chỉ rõ các đối tg cần tìm kiếm và lớp chứa các đối tg có liên quan và ? **Đ/A: mối quan hệ không gian mà bạn muốn ptich**
 
-# PHOTO MẠNH HÀO
+
 
 Câu 23: Thuật ngữ nào dưới đây được sd khi ước tính giá trị chưa biết trên bề mặt từ các giá trị mẫu đã biết? **Đ/A: ước lg không gian** Câu 24: Mặc định số mũ được sử dụng trog pp IDW để tính trọng số các điểm mẫu là? **Đ/A: 2** Câu 25: Công cụ Lasso tool là: **Đ/A: công cụ tạo vùng chọn tự do** Câu 26: Việc sử dụng các phần mềm hỗ trợ thiết kế đồ hoạ trên máy tính giúp cho: **Đ/A: - giảm chi phí khi sản xuất sản phẩm** -**Các nhà nghệ thuật dễ dàng thay đổi những hiệu ứng độc đáo trên** **sp** -**Dễ dàng chỉnh sửa tác phẩm hơn khi dùng thủ công** Câu 27: Công cụ Brush là công cụ: **Đ/A: là công cụ tô vẽ bằng màu foreground** Câu 28: Một mạng lưới các đường dây dẫn điện có thể được biểu hiện dưới dạng hình học vector nào dưới đây: **Đ/A: KIỂU ĐƯỜNG/POLYLINE**
 
 Câu 29: Trong HTML, để khai báo một danh sách do người dùng tự định nghĩa ta dùng thẻ: **Đ/A: <UL>** Câu 30: Thẻ <input type=”button”…> dùng để làm gì? **Đ/A: tạo một nút lệnh lên trên form** Câu 31: Phòng cứu hoả thành phố đang xác định nơi đặt trạm cứu hoả mới để tăng cường cho 2 trạm đã có sẵn. Một nhân tố có thể không ảnh hưởng tới quy mô của trạm mới đó là? **Đ/A: số lg các họng nc cứu hoả** Câu 32: Phát biểu nào sau đây sai đê đổ màu cho vùng chọn **Đ/A: image/Dulipcate** Câu 33: CSS dùng đ
 
-# PHOTO MẠNH HÀO
+
 
 ể áp dụng cho tất cả các loại tag có cùng giá trị thuộc tính class là: **Đ/A: html element selector** Câu 34: Xác định nơi đặt trạm chuyển phát thư bằng xe đạp nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại vấn đề nào? **Đ/A: bài toán về vtri-vtri** Câu 35: Các công nghệ khai thác dữ liệu, các hệ thống hỗ trợ quyết định và phần mềm mô hình hoá giúp cho chính phủ hoặc các đối tác phát triển: **Đ/A: - sd công nghệ sly một cách thích hợp** -**Có khả năng hiểu các tác động của những cnghe tăng cường năng** **suất mà nông dân sdung** -**Biết nông dân đang sdung các công nghệ tăng cường năng suất** **nào** Câu 36: Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là: **Đ/A: đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên** **thông tin và dữ liệu số của mình** Câu 37: Trong HTML, để thiết lập ảnh nền cho trang web ta dùng: **Đ/A: <Body bgcolor=”tên file ảnh”>** Câu 38: ICT có thể giúp ngăn ngừa thiệt hại do dịch và sâu bệnh:
 
 **Đ/A: - ICD giúp nông dân giảm hoặc sd hiệu quả hơn tổng lg thuốc trừ sâu** **đk sd trog BVTV** -**ICD giúp các nhà sản xuất có thể xdinh, theo dõi và bve cây trồng,** **đvat và sinh kế của họ tốt hơn** -**ICD giúp những ng chăn gia súc và ngư dân dành tgian và tài** **nguyên để đtri cho đvật bị bệnh or xđịnh đk sự bùng phát dịch** Câu 39: Web tĩnh là gì: **Đ/A:** Câu 40: Phím tắt W là của nhóm công cụ: **Đ/A: tạo vùng chọn theo màu** Câu 41: Canh tác chính xác có thể được thực hiện thông qua: **Đ/A: - cảm biến mạng không giây**
 
-# PHOTO MẠNH HÀO
+
 
 -**Công nghệ vệ tinh** Câu 42: Mệnh đề nào sau đây nói về tỉ lệ bản đồ: **Đ/A: tỉ lệ miêu tả mức độ thu nhỏ giữa bản đồ và thế giới thực** Câu 43: Đâu là tag tạo ra tiêu đề web kích cỡ nhỏ nhất: **Đ/A: <h6>** Câu 44: SP nào không phải là sp của thiết kế đồ hoạ máy tính: **Đ/A: tranh sơn dầu** Câu 45: Trong HTML, để gộp hai hay nhiều dòng liên tiếp trong cùng một cột của bảng thành một dòng duy nhất ta dùng thuộc tính: **Đ/A: Rowspan** Câu 46: Một lớp đối tượng địa lý là một tập dữ liệu mà có thể miêu tả như một lớp trên bản đồ GIS. **Đ/A: đúng** Câu 47: Trên bản đồ chuyên đề, các đối tượng được biểu tượng hoá dựa trên thuộc tính của chúng **Đ/A:** Câu 48: Bền mặt địa hình chỉ có thể được xây dựng từ mô hình các điểm lấy mẫu **Đ/A:**
 
@@ -1014,7 +1057,7 @@ Câu 49: Dựa vào dữ liệu điều tra mẫu, John đã ước tính mức 
 
 Câu 51: Cấu trúc đơn giản của một trang HTML được khai báo theo thứ tự là: **Đ/A: HTML, HEAD, BODY.**
 
-# PHOTO MẠNH HÀO
+
 
 Câu 52: Ứng dụng giúp thu thập dữ liệu khảo sát nông nghiệp là: **Đ/A: Iformbuilder** Câu 53: Chọn câu tl đúng dưới đây để có được vùng chọn hình tròn: **Đ/A: A. sd Eliptical Marquee tool kết hợp giữ phím ctirl**
 
@@ -1027,7 +1070,7 @@ Câu 54: Để tạo được một đường kẻ ngang trên trang web ta dùn
 
 -**Thẻ nhận dạng tần số vô tuyến ( RFID)** Câu 59: Vùng chọn là vùng **Đ/A: KHÉP KÍN** Câu 60: Các dịch vụ tư vấn nông thôn truyền thống thường được thông qua: **Đ/A: Radio, tv, video, bản in, thư viện** Câu 61: ICT đang tích hợp vào các dịch vụ tư vấn nôg thôn qua các kênh: **Đ/A: - tin nhắn văn bản/video** **-radio, tv, bản in, thư viện** **-internet, mobile** Câu 62: Chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là:
 
-# PHOTO MẠNH HÀO
+
 
 **Đ/A: qly thuỷ lợi, công nghệ sinh học, quản lý sâu bệnh và đánh giá đất, cải** **thiện chất dinh dưỡng và quản lý đất đai, cải thiện thị trường và cơ sở lưu trữ sáng tạo.**
 
@@ -1039,7 +1082,7 @@ Câu 69: Một định nghĩa đơn giản về phân tích không gian là? **�
 
 Câu 73: Mộ lớp bản đồ dùng để biểu diễn các quận của thành phố thì loại dữ liệu nào thích hợp nhất
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: point
 
@@ -1047,13 +1090,13 @@ Câu 74: Wordpress dùng để **Đ/A: tạo một website** Câu 75: Thuộc t�
 
 Câu 80: để liên kết các layer thành một layer ta dùng tổ hợp phím nào? **Đ/A: ctrl + shift + E**
 
-# PHOTO MẠNH HÀO
+
 
 Câu 1: Trong CSS, để quy định một thành phần sẽ không được hiển thị ta dùng: <u>display :nono</u>
 
 Câu 2 : Cửa sổ history trong PS6 có thể hiện thị bao nhiêu thao tác? **: trên 20 thao tác** Câu 3: Thuộc tính nào làm chữ trong tag P trở thành chữ in đậm?: <u><p style=”text-size:bold”></u> Câu 4: Hệ thống GIS là gì ? <u>chọn câu dài nhất</u> Câu 5: Phát biểu nào sau đây là sai? <u>tên layer không được</u> <u>phép thay đổi</u> Câu 6: Làm sao để mỗi từ trong một dòng đều viết hoa ở đầu từ<u>?</u>
 
-# PHOTO MẠNH HÀO
+
 
 Câu 7: bật tắt biểu tượng con mắt trên thanh layer palette để ? <u>ẩn hiện layer</u> Câu 8: để tạo các sản phẩm trong in ấn người ta thường lựa chọn chế độ màu ?<u>cmyk</u> Câu 9: để có thể tạo khung bố cục ( lưới ) trong photoshop6 portable ta có thể? Câu 10: các công nghệ khai thác dữ liệu các hệ thống hỗ trợ quyết định và phần mềm mô hình hoá giúp cho chính phụ hoặc các đối tác phát triển ? <u>có kn hiểu các tác động của những cn</u> <u>tăng ns mà nông dân sd</u> Câu 11: nghiên cứu nông nghiệp là hoạt động quan trọng để? <u>Cải thiện năng suất và kn duy trì của ngành nn</u> Câu 12: sản phẩm nào không phải sản phẩm thiết kế đồ hoạ máy tính? <u>Tranh sơn dầu</u> Câu 13: phòng cứu hoả thành phố đang xác định nơi đặt trạm cứu hoả mới để tăng cường cho hai trạm có sẵn. Một nhân tố có thể không ảnh hưởng tới quy mô của trạm mới đó là?
 
@@ -1063,7 +1106,7 @@ Câu 15: Trong CSS để căn chỉnh lề của văn bản trong một thành p
 
 Câu 17: trong HTML đề gộp hai hay nhiều cột liên tiếp trong cùng một dòng của bảng thành cột duy nhất ta dùng thuộc tính ? <u>rowspan</u>
 
-# PHOTO MẠNH HÀO
+
 
 Câu 18 :Quản lý Nitơ thành công có ý nghĩa như thế thế nào ? <u>cung cấp đủ ni tơ cho cây trồng …….</u>
 
@@ -1091,7 +1134,7 @@ Câu 28 :Ở cấp quốc gia hoặc khu vực các mô hình được tạo ra 
 
 Câu 29: Các yếu tố góp phần làm giảm năng suất nông nghiệp
 
-# PHOTO MẠNH HÀO
+
 
 là: sự xâm nhập của sâu bệnh và các tác nhân gây bệnh, cơ sở hạ tầng nghèo nàn, mất đất và suy thoái, ngập úng và nhiễm mặn, tác động của biến đổi khí hậu, thiếu cơ sở lưu trữ và thị trường yếu
 
@@ -1155,7 +1198,7 @@ Câu 59:Www là viết tắt của :Word wide wed
 
 Câu 60:Một trong những khoản đầu tư hữu ít nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là : đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số của mình Câu 61:Thiết lập giá trị cho tham số số resolution thông thường người ta sẽ lựa chọn giá trị bao nhiêu cho sản phẩm được hiển thị trên các thiết bị điện tử ?
 
-# PHOTO MẠNH HÀO
+
 
 Câu 62:Sử dụng vị trí của khách hàng và dữ liệu đường phố để xác định tuyến đường giao hàng là loại phân tích không gian nào?
 
@@ -1208,7 +1251,7 @@ Câu 80:Hiển thị đúng dạng văn bản đã soạn( khoảng trắng ,xu�
 13. Ứng dụng nào của công nghệ thông tin và Truyền thông giúp cho những người sản xuất nhỏ tăng cơ hội có kiến thức kỹ thuật từ nghiên cứu nông nghiệp ?hệ thống elearning
 14.Vai trò của nông nghiệp ? <u>all</u>
 15.Các yếu tố góp phần làm giảm năng suất trong nông nghiệp:sự xâm nhập của sâu bệnh và các tác nhân gây bệnh, cơ sở hạ tầng nghèo nàn, mất đất và suy thoái, ngập úng và nhiễm mặn, tác động của biến đổi khí hậu, thiếu cơ sở lưu trữ và thị trường yếu
-# PHOTO MẠNH HÀO
+
 
 16. Thách thức đối với vấn đề an ninh lương thực là: ALL
 17. Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách: tăng diện tích dất cho sx và liên kết công nghệ cho ns nn với cntt và truyền thông:
@@ -1264,7 +1307,7 @@ tư liên tục vào phát triển nguồn nhân lực trong nông nghiệp, th�
 59.Ưu điểm của học tập điện tử e- learning là:ALL
 60.L3F là gì?
 61. Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số của mình <u>Đề 5</u>
-# PHOTO MẠNH HÀO
+
 
 Câu 1: Đâu là tag tạo ra 1 danh sách đứng đầu bởi dấu chấm? Đ/á: <ul>
 
@@ -1272,7 +1315,7 @@ Câu 2: Täng năng suất nông nghiệp theo cách thông minh thích ứng kh
 
 Câu 5: Thẻ nào sau đây dùng để chèn file video vào trang web báng ngôn ngữ HTML 5 để xem, mà trình duyệt người dùng không cần cài plugin: <video src="movie.mp4" type="video/mp4" width="320" height="240" ></video> src="movie.mp4" Câu 6: Định dạng file chuẩn của Photoshop là: PSD Câu 7: Bài toán tối ưu trong GIS được sử dụng trong ví dụ nào dưới đây? Dịch vụ giao nhận xác định một tuyến đường từ các tuyến đường tiềm năng b
 
-# PHOTO MẠNH HÀO
+
 
 ởi vì chi phí vận chuyển trên tuyến đường đó là thấp nhất.
 
@@ -1287,7 +1330,7 @@ cứu nông nghiệp và các mối quan hệ đối tác được hình thành,
 
 Câu 14: Thẻ <input type="text".> dùng để làm gì?
 
-# PHOTO MẠNH HÀO
+
 
 Tạo 1 ô text để nhập dữ liệu 1 dòng
 
@@ -1301,7 +1344,7 @@ Câu 20: Truy vấn thuộc tính nào dưới đây sẽ giúp chọn ra các c
 
 Câu 22: Mã màu trắng trong Photoshop là: FFFFFF
 
-# PHOTO MẠNH HÀO
+
 
 Câu 23: Trong CSS, để quy định đường biên của hộp mô hình có độ rộng 5px ta sử dụng: Border: 5px
 
@@ -1313,7 +1356,7 @@ Câu 29: Một mạng lưới các đường dây dẫn điện có thể đư�
 
 Câu 30: Dòng nào được sử dụng để thay đổi nền màu? Background-color Câu 31: Đường giao tiếp nên là dữ liệu kiểu nào sau đây? Line Câu 32: Để truy cập vào các wedsite trên internet, người sử dụng cần cài đặt phần mềm nào trên máy tính? Wed browser
 
-# PHOTO MẠNH HÀO
+
 
 Câu 33: Trong CSs, để thiết lập vùng đệm cho hộp mô hình? Padding Câu 34: Bật tắt biểu tượng con mắt trên thanh Layer Palette Ẩn/hiện Layer Câu 35: Để nghịch đảo vùng chọn ta dùng tổ hợp phím tắt nào? Ctrl + Shift + I Câu 36: Tag nào dùng để chèn 1 hình vào web? <image src=”image.gif”> Câu 37: ICT có thể được sử dụng trong thành phần nào có dưới đây liên quan đến kiến thức nông nghiệp và hệ thống thông tin?
 
@@ -1323,7 +1366,7 @@ Câu 39: Trong biểu diễn raster tất cả các đường có được khi n
 
 Câu 40: Trong các ví dụ dưới đây, đầu là chuyển đối dữ liệu? Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập Câu 41: VERCON là gì? Mạng truyền thông nghiên cứu và khuyến nông ảo Câu 42: Mô hình DEM biểu diễn raster của một khu vực trong đó mỏi ô lưới chứa một giá trị về độ cao ? Đúng
 
-# PHOTO MẠNH HÀO
+
 
 Câu 43: Để liên kết tới External Style sheet ta sử dụng thẻ ? Link Câu 44: Để hủy vùng chọn ta dùng tổ hợp phím tắt nào? Ctrl + D Câu 45: Hàm lượng cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng? Hàm lượng cacbon hữu cơ trong đất cao là rất quan trong đối với năng suất nông nghiệp và bảo tồn môi trường Câu 46: Các file css được lưu trữ với phần mở rộng là ? HTM Câu 47: Dựa vào dữ liệu điều tra mẫu, John đã ước tính mức độ đói nghèo trong cả khu vực nghiên cứu. Loại phân tích nào anh ta đã sử dụng để giúp đưa ra quyết định? Kiểm định giả thuyết Câu 48: Ứng dụng giúp thu thập dữ liệu khảo sát nông thôn là: iFormBuilder
 
@@ -1331,13 +1374,13 @@ Câu 49: Điều gì dưới đây sẽ có tác động nhiều nhất tới m�
 
 Câu 50: Một cửa hàng bánh muốn xác định tuyến đường ngắn nhất từ cửa hàng tới các khách hàng thường xuyên của họ và quay trở lại cửa hàng là một ví dụ về? Bài toán tìm đường đi ngắn nhất. Câu 51: Công nghệ cảm biến nitơ được sử dụng để: Quản lí chất dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng
 
-# PHOTO MẠNH HÀO
+
 
 Câu 52: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác ? Sai Câu 53: Đầu là tag tạo ra liên kết đến email? <a href= <u>mailto:xxx@yyy</u>> Câu 54: Trong CSS, đề chuyển đổi kỹ tự trong một thành phần thành chữ in hoa ta dùng thuộc tính ? Text-transform: uppercase Câu 55: Lập bản đồ mức độ phì nhiêu đất của một cánh đồng từ một tập các điểm lấy mẫu đất cần sử dụng cách thức nào dưới đây? Nội suy không gian Câu 56: Vai trò của ICT với các dịch vụ tư vấn và khuyến nông? Làm cho thông tin, sử dụng radio, thông báo cho đại lí khuyến nông Câu 57: Tag nào dùng để tạo hình nền cho web? <Body background=”background.gif”>
 
 Câu 58: Hiệu ứng "Glitch" nói về: Hiệu ứng nhiễu sóng Câu 59: Việc sử dụng các phần mềm hỗ trợ thiết kế đồ họa trên máy tính giúp cho: Dễ dàng chỉnh sửa, giảm chi phí, hiệu ứng độc đáo Câu 60: Giải quyết bài toán giảm thiểu tổng quãng đường di chuyển trên một mạng lưới, các nút (Node) trong bài toán này là loại dữ liệu điểm nào sau đây?
 
-# PHOTO MẠNH HÀO
+
 
 Câu 61: Để quay lại một số bước trước đó đã thực hiện ta cần sử dụng ? Ctrl + Z Câu 62: Đâu là tag tạo ra liên kết (links) trong web? <a href= <u>[http://www.w3schools.com](http://www.w3schools.com)</u> >w3Schools</a> Câu 63: Phím tắt nào được gán đúng tên chức năng của nó: Phím D: di chuyển Câu 64: Thay vì thực hiện thu thập dữ liệu bằng tay hoặc khảo sát trên giấy,các nhà nghiên cứu có thể thu thập dữ liệu thông qua: Sms hoặc các công cụ thu thập dữ liệu kĩ thuật số di động Thẻ nhận dạng tần số vô tuyến Câu 65: Nếu bạn cần tìm tất cả các tỉnh tiếp giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính ? Sai Câu 66: Web tĩnh là ?
 
@@ -1345,7 +1388,7 @@ Là wed mà người quản trị không thể tùy ý thay đổi về nội v�
 
 Câu 67: Trong css, đề chuyến đối kỹ tự trong một thành phần thành chữ in thường ta dùng thuộc tính ? text-transform: lowercase; Câu 68: Sử dụng vị trí của khách hàng và dữ liệu đường phố để xác định tuyến đường giao hàng là loại phân tích không gian nào? Phân tích chồng xếp
 
-# PHOTO MẠNH HÀO
+
 
 Câu 69: Theo World bank (2008), có bao nhiêu phần trăm dân số làm nông nghiệp tại các nước có thu nhập bình quân 400- 1800 usd/năm? 0,4 Câu 71: Phím tắt L là của nhóm công cụ: Tạo vùng chọn tự do Câu 72: Việc sử dụng Negative Space là việc: Sử dụng khoảng trắng ( không nhất thiết là màu trắng) Câu 73: Giá trị của Tolerance càng lớn thì: Không có đáp án nào đúng Câu 74: Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là: Đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số của mình. Cầu 75: Hai mô hình dữ liệu chính được sử dụng trong vector và raster. Chọn phương án đúng nhất mo đặc trưng của mô hình dữ liệu RASTER? Yêu cầu dung lượng dữ trữ lớn.
 
@@ -1355,7 +1398,7 @@ Câu 79: Để thay đổi màu đã tô tại một vùng nào đó ta cần:
 
 ĐỀ 3: TIN HỌC ĐẦU RA
 
-# PHOTO MẠNH HÀO
+
 
 Câu 1: Sao chép một layer ta dùng tổ hợp phím nào? **Đ/A: ctrl + J** Câu 2: Đường lưới trong photoshop 6 portable có màu: **Đ/A: tím than** Câu 3: Làm sao để mỗi từ trong một dòng đều viết hoa ở đầu từ? **Đ/A: text transform uppercase** Câu 4: Để quay lại một số bước trước đó đã thực hiện ta cần sử dụng **Đ/A: ctrl + Z** Câu 5: Trang web (web page) là gì: **Đ/A: là một tài liệu HTML, trong đó lưu trữ các nội dung và** **định dạng văn bản, hình ảnh, âm thanh, …. Theo định dạng** **HTML.**
 
@@ -1363,7 +1406,7 @@ Câu 6: Healing tool đc sử dụng để: **Đ/A: XOÁ/ CHE KHUYẾT ĐIỂM**
 
 Câu 7: Mạng cảm biến không dây ( WSN ) có thể được ứng dụng vào đâu ? **Đ/A: - quản lí thiên tai và đánh giá môi trường** -**Phát hiện hoạt động của núi lửa** -**Kiểm tra chất lượng và canh tác chính xác.** Câu 8: Trực quan hoá là một trong các chức năng của GIS. Trực quan hoá nghĩa là gì? **Đ/A: nhìn vào dữ liệu trên bản đồ để nắm bắt được thông** **tin và thấy đc mối quan hệ giữa chúng.** Câu 9: Một số ứng dụng ICT hiện đại nhất trong phân tích dự liệu là:
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: Mô hình hoá, mô phỏng, trực quan hoá và điện toán đám mây.
 
@@ -1377,7 +1420,7 @@ Câu 14: Ý nghĩa của việc quản lý dinh dưỡng tối ưu là:
 
 Câu 16: Để liên kết tới External style sheet ta sử dụng thẻ **Đ/A: <link>** Câu 17: Công nghệ vệ tinh sử dụng những công nghệ nào sau đây?
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: GPS, GIS và công nghệ tỉ lệ biến đổi
 
@@ -1397,7 +1440,7 @@ Câu 21: Vai trò của nông nghiệp **Đ/A: - cung cấp nguồn lương th�
 
 Câu 22: Khi bạn thực hiện một truy vấn không gian, cần phải chỉ rõ các đối tg cần tìm kiếm và lớp chứa các đối tg có liên quan và ?
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: mối quan hệ không gian mà bạn muốn ptich
 
@@ -1407,13 +1450,13 @@ Câu 23: Thuật ngữ nào dưới đây được sd khi ước tính giá tr�
 
 Câu 28: Một mạng lưới các đường dây dẫn điện có thể được biểu hiện dưới dạng hình học vector nào dưới đây: **Đ/A: KIỂU ĐƯỜNG/POLYLINE** Câu 29: Trong HTML, để khai báo một danh sách do người dùng tự định nghĩa ta dùng thẻ: **Đ/A: <UL>** Câu 30: Thẻ <input type=”button”…> dùng để làm gì? **Đ/A: tạo một nút lệnh lên trên form** Câu 31: Phòng cứu hoả thành phố đang xác định nơi đặt trạm
 
-# PHOTO MẠNH HÀO
+
 
 cứu hoả mới để tăng cường cho 2 trạm đã có sẵn. Một nhân tố có thể không ảnh hưởng tới quy mô của trạm mới đó là? **Đ/A: số lg các họng nc cứu hoả** Câu 32: Phát biểu nào sau đây sai đê đổ màu cho vùng chọn **Đ/A: image/Dulipcate** Câu 33: CSS dùng để áp dụng cho tất cả các loại tag có cùng giá trị thuộc tính class là: **Đ/A: html element selector** Câu 34: Xác định nơi đặt trạm chuyển phát thư bằng xe đạp nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại vấn đề nào? **Đ/A: bài toán về vtri-vtri** Câu 35: Các công nghệ khai thác dữ liệu, các hệ thống hỗ trợ quyết định và phần mềm mô hình hoá giúp cho chính phủ hoặc các đối tác phát triển: **Đ/A: - sd công nghệ sly một cách thích hợp** -**Có khả năng hiểu các tác động của những cnghe** **tăng cường năng suất mà nông dân sdung**
 
 -**Biết nông dân đang sdung các công nghệ tăng** **cường năng suất nào** Câu 36: Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là: **Đ/A: đầu tư vào việc tổ chức và cung cấp quyền truy cập** **vào tài nguyên thông tin và dữ liệu số của mình** Câu 37: Trong HTML, để thiết lập ảnh nền cho trang web ta dùng: **Đ/A: <Body bgcolor=”tên file ảnh”>** Câu 38: ICT có thể giúp ngăn ngừa thiệt hại do dịch và sâu bệnh:
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: - ICD giúp nông dân giảm hoặc sd hiệu quả hơn tổng
 
@@ -1425,7 +1468,7 @@ Câu 39: Web tĩnh là gì: **Đ/A:** Câu 40: Phím tắt W là của nhóm cô
 
 Câu 43: Đâu là tag tạo ra tiêu đề web kích cỡ nhỏ nhất: **Đ/A: <h6>** Câu 44: SP nào không phải là sp của thiết kế đồ hoạ máy tính: **Đ/A: tranh sơn dầu** Câu 45: Trong HTML, để gộp hai hay nhiều dòng liên tiếp trong cùng một cột của bảng thành một dòng duy nhất ta dùng thuộc tính: **Đ/A: Rowspan** Câu 46: Một lớp đối tượng địa lý là một tập dữ liệu mà có thể miêu tả như một lớp trên bản đồ GIS.
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: đúng
 
@@ -1434,7 +1477,7 @@ Câu 47: Trên bản đồ chuyên đề, các đối tượng được biểu t
 Câu 51: Cấu trúc đơn giản của một trang HTML được khai báo theo thứ tự là: **Đ/A: HTML, HEAD, BODY.** Câu 52: Ứng dụng giúp thu thập dữ liệu khảo sát nông nghiệp là: **Đ/A: Iformbuilder** Câu 53: Chọn câu tl đúng dưới đây để có được vùng chọn hình tròn: **Đ/A: A. sd Eliptical Marquee tool kết hợp giữ phím ctirl**
 
 **B. Sd Eliptical Marquee tool**
-# PHOTO MẠNH HÀO
+
 
 #### C.sd Eliptical Marquee tool kết hợp giữ phím alt
 
@@ -1446,7 +1489,7 @@ Câu 54: Để tạo được một đường kẻ ngang trên trang web ta dùn
 
 -**Thẻ nhận dạng tần số vô tuyến ( RFID)** Câu 59: Vùng chọn là vùng **Đ/A: KHÉP KÍN** Câu 60: Các dịch vụ tư vấn nông thôn truyền thống thường được thông qua: **Đ/A: Radio, tv, video, bản in, thư viện** Câu 61: ICT đang tích hợp vào các dịch vụ tư vấn nôg thôn qua các kênh: **Đ/A: - tin nhắn văn bản/video** **-radio, tv, bản in, thư viện**
 
-# PHOTO MẠNH HÀO
+
 
 **-internet, mobile** Câu 62: Chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là: **Đ/A: qly thuỷ lợi, công nghệ sinh học, quản lý sâu bệnh và** **đánh giá đất, cải thiện chất dinh dưỡng và quản lý đất đai,** **cải thiện thị trường và cơ sở lưu trữ sáng tạo.**
 
@@ -1458,7 +1501,7 @@ Câu 65: Khái niệm typography là để chỉ? **Đ/A: Nghệ thuật sắp �
 
 Câu 66: SP nào không phải là sp của thiết kế đồ hoạ được kết hợp trong sản xuất sách báo giai đoạn trước năm 1530 sau công nguyên (AD). **Đ/A: CÁC CHỮ NGHỆ THUẬT.** Câu 67: Thuộc tính nào định nghĩa CSS ngay trong 1 tag? **Đ/A: style** Câu 68: Biểu diễn một khu vực địa lý bằng cách chia thành ma trận các ô vuông là gì? **Đ/A: raster** Câu 69: Một định nghĩa đơn giản về phân tích không gian là?
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A:
 
@@ -1468,7 +1511,7 @@ Câu 73: Mộ lớp bản đồ dùng để biểu diễn các quận của thà
 
 Câu 76: Cho 2 phát biểu về Ruler như sau: “ Phát biểu 1: có 2 thanh thước đo, 1 nằm ngang phía trên file ảnh và một nằm dọc phía dưới file ảnh”, “ phát biểu 2: mặc định gốc toạ độ sẽ trùng với góc trái của file ảnh, nếu ảnh bị xoay một góc nào đó thì góc toạ độ sẽ trùng với góc trên trái của khung tứ giác bao quanh file ảnh”. **Đ/A: 2 phát biểu đều đúng.** Câu 77: Trong năm thành phần cấu thành GIS: PHẦN MỀM, PHẦN CỨNG, DỮ LIẸU. Thành phần nào qtrong nhất **Đ/A: dữ liệu** Câu 78: đâu là tag tạo ra liên kết đến email?
 
-# PHOTO MẠNH HÀO
+
 
 #### Đ/A: <a href=”xxx@yyy”>
 
@@ -1482,7 +1525,7 @@ Câu 80: để liên kết các layer thành một layer ta dùng tổ hợp ph�
 
 **B1:** Tạo Miền điều kiện -Ghi tên trường xong ghi điều kiện ở dưới trường + Và è Ghi trên 1 dòng + Hoặc è Ghi khác dòng( xuống 1 dòng) + Ghi dấu trước số sau (>=5) **B2:** Viết hàm ( **DSUM, DAVERAGE, DMAX, DMIN, DCOUNT** ) = Tên hàm( Miền CSDL, Trường cần tính, Miền điều kiện)
 
-# PHOTO MẠNH HÀO
+
 
 #### *Subtotal:
 
@@ -1494,7 +1537,7 @@ Câu 80: để liên kết các layer thành một layer ta dùng tổ hợp ph�
 
 -Rate: tỷ lệ lãi -Nper: số kỳ vay -Pv: số tiền vay (ghi dương) ***Hàm PV(rate, nper, pmt)** -Pmt: khoản phát sinh mỗi kỳ(cố định)( ghi âm) ***Hàm FV(rate,nper,pmt,[pv],[type]) khoản đầu tư(** ghi âm)
 
-# PHOTO MẠNH HÀO
+
 
 #### *Hàm NPV(rate, value1.value2,…)
 
@@ -1514,7 +1557,7 @@ Nhận xét:
 2. Tính hệ số biến động CV = Standard Deviation/Mean. Nếu CV <=0.3 --> số liệu là tập trung, ngược lại --> số liệu là phân tán. + Vì hệ số biến động CV =……. <0.3 è nên số liệu …….. là tập trung. + Vì hệ số biến động CV =……. >=0.3 è nên số liệu …….. là phân tán
 
 3. + Vì Kurtosis = ……. thuộc đoạn [….,…] nên độ nhọn xấp xỉ chuẩn. + Vì Kurtosis = ……..không thuộc đoạn [….,…] nên độ nhọn không + Vì Kurtosis < 0 nên đường mật độ phân phối của số liệu Dài bông tù hơn so với đường mật độ phân phối chuẩn. + Vì Kurtosis > 0 nên đường mật độ phân phối của số liệu Dài bông nhọn hơn so với đường mật độ phân phối chuẩn. + Vì Skewness = …….thuộc đoạn [….,…] nên độ lệch xấp xỉ chuẩn. + Vì Skewness = …….không thuộc đoạn [….,…] nên độ lệch không + Vì Skewness =…….> 0 nên đường mật độ phân phối của số liệu Dài bông
-# PHOTO MẠNH HÀO
+
 
 lệch phải so với đường mật độ phân phối chuẩn. + Vì Skewness =…….< 0 nên đường mật độ phân phối của số liệu Dài bông lệch trái so với đường mật độ phân phối chuẩn.
 
@@ -1524,7 +1567,7 @@ lệch phải so với đường mật độ phân phối chuẩn. + Vì Skewnes
 
 -Bố trí dữ liệu: Dữ liệu của 1 nhân tố có thể bố trí trên 1 miền gồm nhiều cột và nhiều dòng. -Tạo miền phân tổ Bin: + Max + Min + R: Max-min + K: =TRUNC(5*LOG(COUNT(miền dữ liệu))) + H: =ROUND(R/K;0) + Bin:
 
-# PHOTO MẠNH HÀO
+
 
 Min Min + h Min + 2h ……… gần bằng max -Vào thẻ DATA --> Data Analysis --> Histogram --> OK. -Input range: miền dữ liệu -Bin range: miền Bin -Output range: ô đầu ra kết quả
 
@@ -1534,7 +1577,7 @@ Nhận xét:
 2. Số liệu tập trung nhiều nhất trong các khoảng (…,…] và (…,…].
 
 3. Dựa vào tổ chức đồ, ta thấy số liệu trên tuân theo phân phối chuẩn (do đồ thị có dạng hình chuông). ***Hồi quy tuyến tính** -Bố trí dữ liệu: Dữ liệu của các nhân tố chỉ được phép bố trí theo cột, không được bố trí theo dòng. -Vào thẻ DATA --> Data Analysis --> Regression --> OK. -Input Y..: Chọn trường cần tính. -Input X…: Chọn trường
-# PHOTO MẠNH HÀO
+
 
 phụ thuộc.
 
@@ -1552,7 +1595,7 @@ Nhận xét:
 
 -Variable 1: X -Variable 2: Y Nhận xét: -Vì P two-tail = ………< mức ý nghĩa alpha = 0.05 nên bác bỏ giả thiết Ho, chấp nhận. đối thiết H1: mX <> mY. Vì t Stat = …… > 0 nên mX > mY. -Vì P two-tail = ………< mức ý nghĩa alpha = 0.05
 
-# PHOTO MẠNH HÀO
+
 
 nên bác bỏ giả thiết Ho, chấp nhận. đối thiết H1: mX <> mY. Vì t Stat = …… < 0 nên mX < mY. -Nếu P two-tail >= mức ý nghĩa alpha= 0.05 nên chấp nhận giả thiết Ho: mX = mY. -Vậy ……………………. là có hiệu quả hơn……… ***Phân tích phương sai:** -Bố trí dữ liệu cột dọc -Vào DATA --> Data Analysis --> Anova: Single Factor --> OK. -input range: dữ liệu đầu vào
 
@@ -1560,7 +1603,7 @@ Nhận xét: -Nếu P-value=……. < mức ý nghĩa alpha = 0.05 nên các m�
 
 mức khác nhau của nhân tố đang xét có ảnh hưởng giống nhau tới kết quả /cho kết quả giống nhau (dừng lại) -
 
-# PHOTO MẠNH HÀO
+
 
 ||CÔNG THỨC THỰC HÀNH|
 |---|---|
@@ -1620,7 +1663,7 @@ mức khác nhau của nhân tố đang xét có ảnh hưởng giống nhau t�
 |2.4.1. Lệnh Scenario Manager||
 |b,Ta vào Data/What-if-Anylysis/Scenarion Manager/OK-->hộp thoại||
 
-# PHOTO MẠNH HÀO
+
 
 |Trong changing Cell ta đưa vào địa chỉ ô sẽ thay đổi giá trị (B11-thời gian thanh toán)|||
 |---|---|---|
@@ -1688,4 +1731,3 @@ mức khác nhau của nhân tố đang xét có ảnh hưởng giống nhau t�
 |Xây dựng tổ BIN theo nguyên tắc. Số bé nhất bảng Xmin, số đứng sau bằng số ngay trước nó+ khoảng|||
 |cách tổ. Số lớn nhất gần với Xmax và thoả mãn>=Xmax|||
 
-# PHOTO MẠNH HÀO
