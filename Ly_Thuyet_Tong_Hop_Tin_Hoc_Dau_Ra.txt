@@ -329,19 +329,19 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML để định dạng tên font chữ cho đoạn văn bản ‘Arial’ ta dùng cú pháp nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML để định dạng tên fo...
 
-### Câu 145: Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?
+### Câu 146: Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?
 - **Đáp án chuẩn**: `Tạo đa giác Thiessen (Sơ đồ Voronoi)`
 - **Các lựa chọn**: A. Tạo đa giác Thiessen (Sơ đồ Voronoi), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để phân vùng lượng mưa dựa trê...
 
-### Câu 146: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?
+### Câu 147: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?
 - **Đáp án chuẩn**: `In ấn`
 - **Các lựa chọn**: A. In ấn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Sự phát minh ra giấy giúp hình...
 
-### Câu 147: Nội suy không gian là gì?
+### Câu 148: Nội suy không gian là gì?
 - **Đáp án chuẩn**: `Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết`
 - **Các lựa chọn**: A. Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nội suy không gian là gì?
@@ -353,29 +353,29 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Quản lý thủy lợi DOQ là một tính năng của hệ thống nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Quản lý thủy lợi DOQ là một tí...
 
-### Câu 152: Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến yếu tố nào?
+### Câu 151: Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến yếu tố nào?
 - **Đáp án chuẩn**: `Thời tiết`
 - **Các lựa chọn**: A. Thời tiết, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến yếu tố nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Về cơ bản, canh tác chính xác ...
 
-### Câu 155: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?
-- **Đáp án chuẩn**: `Cặp thẻ <head>`
-- **Các lựa chọn**: A. Cặp thẻ <head>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong cấu trúc một tài liệu HT...
+### Câu 154: Thao tác vào menu Select / Deselection để làm gì?
+- **Đáp án chuẩn**: `Hủy vùng chọn`
+- **Các lựa chọn**: A. Hủy vùng chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselection để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des...
 
-### Câu 156: Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ "Tìm kiếm" ta dùng cú pháp nào sau đây?
+### Câu 155: Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ "Tìm kiếm" ta dùng cú pháp nào sau đây?
 - **Đáp án chuẩn**: `<input type="submit" value="Tìm kiếm">`
 - **Các lựa chọn**: A. <input type="submit" value="Tìm kiếm">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ "Tìm kiếm" ta dùng cú pháp nào sau đây?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m...
 
-### Câu 158: Thao tác vào menu Select / Deselection để làm gì?
-- **Đáp án chuẩn**: `Hủy vùng chọn`
-- **Các lựa chọn**: A. Hủy vùng chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselection để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des...
+### Câu 158: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?
+- **Đáp án chuẩn**: `Cặp thẻ <head>`
+- **Các lựa chọn**: A. Cặp thẻ <head>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong cấu trúc một tài liệu HT...
 
 ### Câu 159: Để biểu diễn một điểm trong mô hình cấu trúc Spaghetti ta làm thế nào?
 - **Đáp án chuẩn**: `Một cặp tọa độ (x, y)`
@@ -383,7 +383,7 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để biểu diễn một điểm trong mô hình cấu trúc Spaghetti ta làm thế nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để biểu diễn một điểm trong mô...
 
-### Câu 164: HTTP là gì?
+### Câu 165: HTTP là gì?
 - **Đáp án chuẩn**: `Tên giao thức`
 - **Các lựa chọn**: A. Tên giao thức, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: HTTP là gì?
@@ -395,17 +395,17 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong thẻ tạo đường kẻ ngang trên trang Web của HTML, để thay đổi bề rộng của đường kẻ này ta dùng thuộc tính nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong thẻ tạo đường kẻ ngang t...
 
-### Câu 167: Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?
-- **Đáp án chuẩn**: `border-left-width`
-- **Các lựa chọn**: A. border-left-width, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS để chỉ thiết lập duy...
-
-### Câu 168: Tag nào trong HTML dùng để tạo ra 1 drop-down list?
+### Câu 167: Tag nào trong HTML dùng để tạo ra 1 drop-down list?
 - **Đáp án chuẩn**: `<select>`
 - **Các lựa chọn**: A. <select>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tag nào trong HTML dùng để tạo ra 1 drop-down list?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tag nào trong HTML dùng để tạo...
+
+### Câu 168: Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?
+- **Đáp án chuẩn**: `border-left-width`
+- **Các lựa chọn**: A. border-left-width, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS để chỉ thiết lập duy...
 
 ### Câu 169: Trong truy vấn dữ liệu từ thuộc tính, có năm quốc gia GDP bình quân đầu người trên 100.000 USD. Kết quả trả về được thể hiện như thế nào?
 - **Đáp án chuẩn**: `Năm Record được chọn`
@@ -413,19 +413,19 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu từ thuộc tính, có năm quốc gia GDP bình quân đầu người trên 100.000 USD. Kết quả trả về được thể hiện như thế nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu từ thuộ...
 
-### Câu 170: Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?
-- **Đáp án chuẩn**: `Đúng`
-- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ thuộc ...
-
-### Câu 171: Trong HTML, thẻ <PRE> dùng để làm gì?
+### Câu 170: Trong HTML, thẻ <PRE> dùng để làm gì?
 - **Đáp án chuẩn**: `Hiển thị đúng dạng văn bản đã soạn thảo (khoảng trắng, xuống dòng, tag...)`
 - **Các lựa chọn**: A. Hiển thị đúng dạng văn bản đã soạn thảo (khoảng trắng, xuống dòng, tag...), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, thẻ <PRE> dùng để làm gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, thẻ <PRE> dùng để ...
 
-### Câu 173: Các nhà phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?
+### Câu 171: Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?
+- **Đáp án chuẩn**: `Đúng`
+- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ thuộc ...
+
+### Câu 172: Các nhà phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?
 - **Đáp án chuẩn**: `NOAA`
 - **Các lựa chọn**: A. NOAA, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các nhà phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?
@@ -443,17 +443,17 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: URL bao gồm các thành phần được sắp xếp theo trật tự nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: URL bao gồm các thành phần đượ...
 
-### Câu 184: Thuộc tính nào trong CSS thay đổi kích cỡ chữ?
-- **Đáp án chuẩn**: `font-size`
-- **Các lựa chọn**: A. font-size, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thuộc tính nào trong CSS thay đổi kích cỡ chữ?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thuộc tính nào trong CSS thay ...
-
-### Câu 185: Thao tác vào menu Select / Load Selection để làm gì?
+### Câu 184: Thao tác vào menu Select / Load Selection để làm gì?
 - **Đáp án chuẩn**: `Lấy lại vùng chọn đã lưu`
 - **Các lựa chọn**: A. Lấy lại vùng chọn đã lưu, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Load Selection để làm gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Loa...
+
+### Câu 185: Thuộc tính nào trong CSS thay đổi kích cỡ chữ?
+- **Đáp án chuẩn**: `font-size`
+- **Các lựa chọn**: A. font-size, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thuộc tính nào trong CSS thay đổi kích cỡ chữ?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thuộc tính nào trong CSS thay ...
 
 ### Câu 187: Trong HTML, cú pháp nào sau đây để tạo danh sách liệt kê mà ở đầu mỗi phần tử được đánh dấu (bullet) bằng một biểu tượng hình vuông?
 - **Đáp án chuẩn**: `<ul type="square">`
@@ -461,191 +461,407 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, cú pháp nào sau đây để tạo danh sách liệt kê mà ở đầu mỗi phần tử được đánh dấu (bullet) bằng một biểu tượng hình vuông?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, cú pháp nào sau đâ...
 
-### Câu 189: Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?
-- **Đáp án chuẩn**: `padding-bottom`
-- **Các lựa chọn**: A. padding-bottom, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập vùng đ...
-
-### Câu 190: Chức năng Rotate 90 CW có tác dụng để làm gì?
+### Câu 189: Chức năng Rotate 90 CW có tác dụng để làm gì?
 - **Đáp án chuẩn**: `Để xoay ảnh 90 độ theo chiều kim đồng hồ`
 - **Các lựa chọn**: A. Để xoay ảnh 90 độ theo chiều kim đồng hồ, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Rotate 90 CW có tác dụng để làm gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Rotate 90 CW có tác ...
 
-### Câu 191: Để liên kết tới External Style sheet ta sử dụng thẻ nào?
-- **Đáp án chuẩn**: `<link>`
-- **Các lựa chọn**: A. <link>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để liên kết tới External Style sheet ta sử dụng thẻ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để liên kết tới External Style...
+### Câu 190: Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?
+- **Đáp án chuẩn**: `padding-bottom`
+- **Các lựa chọn**: A. padding-bottom, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập vùng đ...
 
-### Câu 192: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?
-- **Đáp án chuẩn**: `border-style`
-- **Các lựa chọn**: A. border-style, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập kiểu d...
+### Câu 191: Thẻ HTML <input type="button"> dùng để làm gì?
+- **Đáp án chuẩn**: `Tạo một nút lệnh`
+- **Các lựa chọn**: A. Tạo một nút lệnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML <input type="button"> dùng để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML <input type="button">...
 
-### Câu 194: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?
-- **Đáp án chuẩn**: `Đúng`
-- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Nếu bạn cần tìm tất cả các tỉn...
-
-### Câu 197: Thẻ HTML nào tạo ra chữ gạch chân?
-- **Đáp án chuẩn**: `<u>`
-- **Các lựa chọn**: A. <u>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra chữ gạch chân?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra chữ gạch c...
-
-### Câu 198: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?
-- **Đáp án chuẩn**: `Chồng lớp điểm`
-- **Các lựa chọn**: A. Chồng lớp điểm, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Nếu bạn muốn xác định khu vực ...
-
-### Câu 200: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?
-- **Đáp án chuẩn**: `<tr>`
-- **Các lựa chọn**: A. <tr>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, để tạo một dòng tr...
-
-### Câu 202: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?
-- **Đáp án chuẩn**: `font-weight: bold`
-- **Các lựa chọn**: A. font-weight: bold, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thuộc tính nào làm chữ trong t...
-
-### Câu 203: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?
-- **Đáp án chuẩn**: `4 bước`
-- **Các lựa chọn**: A. 4 bước, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi xem xét cách tốt nhất để p...
-
-### Câu 207: Thao tác vào menu Select / Save Selection để làm gì?
-- **Đáp án chuẩn**: `Lưu vùng chọn đã chọn`
-- **Các lựa chọn**: A. Lưu vùng chọn đã chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Save Selection để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Sav...
-
-### Câu 209: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?
-- **Đáp án chuẩn**: `background-image`
-- **Các lựa chọn**: A. background-image, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập ảnh nề...
-
-### Câu 216: Trang Web là gì?
-- **Đáp án chuẩn**: `Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML`
-- **Các lựa chọn**: A. Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trang Web là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trang Web là gì?...
-
-### Câu 221: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?
-- **Đáp án chuẩn**: `2 điểm`
-- **Các lựa chọn**: A. 2 điểm, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mặc định số điểm mẫu được sử d...
-
-### Câu 222: Thẻ <input type="text"> dùng để làm gì trong HTML?
-- **Đáp án chuẩn**: `Tạo một ô text cho phép nhập văn bản 1 dòng`
-- **Các lựa chọn**: A. Tạo một ô text cho phép nhập văn bản 1 dòng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ <input type="text"> dùng để làm gì trong HTML?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ <input type="text"> dùng đ...
-
-### Câu 224: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?
-- **Đáp án chuẩn**: `<td>`
-- **Các lựa chọn**: A. <td>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ...
-
-### Câu 228: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ "Tìm kiếm" ta dùng cú pháp nào?
-- **Đáp án chuẩn**: `<input type="submit" value="Tìm kiếm">`
-- **Các lựa chọn**: A. <input type="submit" value="Tìm kiếm">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ "Tìm kiếm" ta dùng cú pháp nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m...
-
-### Câu 231: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?
-- **Đáp án chuẩn**: `Gạch nung / Đất sét`
-- **Các lựa chọn**: A. Gạch nung / Đất sét, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các sản phẩm thời kỳ đầu của t...
-
-### Câu 233: Đâu là những thẻ dành cho việc tạo bảng trong HTML?
-- **Đáp án chuẩn**: `<table>, <tr>, <td>`
-- **Các lựa chọn**: A. <table>, <tr>, <td>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đâu là những thẻ dành cho việc tạo bảng trong HTML?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đâu là những thẻ dành cho việc...
-
-### Câu 234: Thao tác vào menu Select / Deselect để làm gì?
-- **Đáp án chuẩn**: `Hủy vùng chọn`
-- **Các lựa chọn**: A. Hủy vùng chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselect để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des...
-
-### Câu 237: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?
-- **Đáp án chuẩn**: `Trong phần thẻ <head> của trang HTML`
-- **Các lựa chọn**: A. Trong phần thẻ <head> của trang HTML, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đặt dòng liên kết với file CSS...
-
-### Câu 238: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?
-- **Đáp án chuẩn**: `border-left-width`
-- **Các lựa chọn**: A. border-left-width, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập duy nh...
-
-### Câu 242: Thẻ <input type="text"> dùng để làm gì?
-- **Đáp án chuẩn**: `Tạo một ô textbox cho phép nhập văn bản 1 dòng`
-- **Các lựa chọn**: A. Tạo một ô textbox cho phép nhập văn bản 1 dòng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ <input type="text"> dùng để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ <input type="text"> dùng đ...
-
-### Câu 243: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?
-- **Đáp án chuẩn**: `<td>`
-- **Các lựa chọn**: A. <td>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ...
-
-### Câu 244: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?
-- **Đáp án chuẩn**: `font-family`
-- **Các lựa chọn**: A. font-family, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, đâu là thuộc tính đ...
-
-### Câu 245: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?
-- **Đáp án chuẩn**: `Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập`
-- **Các lựa chọn**: A. Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đâu ...
-
-### Câu 246: Thẻ HTML nào tạo ra 1 checkbox?
-- **Đáp án chuẩn**: `<input type="checkbox">`
-- **Các lựa chọn**: A. <input type="checkbox">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra 1 checkbox?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra 1 checkbox...
-
-### Câu 251: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?
-- **Đáp án chuẩn**: `Tất cả các ý trên`
-- **Các lựa chọn**: A. Tất cả các ý trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dữ liệu thô đã thu thập sẽ vô ...
-
-### Câu 254: Nếu bạn cảm thấy tắt tất cả các tính năng phát hiện phối hợp Hà Nội, bạn có thể sử dụng tên vùng thuộc tính nào?
+### Câu 192: Nếu bạn cảm thấy tắt tất cả các tính năng phát hiện phối hợp Hà Nội, bạn có thể sử dụng tên vùng thuộc tính nào?
 - **Đáp án chuẩn**: `Dòng` *(Theo ngữ cảnh trên màn hình)*`
 - **Các lựa chọn**: A. Dòng` *(Theo ngữ cảnh trên màn hình)*, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nếu bạn cảm thấy tắt tất cả các tính năng phát hiện phối hợp Hà Nội, bạn có thể sử dụng tên vùng thuộc tính nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Nếu bạn cảm thấy tắt tất cả cá...
 
-### Câu 255: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?
-- **Đáp án chuẩn**: `Tất cả đáp án trên`
-- **Các lựa chọn**: A. Tất cả đáp án trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi...
+### Câu 193: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?
+- **Đáp án chuẩn**: `a:hover { color: red; }`
+- **Các lựa chọn**: A. a:hover { color: red; }, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để tạo hiệu ứng màu...
 
-### Câu 256: Thẻ HTML <input type="button"> dùng để làm gì?
-- **Đáp án chuẩn**: `Tạo một nút lệnh`
-- **Các lựa chọn**: A. Tạo một nút lệnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML <input type="button"> dùng để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML <input type="button">...
+### Câu 194: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?
+- **Đáp án chuẩn**: `<STRONG>`
+- **Các lựa chọn**: A. <STRONG>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Hiển thị nội dung văn bản đậm ...
+
+### Câu 195: Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?
+- **Đáp án chuẩn**: `Ẩn / Hiện tab trước đó`
+- **Các lựa chọn**: A. Ẩn / Hiện tab trước đó, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tổ hợp phím tắt Shift + Tab có...
+
+### Câu 196: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?
+- **Đáp án chuẩn**: `Dấu chấm (.)`
+- **Các lựa chọn**: A. Dấu chấm (.), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tên miền gồm nhiều trường được...
+
+### Câu 197: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?
+- **Đáp án chuẩn**: `Inline Style > Internal Style Sheet > External Style Sheet > Browser default`
+- **Các lựa chọn**: A. Inline Style > Internal Style Sheet > External Style Sheet > Browser default, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thứ tự ưu tiên áp dụng định dạ...
+
+### Câu 198: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?
+- **Đáp án chuẩn**: `Dạng điểm`
+- **Các lựa chọn**: A. Dạng điểm, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thuộc tính của dữ liệu vector ...
+
+### Câu 199: Ngôn ngữ siêu văn bản được viết tắt là gì?
+- **Đáp án chuẩn**: `HTML`
+- **Các lựa chọn**: A. HTML, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ngôn ngữ siêu văn bản được viết tắt là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ngôn ngữ siêu văn bản được viế...
+
+### Câu 200: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?
+- **Đáp án chuẩn**: `Hai dấu gạch chéo (//)`
+- **Các lựa chọn**: A. Hai dấu gạch chéo (//), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong URL, phần định danh giao...
+
+### Câu 201: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?
+- **Đáp án chuẩn**: `<font face="Arial">`
+- **Các lựa chọn**: A. <font face="Arial">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, để định dạng tên f...
+
+### Câu 202: Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?
+- **Đáp án chuẩn**: `Nghịch đảo vùng chọn`
+- **Các lựa chọn**: A. Nghịch đảo vùng chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Inv...
+
+### Câu 203: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?
+- **Đáp án chuẩn**: `border-top-style`
+- **Các lựa chọn**: A. border-top-style, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để chỉ thiết lập du...
+
+### Câu 204: Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?
+- **Đáp án chuẩn**: `body { color: black; }`
+- **Các lựa chọn**: A. body { color: black; }, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dòng nào sau đây tuân theo đún...
+
+### Câu 205: Thẻ <input type="text"> dùng để làm gì trong HTML?
+- **Đáp án chuẩn**: `Tạo một ô text để nhập dữ liệu 1 dòng`
+- **Các lựa chọn**: A. Tạo một ô text để nhập dữ liệu 1 dòng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ <input type="text"> dùng để làm gì trong HTML?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ <input type="text"> dùng đ...
+
+### Câu 206: Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?
+- **Đáp án chuẩn**: `<h6>`
+- **Các lựa chọn**: A. <h6>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào sau đây cho định ...
+
+### Câu 207: Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?
+- **Đáp án chuẩn**: `Dữ liệu thu thập được truyền tải nhanh và rộng rãi`
+- **Các lựa chọn**: A. Dữ liệu thu thập được truyền tải nhanh và rộng rãi, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Một trong những thuận lợi khi ...
+
+### Câu 208: Tổ chức nào tạo ra các chuẩn Web (Web Standards)?
+- **Đáp án chuẩn**: `World Wide Web Consortium (W3C)`
+- **Các lựa chọn**: A. World Wide Web Consortium (W3C), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tổ chức nào tạo ra các chuẩn Web (Web Standards)?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tổ chức nào tạo ra các chuẩn W...
+
+### Câu 209: Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?
+- **Đáp án chuẩn**: `<input type="submit" value="Tìm kiếm">`
+- **Các lựa chọn**: A. <input type="submit" value="Tìm kiếm">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, tạo một nút submit...
+
+### Câu 210: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?
+- **Đáp án chuẩn**: `Các ô lưới hình vuông`
+- **Các lựa chọn**: A. Các ô lưới hình vuông, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mô hình GRID được thành lập tr...
+
+### Câu 211: Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?
+- **Đáp án chuẩn**: `Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang`
+- **Các lựa chọn**: A. Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điều nào sau đây là đúng đối v...
+
+### Câu 212: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?
+- **Đáp án chuẩn**: `FormBuilder`
+- **Các lựa chọn**: A. FormBuilder, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu...
+
+### Câu 213: Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?
+- **Đáp án chuẩn**: `Sử dụng công nghệ mới một cách linh hoạt hơn`
+- **Các lựa chọn**: A. Sử dụng công nghệ mới một cách linh hoạt hơn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các công nghệ tích hợp dữ liệu...
+
+### Câu 214: Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?
+- **Đáp án chuẩn**: `VERCON`
+- **Các lựa chọn**: A. VERCON, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu...
+
+### Câu 215: Mạng nào cho phép chia sẻ tệp tin và tài nguyên?
+- **Đáp án chuẩn**: `Mạng máy tính (LAN / Internet)`
+- **Các lựa chọn**: A. Mạng máy tính (LAN / Internet), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mạng nào cho phép chia sẻ tệp tin và tài nguyên?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mạng nào cho phép chia sẻ tệp ...
+
+### Câu 216: Trong CSS, thuộc tính font-style được dùng để làm gì?
+- **Đáp án chuẩn**: `Thiết lập kiểu chữ in nghiêng cho văn bản`
+- **Các lựa chọn**: A. Thiết lập kiểu chữ in nghiêng cho văn bản, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, thuộc tính font-style được dùng để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, thuộc tính font-sty...
+
+### Câu 217: Cách mạng Xanh bắt nguồn từ quốc gia nào?
+- **Đáp án chuẩn**: `Mexico`
+- **Các lựa chọn**: A. Mexico, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Cách mạng Xanh bắt nguồn từ quốc gia nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Cách mạng Xanh bắt nguồn từ qu...
+
+### Câu 218: Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?
+- **Đáp án chuẩn**: `Định dạng khoảng đệm phía dưới 20px`
+- **Các lựa chọn**: A. Định dạng khoảng đệm phía dưới 20px, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, khai báo padding-bo...
+
+### Câu 219: Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?
+- **Đáp án chuẩn**: `Phép chiếu mặt trụ`
+- **Các lựa chọn**: A. Phép chiếu mặt trụ, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các quốc gia ở khu vực gần xíc...
+
+### Câu 220: Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?
+- **Đáp án chuẩn**: `Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác)`
+- **Các lựa chọn**: A. Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Lượng carbon hữu cơ có trong đ...
+
+### Câu 221: Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?
+- **Đáp án chuẩn**: `h1 { background-color: #FFFFFF; }`
+- **Các lựa chọn**: A. h1 { background-color: #FFFFFF; }, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Làm thế nào để thêm màu nền ch...
+
+### Câu 222: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?
+- **Đáp án chuẩn**: `Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD)`
+- **Các lựa chọn**: A. Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thiết bị nào hỗ trợ cho việc l...
+
+### Câu 223: Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?
+- **Đáp án chuẩn**: `Hành động`
+- **Các lựa chọn**: A. Hành động, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong các thông tin sau, thông...
+
+### Câu 224: Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?
+- **Đáp án chuẩn**: `Tất cả các phương án trên (GPS, GIS, Wifi và SMS)`
+- **Các lựa chọn**: A. Tất cả các phương án trên (GPS, GIS, Wifi và SMS), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ nào có thể phổ biến kế...
+
+### Câu 225: Độ dốc (Slope) được định nghĩa là thế nào?
+- **Đáp án chuẩn**: `Là sự chênh cao giữa mặt nghiêng và mặt ngang`
+- **Các lựa chọn**: A. Là sự chênh cao giữa mặt nghiêng và mặt ngang, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Độ dốc (Slope) được định nghĩa là thế nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Độ dốc (Slope) được định nghĩa...
+
+### Câu 226: Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?
+- **Đáp án chuẩn**: `5 Record được chọn (5 hàng dữ liệu)`
+- **Các lựa chọn**: A. 5 Record được chọn (5 hàng dữ liệu), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu thuộc t...
+
+### Câu 227: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?
+- **Đáp án chuẩn**: `text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*`
+- **Các lựa chọn**: A. text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, làm sao để mỗi từ t...
+
+### Câu 228: Trang Web (Web page) là gì?
+- **Đáp án chuẩn**: `Tất cả đều đúng`
+- **Các lựa chọn**: A. Tất cả đều đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trang Web (Web page) là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trang Web (Web page) là gì?...
+
+### Câu 229: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?
+- **Đáp án chuẩn**: `Tranh sơn dầu`
+- **Các lựa chọn**: A. Tranh sơn dầu, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Sản phẩm nào không phải là sản...
+
+### Câu 230: Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?
+- **Đáp án chuẩn**: `<h6>`
+- **Các lựa chọn**: A. <h6>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào định dạng tiêu đề...
+
+### Câu 231: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?
+- **Đáp án chuẩn**: `border-style`
+- **Các lựa chọn**: A. border-style, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập kiểu d...
+
+### Câu 232: Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?
+- **Đáp án chuẩn**: `rowspan`
+- **Các lựa chọn**: A. rowspan, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, để gộp 2 hay nhiều...
+
+### Câu 233: Để liên kết tới External Style sheet ta sử dụng thẻ nào?
+- **Đáp án chuẩn**: `<link>`
+- **Các lựa chọn**: A. <link>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để liên kết tới External Style sheet ta sử dụng thẻ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để liên kết tới External Style...
+
+### Câu 234: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?
+- **Đáp án chuẩn**: `Đúng`
+- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Nếu bạn cần tìm tất cả các tỉn...
+
+### Câu 235: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?
+- **Đáp án chuẩn**: `<tr>`
+- **Các lựa chọn**: A. <tr>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, để tạo một dòng tr...
+
+### Câu 236: Thẻ HTML nào tạo ra chữ gạch chân?
+- **Đáp án chuẩn**: `<u>`
+- **Các lựa chọn**: A. <u>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra chữ gạch chân?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra chữ gạch c...
+
+### Câu 237: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?
+- **Đáp án chuẩn**: `font-weight: bold`
+- **Các lựa chọn**: A. font-weight: bold, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thuộc tính nào làm chữ trong t...
+
+### Câu 238: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?
+- **Đáp án chuẩn**: `4 bước`
+- **Các lựa chọn**: A. 4 bước, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi xem xét cách tốt nhất để p...
+
+### Câu 239: Thao tác vào menu Select / Save Selection để làm gì?
+- **Đáp án chuẩn**: `Lưu vùng chọn đã chọn`
+- **Các lựa chọn**: A. Lưu vùng chọn đã chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Save Selection để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Sav...
+
+### Câu 240: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?
+- **Đáp án chuẩn**: `background-image`
+- **Các lựa chọn**: A. background-image, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập ảnh nề...
+
+### Câu 241: Trang Web là gì?
+- **Đáp án chuẩn**: `Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML`
+- **Các lựa chọn**: A. Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trang Web là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trang Web là gì?...
+
+### Câu 242: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ "Tìm kiếm" ta dùng cú pháp nào?
+- **Đáp án chuẩn**: `<input type="submit" value="Tìm kiếm">`
+- **Các lựa chọn**: A. <input type="submit" value="Tìm kiếm">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ "Tìm kiếm" ta dùng cú pháp nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m...
+
+### Câu 243: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?
+- **Đáp án chuẩn**: `<td>`
+- **Các lựa chọn**: A. <td>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ...
+
+### Câu 244: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?
+- **Đáp án chuẩn**: `2 điểm`
+- **Các lựa chọn**: A. 2 điểm, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mặc định số điểm mẫu được sử d...
+
+### Câu 245: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?
+- **Đáp án chuẩn**: `Gạch nung / Đất sét`
+- **Các lựa chọn**: A. Gạch nung / Đất sét, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các sản phẩm thời kỳ đầu của t...
+
+### Câu 246: Đâu là những thẻ dành cho việc tạo bảng trong HTML?
+- **Đáp án chuẩn**: `<table>, <tr>, <td>`
+- **Các lựa chọn**: A. <table>, <tr>, <td>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đâu là những thẻ dành cho việc tạo bảng trong HTML?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đâu là những thẻ dành cho việc...
+
+### Câu 247: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?
+- **Đáp án chuẩn**: `Trong phần thẻ <head> của trang HTML`
+- **Các lựa chọn**: A. Trong phần thẻ <head> của trang HTML, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đặt dòng liên kết với file CSS...
+
+### Câu 248: Thao tác vào menu Select / Deselect để làm gì?
+- **Đáp án chuẩn**: `Hủy vùng chọn`
+- **Các lựa chọn**: A. Hủy vùng chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselect để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des...
+
+### Câu 249: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?
+- **Đáp án chuẩn**: `border-left-width`
+- **Các lựa chọn**: A. border-left-width, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập duy nh...
+
+### Câu 250: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?
+- **Đáp án chuẩn**: `<td>`
+- **Các lựa chọn**: A. <td>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ...
+
+### Câu 251: Thẻ <input type="text"> dùng để làm gì?
+- **Đáp án chuẩn**: `Tạo một ô textbox cho phép nhập văn bản 1 dòng`
+- **Các lựa chọn**: A. Tạo một ô textbox cho phép nhập văn bản 1 dòng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ <input type="text"> dùng để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ <input type="text"> dùng đ...
+
+### Câu 252: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?
+- **Đáp án chuẩn**: `font-family`
+- **Các lựa chọn**: A. font-family, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, đâu là thuộc tính đ...
+
+### Câu 253: Thẻ HTML nào tạo ra 1 checkbox?
+- **Đáp án chuẩn**: `<input type="checkbox">`
+- **Các lựa chọn**: A. <input type="checkbox">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra 1 checkbox?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra 1 checkbox...
+
+### Câu 254: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?
+- **Đáp án chuẩn**: `Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập`
+- **Các lựa chọn**: A. Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đâu ...
+
+### Câu 255: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?
+- **Đáp án chuẩn**: `Tất cả các ý trên`
+- **Các lựa chọn**: A. Tất cả các ý trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dữ liệu thô đã thu thập sẽ vô ...
 
 ### Câu 257: “GSM” / “GMS” viết tắt của cụm từ gì trong đo lường định lượng giấy?
 - **Đáp án chuẩn**: `Grams per Square Meter`
@@ -653,245 +869,29 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: “GSM” / “GMS” viết tắt của cụm từ gì trong đo lường định lượng giấy?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: “GSM” / “GMS” viết tắt của cụm...
 
-### Câu 258: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?
-- **Đáp án chuẩn**: `<STRONG>`
-- **Các lựa chọn**: A. <STRONG>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Hiển thị nội dung văn bản đậm ...
+### Câu 303: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?
+- **Đáp án chuẩn**: `Chồng lớp điểm`
+- **Các lựa chọn**: A. Chồng lớp điểm, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Nếu bạn muốn xác định khu vực ...
 
-### Câu 259: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?
-- **Đáp án chuẩn**: `Tất cả đáp án trên đều sai`
-- **Các lựa chọn**: A. Tất cả đáp án trên đều sai, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Canh tác chính xác qua công ng...
+### Câu 315: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?
+- **Đáp án chuẩn**: `Tất cả đáp án trên`
+- **Các lựa chọn**: A. Tất cả đáp án trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi...
 
-### Câu 260: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?
+### Câu 316: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?
 - **Đáp án chuẩn**: `NOAA`
 - **Các lựa chọn**: A. NOAA, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi...
 
-### Câu 261: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?
-- **Đáp án chuẩn**: `a:hover { color: red; }`
-- **Các lựa chọn**: A. a:hover { color: red; }, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để tạo hiệu ứng màu...
-
-### Câu 262: Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?
-- **Đáp án chuẩn**: `Ẩn / Hiện tab trước đó`
-- **Các lựa chọn**: A. Ẩn / Hiện tab trước đó, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tổ hợp phím tắt Shift + Tab có...
-
-### Câu 263: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?
-- **Đáp án chuẩn**: `Dấu chấm (.)`
-- **Các lựa chọn**: A. Dấu chấm (.), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tên miền gồm nhiều trường được...
-
-### Câu 264: Ngôn ngữ siêu văn bản được viết tắt là gì?
-- **Đáp án chuẩn**: `HTML`
-- **Các lựa chọn**: A. HTML, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ngôn ngữ siêu văn bản được viết tắt là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ngôn ngữ siêu văn bản được viế...
-
-### Câu 269: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?
-- **Đáp án chuẩn**: `Dạng điểm`
-- **Các lựa chọn**: A. Dạng điểm, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thuộc tính của dữ liệu vector ...
-
-### Câu 270: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?
-- **Đáp án chuẩn**: `Inline Style > Internal Style Sheet > External Style Sheet > Browser default`
-- **Các lựa chọn**: A. Inline Style > Internal Style Sheet > External Style Sheet > Browser default, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thứ tự ưu tiên áp dụng định dạ...
-
-### Câu 271: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?
-- **Đáp án chuẩn**: `Hai dấu gạch chéo (//)`
-- **Các lựa chọn**: A. Hai dấu gạch chéo (//), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong URL, phần định danh giao...
-
-### Câu 273: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?
-- **Đáp án chuẩn**: `<font face="Arial">`
-- **Các lựa chọn**: A. <font face="Arial">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, để định dạng tên f...
-
-### Câu 275: Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?
-- **Đáp án chuẩn**: `Nghịch đảo vùng chọn`
-- **Các lựa chọn**: A. Nghịch đảo vùng chọn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Inv...
-
-### Câu 276: Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?
-- **Đáp án chuẩn**: `body { color: black; }`
-- **Các lựa chọn**: A. body { color: black; }, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dòng nào sau đây tuân theo đún...
-
-### Câu 277: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?
-- **Đáp án chuẩn**: `border-top-style`
-- **Các lựa chọn**: A. border-top-style, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, để chỉ thiết lập du...
-
-### Câu 280: Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?
-- **Đáp án chuẩn**: `<h6>`
-- **Các lựa chọn**: A. <h6>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào sau đây cho định ...
-
-### Câu 281: Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?
-- **Đáp án chuẩn**: `Dữ liệu thu thập được truyền tải nhanh và rộng rãi`
-- **Các lựa chọn**: A. Dữ liệu thu thập được truyền tải nhanh và rộng rãi, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Một trong những thuận lợi khi ...
-
-### Câu 283: Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?
-- **Đáp án chuẩn**: `<input type="submit" value="Tìm kiếm">`
-- **Các lựa chọn**: A. <input type="submit" value="Tìm kiếm">, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, tạo một nút submit...
-
-### Câu 288: Tổ chức nào tạo ra các chuẩn Web (Web Standards)?
-- **Đáp án chuẩn**: `World Wide Web Consortium (W3C)`
-- **Các lựa chọn**: A. World Wide Web Consortium (W3C), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tổ chức nào tạo ra các chuẩn Web (Web Standards)?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tổ chức nào tạo ra các chuẩn W...
-
-### Câu 289: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?
-- **Đáp án chuẩn**: `Các ô lưới hình vuông`
-- **Các lựa chọn**: A. Các ô lưới hình vuông, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mô hình GRID được thành lập tr...
-
-### Câu 292: Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?
-- **Đáp án chuẩn**: `Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang`
-- **Các lựa chọn**: A. Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điều nào sau đây là đúng đối v...
-
-### Câu 293: Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?
-- **Đáp án chuẩn**: `Sử dụng công nghệ mới một cách linh hoạt hơn`
-- **Các lựa chọn**: A. Sử dụng công nghệ mới một cách linh hoạt hơn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các công nghệ tích hợp dữ liệu...
-
-### Câu 294: Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?
-- **Đáp án chuẩn**: `VERCON`
-- **Các lựa chọn**: A. VERCON, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu...
-
-### Câu 295: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?
-- **Đáp án chuẩn**: `FormBuilder`
-- **Các lựa chọn**: A. FormBuilder, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu...
-
-### Câu 296: Mạng nào cho phép chia sẻ tệp tin và tài nguyên?
-- **Đáp án chuẩn**: `Mạng máy tính (LAN / Internet)`
-- **Các lựa chọn**: A. Mạng máy tính (LAN / Internet), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mạng nào cho phép chia sẻ tệp tin và tài nguyên?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mạng nào cho phép chia sẻ tệp ...
-
-### Câu 300: Trong CSS, thuộc tính font-style được dùng để làm gì?
-- **Đáp án chuẩn**: `Thiết lập kiểu chữ in nghiêng cho văn bản`
-- **Các lựa chọn**: A. Thiết lập kiểu chữ in nghiêng cho văn bản, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, thuộc tính font-style được dùng để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, thuộc tính font-sty...
-
-### Câu 302: Cách mạng Xanh bắt nguồn từ quốc gia nào?
-- **Đáp án chuẩn**: `Mexico`
-- **Các lựa chọn**: A. Mexico, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Cách mạng Xanh bắt nguồn từ quốc gia nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Cách mạng Xanh bắt nguồn từ qu...
-
-### Câu 303: Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?
-- **Đáp án chuẩn**: `Phép chiếu mặt trụ`
-- **Các lựa chọn**: A. Phép chiếu mặt trụ, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các quốc gia ở khu vực gần xíc...
-
-### Câu 304: Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?
-- **Đáp án chuẩn**: `Định dạng khoảng đệm phía dưới 20px`
-- **Các lựa chọn**: A. Định dạng khoảng đệm phía dưới 20px, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, khai báo padding-bo...
-
-### Câu 307: Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?
-- **Đáp án chuẩn**: `h1 { background-color: #FFFFFF; }`
-- **Các lựa chọn**: A. h1 { background-color: #FFFFFF; }, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Làm thế nào để thêm màu nền ch...
-
-### Câu 308: Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?
-- **Đáp án chuẩn**: `Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác)`
-- **Các lựa chọn**: A. Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Lượng carbon hữu cơ có trong đ...
-
-### Câu 310: Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?
-- **Đáp án chuẩn**: `Hành động`
-- **Các lựa chọn**: A. Hành động, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong các thông tin sau, thông...
-
-### Câu 311: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?
-- **Đáp án chuẩn**: `Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD)`
-- **Các lựa chọn**: A. Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thiết bị nào hỗ trợ cho việc l...
-
-### Câu 313: Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?
-- **Đáp án chuẩn**: `5 Record được chọn (5 hàng dữ liệu)`
-- **Các lựa chọn**: A. 5 Record được chọn (5 hàng dữ liệu), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu thuộc t...
-
-### Câu 314: Độ dốc (Slope) được định nghĩa là thế nào?
-- **Đáp án chuẩn**: `Là sự chênh cao giữa mặt nghiêng và mặt ngang`
-- **Các lựa chọn**: A. Là sự chênh cao giữa mặt nghiêng và mặt ngang, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Độ dốc (Slope) được định nghĩa là thế nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Độ dốc (Slope) được định nghĩa...
-
-### Câu 316: Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?
-- **Đáp án chuẩn**: `Tất cả các phương án trên (GPS, GIS, Wifi và SMS)`
-- **Các lựa chọn**: A. Tất cả các phương án trên (GPS, GIS, Wifi và SMS), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ nào có thể phổ biến kế...
-
-### Câu 319: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?
-- **Đáp án chuẩn**: `text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*`
-- **Các lựa chọn**: A. text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS, làm sao để mỗi từ t...
-
-### Câu 323: Trang Web (Web page) là gì?
-- **Đáp án chuẩn**: `Tất cả đều đúng`
-- **Các lựa chọn**: A. Tất cả đều đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trang Web (Web page) là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trang Web (Web page) là gì?...
-
-### Câu 324: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?
-- **Đáp án chuẩn**: `Tranh sơn dầu`
-- **Các lựa chọn**: A. Tranh sơn dầu, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Sản phẩm nào không phải là sản...
-
-### Câu 327: Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?
-- **Đáp án chuẩn**: `<h6>`
-- **Các lựa chọn**: A. <h6>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thẻ HTML nào định dạng tiêu đề...
-
-### Câu 330: Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?
-- **Đáp án chuẩn**: `rowspan`
-- **Các lựa chọn**: A. rowspan, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong HTML, để gộp 2 hay nhiều...
+### Câu 317: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?
+- **Đáp án chuẩn**: `Tất cả đáp án trên đều sai`
+- **Các lựa chọn**: A. Tất cả đáp án trên đều sai, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Canh tác chính xác qua công ng...
 
 ### Câu 332: ĐỀ TIN HỌC LÝ THUYẾT MỚI (ĐÃ LÀM SẠCH VÀ CHUẨN HÓA)
 - **Đáp án chuẩn**: `Không có phương án`
@@ -899,13 +899,13 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: ĐỀ TIN HỌC LÝ THUYẾT MỚI (ĐÃ LÀM SẠCH VÀ CHUẨN HÓA)
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: ĐỀ TIN HỌC LÝ THUYẾT MỚI (ĐÃ L...
 
-### Câu 333: Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?
+### Câu 334: Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?
 - **Đáp án chuẩn**: `B. display`
 - **Các lựa chọn**: A. B. display, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong CSS,để thiết lập kiểu hi...
 
-### Câu 336: Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)
+### Câu 337: Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)
 - **Đáp án chuẩn**: `A. Tất cả đều đúng`
 - **Các lựa chọn**: A. A. Tất cả đều đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)
@@ -1077,23 +1077,23 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Burn tool dùng để làm gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ Burn tool dùng để làm ...
 
-### Câu 148: Chức năng Gradient Overlay tạo hiệu ứng gì cho lớp ảnh (layer)?
+### Câu 145: Chức năng Gradient Overlay tạo hiệu ứng gì cho lớp ảnh (layer)?
 - **Đáp án chuẩn**: `Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp`
 - **Các lựa chọn**: A. Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Gradient Overlay tạo hiệu ứng gì cho lớp ảnh (layer)?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Gradient Overlay tạo...
 
-### Câu 149: Mã màu #FFFFFF là mã của màu gì trong Photoshop?
-- **Đáp án chuẩn**: `White (Trắng)`
-- **Các lựa chọn**: A. White (Trắng), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mã màu #FFFFFF là mã của màu gì trong Photoshop?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mã màu #FFFFFF là mã của màu g...
-
-### Câu 151: Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?
+### Câu 149: Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?
 - **Đáp án chuẩn**: `View / Tool box`
 - **Các lựa chọn**: A. View / Tool box, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để ẩn hoặc hiện thanh công cụ ...
+
+### Câu 152: Mã màu #FFFFFF là mã của màu gì trong Photoshop?
+- **Đáp án chuẩn**: `White (Trắng)`
+- **Các lựa chọn**: A. White (Trắng), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mã màu #FFFFFF là mã của màu gì trong Photoshop?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mã màu #FFFFFF là mã của màu g...
 
 ### Câu 157: Để cắt xén vùng ảnh trong Photoshop ta chọn công cụ nào?
 - **Đáp án chuẩn**: `Crop Tool`
@@ -1101,7 +1101,7 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để cắt xén vùng ảnh trong Photoshop ta chọn công cụ nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để cắt xén vùng ảnh trong Phot...
 
-### Câu 165: Công cụ Sharpen Tool trong Photoshop dùng để làm gì?
+### Câu 163: Công cụ Sharpen Tool trong Photoshop dùng để làm gì?
 - **Đáp án chuẩn**: `Tạo độ sắc nét cho vùng ảnh`
 - **Các lựa chọn**: A. Tạo độ sắc nét cho vùng ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool trong Photoshop dùng để làm gì?
@@ -1119,235 +1119,235 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Stroke trong Photoshop tạo hiệu ứng gì cho lớp ảnh?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Stroke trong Photosh...
 
-### Câu 178: Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?
+### Câu 181: Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?
 - **Đáp án chuẩn**: `Window \ Tool box`
 - **Các lựa chọn**: A. Window \ Tool box, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để bật / tắt Tools Box trong P...
 
-### Câu 201: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?
-- **Đáp án chuẩn**: `Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp`
-- **Các lựa chọn**: A. Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Drop Shadow tạo hiệu...
-
-### Câu 205: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?
-- **Đáp án chuẩn**: `Sharpen Tool`
-- **Các lựa chọn**: A. Sharpen Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ nào sau đây tạo độ sắc...
-
-### Câu 206: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?
-- **Đáp án chuẩn**: `Đúng`
-- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ảnh chụp từ vệ tinh Landsat là...
-
-### Câu 210: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?
-- **Đáp án chuẩn**: `Ctrl + E`
-- **Các lựa chọn**: A. Ctrl + E, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để liên kết các layer với nhau...
-
-### Câu 211: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?
-- **Đáp án chuẩn**: `Thiết lập độ phân giải cho hình ảnh`
-- **Các lựa chọn**: A. Thiết lập độ phân giải cho hình ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, tham số ...
-
-### Câu 213: Công cụ Sharpen Tool dùng để làm gì?
-- **Đáp án chuẩn**: `Tạo độ sắc nét cho vùng ảnh`
-- **Các lựa chọn**: A. Tạo độ sắc nét cho vùng ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool dùng để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool dùng để l...
-
-### Câu 215: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?
-- **Đáp án chuẩn**: `Phân tích vùng đệm (Buffer)`
-- **Các lựa chọn**: A. Phân tích vùng đệm (Buffer), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản...
-
-### Câu 217: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?
-- **Đáp án chuẩn**: `Đúng`
-- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Outer Glow tạo hiệu ...
-
-### Câu 220: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?
-- **Đáp án chuẩn**: `Elliptical Marquee Tool`
-- **Các lựa chọn**: A. Elliptical Marquee Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình trò...
-
-### Câu 226: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?
-- **Đáp án chuẩn**: `Điểm bất kỳ trên hình ảnh`
-- **Các lựa chọn**: A. Điểm bất kỳ trên hình ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Eyedropper Tool trong Photosho...
-
-### Câu 230: Thao tác vào View / Screen Mode trong Photoshop để làm gì?
-- **Đáp án chuẩn**: `Để chuyển qua các chế độ hiển thị màn hình khác nhau`
-- **Các lựa chọn**: A. Để chuyển qua các chế độ hiển thị màn hình khác nhau, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Screen Mode trong Photoshop để làm gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào View / Screen Mod...
-
-### Câu 236: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?
-- **Đáp án chuẩn**: `Window / Tools`
-- **Các lựa chọn**: A. Window / Tools, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để bật / tắt Tool Box trong Ph...
-
-### Câu 239: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?
-- **Đáp án chuẩn**: `Ctrl + D`
-- **Các lựa chọn**: A. Ctrl + D, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để hủy vùng chọn trong Photosh...
-
-### Câu 240: Mã màu đen trong Photoshop (HEX code) là gì?
-- **Đáp án chuẩn**: `#000000`
-- **Các lựa chọn**: A. #000000, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mã màu đen trong Photoshop (HEX code) là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mã màu đen trong Photoshop (HE...
-
-### Câu 241: Menu nào để thao tác lưu tệp tin trong Photoshop?
-- **Đáp án chuẩn**: `File`
-- **Các lựa chọn**: A. File, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Menu nào để thao tác lưu tệp tin trong Photoshop?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tệp t...
-
-### Câu 249: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?
-- **Đáp án chuẩn**: `Phân tích vùng đệm (Buffer)`
-- **Các lựa chọn**: A. Phân tích vùng đệm (Buffer), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản...
-
-### Câu 265: Để ghép các đối tượng được lưu trong các layer khác nhau từ các file tài liệu khác nhau thì ta có thể làm như thế nào?
-- **Đáp án chuẩn**: `Cả hai đáp án đều đúng (Dùng thao tác kéo layer trong Layer palette hoặc kéo layer từ cửa sổ hiển thị)`
-- **Các lựa chọn**: A. Cả hai đáp án đều đúng (Dùng thao tác kéo layer trong Layer palette hoặc kéo layer từ cửa sổ hiển thị), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để ghép các đối tượng được lưu trong các layer khác nhau từ các file tài liệu khác nhau thì ta có thể làm như thế nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để ghép các đối tượng được lưu...
-
-### Câu 266: Muốn gộp các lớp mới (các layer) thành một layer ta dùng tổ hợp phím nào trong Photoshop?
-- **Đáp án chuẩn**: `Ctrl + Shift + E`
-- **Các lựa chọn**: A. Ctrl + Shift + E, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Muốn gộp các lớp mới (các layer) thành một layer ta dùng tổ hợp phím nào trong Photoshop?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Muốn gộp các lớp mới (các laye...
-
-### Câu 267: Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?
+### Câu 256: Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?
 - **Đáp án chuẩn**: `Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar)`
 - **Các lựa chọn**: A. Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để cuộn xem hình ảnh mà kích t...
 
-### Câu 268: Vẽ biểu đồ, cảnh báo chính xác cung cấp một lượng thông tin cho nông dân dựa trên quy trình sản xuất. Vậy nó không thể sai lệch thông tin nào dưới đây?
+### Câu 258: Để ghép các đối tượng được lưu trong các layer khác nhau từ các file tài liệu khác nhau thì ta có thể làm như thế nào?
+- **Đáp án chuẩn**: `Cả hai đáp án đều đúng (Dùng thao tác kéo layer trong Layer palette hoặc kéo layer từ cửa sổ hiển thị)`
+- **Các lựa chọn**: A. Cả hai đáp án đều đúng (Dùng thao tác kéo layer trong Layer palette hoặc kéo layer từ cửa sổ hiển thị), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để ghép các đối tượng được lưu trong các layer khác nhau từ các file tài liệu khác nhau thì ta có thể làm như thế nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để ghép các đối tượng được lưu...
+
+### Câu 259: Muốn gộp các lớp mới (các layer) thành một layer ta dùng tổ hợp phím nào trong Photoshop?
+- **Đáp án chuẩn**: `Ctrl + Shift + E`
+- **Các lựa chọn**: A. Ctrl + Shift + E, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Muốn gộp các lớp mới (các layer) thành một layer ta dùng tổ hợp phím nào trong Photoshop?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Muốn gộp các lớp mới (các laye...
+
+### Câu 260: Vẽ biểu đồ, cảnh báo chính xác cung cấp một lượng thông tin cho nông dân dựa trên quy trình sản xuất. Vậy nó không thể sai lệch thông tin nào dưới đây?
 - **Đáp án chuẩn**: `Chuẩn dữ liệu`
 - **Các lựa chọn**: A. Chuẩn dữ liệu, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vẽ biểu đồ, cảnh báo chính xác cung cấp một lượng thông tin cho nông dân dựa trên quy trình sản xuất. Vậy nó không thể sai lệch thông tin nào dưới đây?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vẽ biểu đồ, cảnh báo chính xác...
 
-### Câu 272: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?
-- **Đáp án chuẩn**: `Mối quan hệ không gian giữa các đối tượng`
-- **Các lựa chọn**: A. Mối quan hệ không gian giữa các đối tượng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu từ khôn...
-
-### Câu 278: Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?
-- **Đáp án chuẩn**: `Color Overlay`
-- **Các lựa chọn**: A. Color Overlay, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng nào tạo hiệu ứng phủ...
-
-### Câu 279: Muốn làm mờ đối tượng nào đó trong Photoshop ta KHÔNG THỂ sử dụng cách nào?
+### Câu 261: Muốn làm mờ đối tượng nào đó trong Photoshop ta KHÔNG THỂ sử dụng cách nào?
 - **Đáp án chuẩn**: `Chọn Eraser Tool > Opacity: 100%`
 - **Các lựa chọn**: A. Chọn Eraser Tool > Opacity: 100%, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Muốn làm mờ đối tượng nào đó trong Photoshop ta KHÔNG THỂ sử dụng cách nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Muốn làm mờ đối tượng nào đó t...
 
-### Câu 282: Ảnh trong máy tính được tạo bởi yếu tố nào?
+### Câu 262: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?
+- **Đáp án chuẩn**: `Mối quan hệ không gian giữa các đối tượng`
+- **Các lựa chọn**: A. Mối quan hệ không gian giữa các đối tượng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu từ khôn...
+
+### Câu 263: Ảnh trong máy tính được tạo bởi yếu tố nào?
 - **Đáp án chuẩn**: `Các pixel (Điểm ảnh)`
 - **Các lựa chọn**: A. Các pixel (Điểm ảnh), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ảnh trong máy tính được tạo bởi yếu tố nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ảnh trong máy tính được tạo bở...
 
-### Câu 286: Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt sẽ cho kết quả gì?
+### Câu 264: Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?
+- **Đáp án chuẩn**: `Color Overlay`
+- **Các lựa chọn**: A. Color Overlay, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng nào tạo hiệu ứng phủ...
+
+### Câu 265: Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt sẽ cho kết quả gì?
 - **Đáp án chuẩn**: `Loại bỏ phần giao của hai vùng chọn (Trừ vùng chọn)`
 - **Các lựa chọn**: A. Loại bỏ phần giao của hai vùng chọn (Trừ vùng chọn), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt sẽ cho kết quả gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Trên hình ảnh đã có vùng chọn,...
 
-### Câu 287: Muốn vẽ đường thẳng ngang, dọc hoặc nghiêng góc 45 độ bằng công cụ Pen Tool ta kết hợp phím nào?
+### Câu 266: Muốn vẽ đường thẳng ngang, dọc hoặc nghiêng góc 45 độ bằng công cụ Pen Tool ta kết hợp phím nào?
 - **Đáp án chuẩn**: `Nhấn giữ phím Shift`
 - **Các lựa chọn**: A. Nhấn giữ phím Shift, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Muốn vẽ đường thẳng ngang, dọc hoặc nghiêng góc 45 độ bằng công cụ Pen Tool ta kết hợp phím nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Muốn vẽ đường thẳng ngang, dọc...
 
-### Câu 298: Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?
-- **Đáp án chuẩn**: `Magic Wand Tool`
-- **Các lựa chọn**: A. Magic Wand Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Bộ chọn các đối tượng dạng màu...
-
-### Câu 306: Để chọn các đối tượng hình vuông / chữ nhật trong Photoshop nên dùng công cụ nào?
+### Câu 267: Để chọn các đối tượng hình vuông / chữ nhật trong Photoshop nên dùng công cụ nào?
 - **Đáp án chuẩn**: `Rectangular Marquee Tool`
 - **Các lựa chọn**: A. Rectangular Marquee Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để chọn các đối tượng hình vuông / chữ nhật trong Photoshop nên dùng công cụ nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình vuô...
 
-### Câu 309: Công cụ Dodge Tool trong Photoshop dùng để làm gì?
+### Câu 268: Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?
+- **Đáp án chuẩn**: `Magic Wand Tool`
+- **Các lựa chọn**: A. Magic Wand Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Bộ chọn các đối tượng dạng màu...
+
+### Câu 269: Công cụ Dodge Tool trong Photoshop dùng để làm gì?
 - **Đáp án chuẩn**: `Tạo độ sáng / làm sáng vùng ảnh`
 - **Các lựa chọn**: A. Tạo độ sáng / làm sáng vùng ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Dodge Tool trong Photoshop dùng để làm gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ Dodge Tool trong Photo...
 
-### Câu 315: Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?
-- **Đáp án chuẩn**: `Click và rê chuột trái liên tục để vẽ vùng chọn tự do`
-- **Các lựa chọn**: A. Click và rê chuột trái liên tục để vẽ vùng chọn tự do, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác nào dưới đây đúng để ...
-
-### Câu 317: Sao chép một layer trong Photoshop ta dùng tổ hợp phím tắt nào?
+### Câu 270: Sao chép một layer trong Photoshop ta dùng tổ hợp phím tắt nào?
 - **Đáp án chuẩn**: `Ctrl + J`
 - **Các lựa chọn**: A. Ctrl + J, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Sao chép một layer trong Photoshop ta dùng tổ hợp phím tắt nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Sao chép một layer trong Photo...
 
-### Câu 320: Đường lưới trong Photoshop & Portable có màu gì?
-- **Đáp án chuẩn**: `Xanh lơ`
-- **Các lựa chọn**: A. Xanh lơ, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đường lưới trong Photoshop & Portable có màu gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đường lưới trong Photoshop & P...
-
-### Câu 321: Để quay lại một số bước trước đó đã thực hiện trong Photoshop ta cần sử dụng tổ hợp phím tắt nào?
+### Câu 271: Để quay lại một số bước trước đó đã thực hiện trong Photoshop ta cần sử dụng tổ hợp phím tắt nào?
 - **Đáp án chuẩn**: `Ctrl + Z` *(hoặc `Ctrl + Alt + Z` đối với bản cũ)*`
 - **Các lựa chọn**: A. Ctrl + Z` *(hoặc `Ctrl + Alt + Z` đối với bản cũ)*, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để quay lại một số bước trước đó đã thực hiện trong Photoshop ta cần sử dụng tổ hợp phím tắt nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để quay lại một số bước trước ...
 
-### Câu 322: Công cụ Lasso Tool trong Photoshop có chức năng gì?
-- **Đáp án chuẩn**: `Công cụ tạo vùng chọn tự do`
-- **Các lựa chọn**: A. Công cụ tạo vùng chọn tự do, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Lasso Tool trong Photoshop có chức năng gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ Lasso Tool trong Photo...
+### Câu 272: Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?
+- **Đáp án chuẩn**: `Click và rê chuột trái liên tục để vẽ vùng chọn tự do`
+- **Các lựa chọn**: A. Click và rê chuột trái liên tục để vẽ vùng chọn tự do, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác nào dưới đây đúng để ...
 
-### Câu 325: Mã màu #FFFFFF là mã màu gì trong Photoshop?
+### Câu 273: Đường lưới trong Photoshop & Portable có màu gì?
+- **Đáp án chuẩn**: `Xanh lơ`
+- **Các lựa chọn**: A. Xanh lơ, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đường lưới trong Photoshop & Portable có màu gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đường lưới trong Photoshop & P...
+
+### Câu 274: Mã màu #FFFFFF là mã màu gì trong Photoshop?
 - **Đáp án chuẩn**: `Màu trắng (White)`
 - **Các lựa chọn**: A. Màu trắng (White), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mã màu #FFFFFF là mã màu gì trong Photoshop?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mã màu #FFFFFF là mã màu gì tr...
 
-### Câu 326: Định dạng file chuẩn của Photoshop là gì?
+### Câu 275: Công cụ Lasso Tool trong Photoshop có chức năng gì?
+- **Đáp án chuẩn**: `Công cụ tạo vùng chọn tự do`
+- **Các lựa chọn**: A. Công cụ tạo vùng chọn tự do, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Lasso Tool trong Photoshop có chức năng gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ Lasso Tool trong Photo...
+
+### Câu 276: Định dạng file chuẩn của Photoshop là gì?
 - **Đáp án chuẩn**: `PSD (.psd)`
 - **Các lựa chọn**: A. PSD (.psd), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Định dạng file chuẩn của Photoshop là gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Định dạng file chuẩn của Photo...
 
-### Câu 331: Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?
+### Câu 277: Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?
 - **Đáp án chuẩn**: `PSD (.psd)`
 - **Các lựa chọn**: A. PSD (.psd), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Định dạng tệp tin mặc định khi...
 
-### Câu 334: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight
+### Câu 278: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?
+- **Đáp án chuẩn**: `Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp`
+- **Các lựa chọn**: A. Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Drop Shadow tạo hiệu...
+
+### Câu 279: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?
+- **Đáp án chuẩn**: `Sharpen Tool`
+- **Các lựa chọn**: A. Sharpen Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ nào sau đây tạo độ sắc...
+
+### Câu 280: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?
+- **Đáp án chuẩn**: `Đúng`
+- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ảnh chụp từ vệ tinh Landsat là...
+
+### Câu 281: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?
+- **Đáp án chuẩn**: `Thiết lập độ phân giải cho hình ảnh`
+- **Các lựa chọn**: A. Thiết lập độ phân giải cho hình ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, tham số ...
+
+### Câu 282: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?
+- **Đáp án chuẩn**: `Ctrl + E`
+- **Các lựa chọn**: A. Ctrl + E, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để liên kết các layer với nhau...
+
+### Câu 283: Công cụ Sharpen Tool dùng để làm gì?
+- **Đáp án chuẩn**: `Tạo độ sắc nét cho vùng ảnh`
+- **Các lựa chọn**: A. Tạo độ sắc nét cho vùng ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool dùng để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool dùng để l...
+
+### Câu 284: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?
+- **Đáp án chuẩn**: `Phân tích vùng đệm (Buffer)`
+- **Các lựa chọn**: A. Phân tích vùng đệm (Buffer), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản...
+
+### Câu 285: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?
+- **Đáp án chuẩn**: `Đúng`
+- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chức năng Outer Glow tạo hiệu ...
+
+### Câu 286: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?
+- **Đáp án chuẩn**: `Điểm bất kỳ trên hình ảnh`
+- **Các lựa chọn**: A. Điểm bất kỳ trên hình ảnh, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Eyedropper Tool trong Photosho...
+
+### Câu 287: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?
+- **Đáp án chuẩn**: `Elliptical Marquee Tool`
+- **Các lựa chọn**: A. Elliptical Marquee Tool, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình trò...
+
+### Câu 288: Thao tác vào View / Screen Mode trong Photoshop để làm gì?
+- **Đáp án chuẩn**: `Để chuyển qua các chế độ hiển thị màn hình khác nhau`
+- **Các lựa chọn**: A. Để chuyển qua các chế độ hiển thị màn hình khác nhau, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Screen Mode trong Photoshop để làm gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thao tác vào View / Screen Mod...
+
+### Câu 289: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?
+- **Đáp án chuẩn**: `Window / Tools`
+- **Các lựa chọn**: A. Window / Tools, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để bật / tắt Tool Box trong Ph...
+
+### Câu 290: Menu nào để thao tác lưu tệp tin trong Photoshop?
+- **Đáp án chuẩn**: `File`
+- **Các lựa chọn**: A. File, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Menu nào để thao tác lưu tệp tin trong Photoshop?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tệp t...
+
+### Câu 291: Mã màu đen trong Photoshop (HEX code) là gì?
+- **Đáp án chuẩn**: `#000000`
+- **Các lựa chọn**: A. #000000, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Mã màu đen trong Photoshop (HEX code) là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Mã màu đen trong Photoshop (HE...
+
+### Câu 292: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?
+- **Đáp án chuẩn**: `Ctrl + D`
+- **Các lựa chọn**: A. Ctrl + D, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để hủy vùng chọn trong Photosh...
+
+### Câu 294: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?
+- **Đáp án chuẩn**: `Phân tích vùng đệm (Buffer)`
+- **Các lựa chọn**: A. Phân tích vùng đệm (Buffer), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản...
+
+### Câu 333: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight
 - **Đáp án chuẩn**: `Resolution`
 - **Các lựa chọn**: A. Resolution, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight
@@ -1471,7 +1471,7 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ví dụ nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ví dụ nào dưới đây KHÔNG PHẢI ...
 
-### Câu 154: Đâu là ví dụ về ứng dụng của GIS?
+### Câu 156: Đâu là ví dụ về ứng dụng của GIS?
 - **Đáp án chuẩn**: `Tất cả các đáp án trên`
 - **Các lựa chọn**: A. Tất cả các đáp án trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đâu là ví dụ về ứng dụng của GIS?
@@ -1489,13 +1489,13 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đặc điểm của mô hình DEM được biểu diễn thông qua các đường bình độ là gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đặc điểm của mô hình DEM được ...
 
-### Câu 163: Bố cục bản đồ luôn bao gồm những thành phần chính nào?
+### Câu 164: Bố cục bản đồ luôn bao gồm những thành phần chính nào?
 - **Đáp án chuẩn**: `Thân bản đồ`
 - **Các lựa chọn**: A. Thân bản đồ, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Bố cục bản đồ luôn bao gồm những thành phần chính nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Bố cục bản đồ luôn bao gồm nhữ...
 
-### Câu 172: Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?
+### Câu 173: Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?
 - **Đáp án chuẩn**: `Cho biết thông tin đó ở đâu, tọa độ bao nhiêu`
 - **Các lựa chọn**: A. Cho biết thông tin đó ở đâu, tọa độ bao nhiêu, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?
@@ -1507,7 +1507,7 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Với múi chiếu 6 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Với múi chiếu 6 độ thì bề mặt ...
 
-### Câu 180: Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?
+### Câu 178: Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?
 - **Đáp án chuẩn**: `Nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy được mối quan hệ giữa chúng`
 - **Các lựa chọn**: A. Nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy được mối quan hệ giữa chúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?
@@ -1519,125 +1519,125 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Với các bản đồ có tỷ lệ lớn hơn 1:1,000,000 ta sử dụng mặt nào để đảm bảo độ chính xác?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Với các bản đồ có tỷ lệ lớn hơ...
 
-### Câu 196: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?
-- **Đáp án chuẩn**: `Đúng`
-- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ...
-
-### Câu 199: Đặc điểm của dữ liệu RASTER là gì?
-- **Đáp án chuẩn**: `Phụ thuộc vào độ phân giải không gian`
-- **Các lựa chọn**: A. Phụ thuộc vào độ phân giải không gian, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đặc điểm của dữ liệu RASTER là gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đặc điểm của dữ liệu RASTER là...
-
-### Câu 204: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?
-- **Đáp án chuẩn**: `Ellipsoid WGS 84`
-- **Các lựa chọn**: A. Ellipsoid WGS 84, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Hiện nay Việt Nam đang sử dụng...
-
-### Câu 212: Thiết bị nào được sử dụng để xuất dữ liệu GIS?
-- **Đáp án chuẩn**: `Máy scanner / Plotter`
-- **Các lựa chọn**: A. Máy scanner / Plotter, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x...
-
-### Câu 214: Số nhóm ứng dụng chính của GIS là bao nhiêu?
-- **Đáp án chuẩn**: `4`
-- **Các lựa chọn**: A. 4, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng chính của GIS là bao nhiêu?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Số nhóm ứng dụng chính của GIS...
-
-### Câu 218: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?
-- **Đáp án chuẩn**: `Kiểu đường (Polyline)`
-- **Các lựa chọn**: A. Kiểu đường (Polyline), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ...
-
-### Câu 223: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?
-- **Đáp án chuẩn**: `Bài toán tối ưu vị trí - phân bố (Location-Allocation)`
-- **Các lựa chọn**: A. Bài toán tối ưu vị trí - phân bố (Location-Allocation), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Xác định nơi đặt trạm chuyển p...
-
-### Câu 229: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?
-- **Đáp án chuẩn**: `Xây dựng phần mềm quản lý hạ tầng viễn thông`
-- **Các lựa chọn**: A. Xây dựng phần mềm quản lý hạ tầng viễn thông, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ví dụ nào sau đây là ứng dụng ...
-
-### Câu 232: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?
-- **Đáp án chuẩn**: `Giảm n^2 lần`
-- **Các lựa chọn**: A. Giảm n^2 lần, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi kích thước cạnh pixel của ...
-
-### Câu 247: Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?
+### Câu 293: Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?
 - **Đáp án chuẩn**: `Máy in / Máy vẽ (Plotter)`
 - **Các lựa chọn**: A. Máy in / Máy vẽ (Plotter), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x...
 
-### Câu 248: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?
-- **Đáp án chuẩn**: `Kiểu đường (Polyline)`
-- **Các lựa chọn**: A. Kiểu đường (Polyline), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ...
-
-### Câu 253: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?
-- **Đáp án chuẩn**: `Đúng`
-- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ...
-
-### Câu 285: Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?
+### Câu 295: Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?
 - **Đáp án chuẩn**: `Tính toán bản đồ rủi ro thiên tai cho một vùng`
 - **Các lựa chọn**: A. Tính toán bản đồ rủi ro thiên tai cho một vùng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điều nào dưới đây là một ví dụ...
 
-### Câu 290: Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?
-- **Đáp án chuẩn**: `60 múi`
-- **Các lựa chọn**: A. 60 múi, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Với mỗi chiều dài vị trí bất k...
-
-### Câu 291: Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?
+### Câu 296: Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?
 - **Đáp án chuẩn**: `Bàn số hóa, máy quét (Scanner)`
 - **Các lựa chọn**: A. Bàn số hóa, máy quét (Scanner), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các thiết bị nào sau đây hỗ tr...
 
-### Câu 299: Đầu ra là tập tạo ra cho in đệm trong GIS:
+### Câu 297: Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?
+- **Đáp án chuẩn**: `60 múi`
+- **Các lựa chọn**: A. 60 múi, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Với mỗi chiều dài vị trí bất k...
+
+### Câu 298: Đầu ra là tập tạo ra cho in đệm trong GIS:
 - **Đáp án chuẩn**: `<48>`
 - **Các lựa chọn**: A. <48>, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đầu ra là tập tạo ra cho in đệm trong GIS:
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đầu ra là tập tạo ra cho in đệ...
 
-### Câu 305: Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?
-- **Đáp án chuẩn**: `Dạng điểm (Point)`
-- **Các lựa chọn**: A. Dạng điểm (Point), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dùng một lớp bản đồ để biểu di...
-
-### Câu 312: Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?
-- **Đáp án chuẩn**: `Truyền tuyến đường truyền (VRP)`
-- **Các lựa chọn**: A. Truyền tuyến đường truyền (VRP), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Lý do nào dưới đây KHÔNG PHẢI ...
-
-### Câu 318: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?
+### Câu 299: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?
 - **Đáp án chuẩn**: `Sai`
 - **Các lựa chọn**: A. Sai, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tốt nhất nên sử dụng mô hình d...
 
-### Câu 329: Hai mô hình dữ liệu chính được sử dụng trong GIS là Vector và Raster. Đặc điểm nào đúng cho mô hình Vector?
+### Câu 300: Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?
+- **Đáp án chuẩn**: `Dạng điểm (Point)`
+- **Các lựa chọn**: A. Dạng điểm (Point), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dùng một lớp bản đồ để biểu di...
+
+### Câu 301: Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?
+- **Đáp án chuẩn**: `Truyền tuyến đường truyền (VRP)`
+- **Các lựa chọn**: A. Truyền tuyến đường truyền (VRP), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Lý do nào dưới đây KHÔNG PHẢI ...
+
+### Câu 302: Hai mô hình dữ liệu chính được sử dụng trong GIS là Vector và Raster. Đặc điểm nào đúng cho mô hình Vector?
 - **Đáp án chuẩn**: `Thích hợp cho các sự vật, đối tượng có ranh giới rõ ràng / mô tả ranh giới`
 - **Các lựa chọn**: A. Thích hợp cho các sự vật, đối tượng có ranh giới rõ ràng / mô tả ranh giới, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Hai mô hình dữ liệu chính được sử dụng trong GIS là Vector và Raster. Đặc điểm nào đúng cho mô hình Vector?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Hai mô hình dữ liệu chính được...
+
+### Câu 304: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?
+- **Đáp án chuẩn**: `Đúng`
+- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ...
+
+### Câu 305: Đặc điểm của dữ liệu RASTER là gì?
+- **Đáp án chuẩn**: `Phụ thuộc vào độ phân giải không gian`
+- **Các lựa chọn**: A. Phụ thuộc vào độ phân giải không gian, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Đặc điểm của dữ liệu RASTER là gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Đặc điểm của dữ liệu RASTER là...
+
+### Câu 306: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?
+- **Đáp án chuẩn**: `Ellipsoid WGS 84`
+- **Các lựa chọn**: A. Ellipsoid WGS 84, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Hiện nay Việt Nam đang sử dụng...
+
+### Câu 307: Thiết bị nào được sử dụng để xuất dữ liệu GIS?
+- **Đáp án chuẩn**: `Máy scanner / Plotter`
+- **Các lựa chọn**: A. Máy scanner / Plotter, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x...
+
+### Câu 308: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?
+- **Đáp án chuẩn**: `Kiểu đường (Polyline)`
+- **Các lựa chọn**: A. Kiểu đường (Polyline), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ...
+
+### Câu 309: Số nhóm ứng dụng chính của GIS là bao nhiêu?
+- **Đáp án chuẩn**: `4`
+- **Các lựa chọn**: A. 4, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng chính của GIS là bao nhiêu?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Số nhóm ứng dụng chính của GIS...
+
+### Câu 310: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?
+- **Đáp án chuẩn**: `Giảm n^2 lần`
+- **Các lựa chọn**: A. Giảm n^2 lần, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Khi kích thước cạnh pixel của ...
+
+### Câu 311: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?
+- **Đáp án chuẩn**: `Bài toán tối ưu vị trí - phân bố (Location-Allocation)`
+- **Các lựa chọn**: A. Bài toán tối ưu vị trí - phân bố (Location-Allocation), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Xác định nơi đặt trạm chuyển p...
+
+### Câu 312: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?
+- **Đáp án chuẩn**: `Xây dựng phần mềm quản lý hạ tầng viễn thông`
+- **Các lựa chọn**: A. Xây dựng phần mềm quản lý hạ tầng viễn thông, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ví dụ nào sau đây là ứng dụng ...
+
+### Câu 313: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?
+- **Đáp án chuẩn**: `Đúng`
+- **Các lựa chọn**: A. Đúng, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ...
+
+### Câu 314: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?
+- **Đáp án chuẩn**: `Kiểu đường (Polyline)`
+- **Các lựa chọn**: A. Kiểu đường (Polyline), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ...
 
 ### Câu 338: Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian
 - **Đáp án chuẩn**: `A. Chưa có đáp án`
@@ -1925,7 +1925,7 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Các chiến lược để tăng năng su...
 
-### Câu 181: Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách nào?
+### Câu 180: Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách nào?
 - **Đáp án chuẩn**: `Liên kết công nghệ cho năng suất nông nghiệp với Công nghệ thông tin và truyền thông (ICT)`
 - **Các lựa chọn**: A. Liên kết công nghệ cho năng suất nông nghiệp với Công nghệ thông tin và truyền thông (ICT), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách nào?
@@ -1949,89 +1949,89 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Nông nghiệp chính xác đã được áp dụng cho đối tượng nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Nông nghiệp chính xác đã được ...
 
-### Câu 193: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...
-- **Đáp án chuẩn**: `và cung cấp tri thức chuyên môn`
-- **Các lựa chọn**: A. và cung cấp tri thức chuyên môn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT...
-
-### Câu 195: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?
-- **Đáp án chuẩn**: `Phát triển nguồn nhân lực nông nghiệp`
-- **Các lựa chọn**: A. Phát triển nguồn nhân lực nông nghiệp, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Năng suất nông nghiệp theo các...
-
-### Câu 208: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.
-- **Đáp án chuẩn**: `Rộng hơn`
-- **Các lựa chọn**: A. Rộng hơn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT...
-
-### Câu 219: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?
-- **Đáp án chuẩn**: `Quản trị viên nghiên cứu và nhà hoạch định chính sách`
-- **Các lựa chọn**: A. Quản trị viên nghiên cứu và nhà hoạch định chính sách, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ...
-
-### Câu 225: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?
-- **Đáp án chuẩn**: `Phân tích thống kê không gian`
-- **Các lựa chọn**: A. Phân tích thống kê không gian, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Loại phân tích không gian nào ...
-
-### Câu 227: Vai trò chính của nông nghiệp bao gồm những gì?
-- **Đáp án chuẩn**: `Tất cả các ý trên`
-- **Các lựa chọn**: A. Tất cả các ý trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vai trò chính của nông nghiệp bao gồm những gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vai trò chính của nông nghiệp ...
-
-### Câu 235: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?
-- **Đáp án chuẩn**: `Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách`
-- **Các lựa chọn**: A. Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ...
-
-### Câu 250: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?
-- **Đáp án chuẩn**: `GIS và Viễn thám`
-- **Các lựa chọn**: A. GIS và Viễn thám, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Danh sách công nghệ vệ tinh th...
-
-### Câu 252: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?
-- **Đáp án chuẩn**: `Vệ tinh NOAA`
-- **Các lựa chọn**: A. Vệ tinh NOAA, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vệ tinh nào sau đây được sử dụ...
-
-### Câu 274: Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?
+### Câu 318: Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?
 - **Đáp án chuẩn**: `Hệ thống eLearning`
 - **Các lựa chọn**: A. Hệ thống eLearning, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Ứng dụng nào của CNTT và truyề...
 
-### Câu 284: ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?
+### Câu 319: ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?
 - **Đáp án chuẩn**: `Tất cả các phương án trên`
 - **Các lựa chọn**: A. Tất cả các phương án trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: ICT có thể giúp ngành nông ngh...
 
-### Câu 297: Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?
-- **Đáp án chuẩn**: `Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn)`
-- **Các lựa chọn**: A. Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
-- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?
-- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vai trò của ICT đối với các dị...
-
-### Câu 301: Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?
+### Câu 320: Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?
 - **Đáp án chuẩn**: `Phát triển ngành nông nghiệp công nghệ cao`
 - **Các lựa chọn**: A. Phát triển ngành nông nghiệp công nghệ cao, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Tăng năng suất nông nghiệp the...
 
-### Câu 328: WSN / WSNS là viết tắt của cụm từ gì?
+### Câu 321: Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?
+- **Đáp án chuẩn**: `Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn)`
+- **Các lựa chọn**: A. Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vai trò của ICT đối với các dị...
+
+### Câu 322: WSN / WSNS là viết tắt của cụm từ gì?
 - **Đáp án chuẩn**: `Mạng cảm biến không dây (Wireless Sensor Network)`
 - **Các lựa chọn**: A. Mạng cảm biến không dây (Wireless Sensor Network), B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: WSN / WSNS là viết tắt của cụm từ gì?
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: WSN / WSNS là viết tắt của cụm...
+
+### Câu 323: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...
+- **Đáp án chuẩn**: `và cung cấp tri thức chuyên môn`
+- **Các lựa chọn**: A. và cung cấp tri thức chuyên môn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT...
+
+### Câu 324: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?
+- **Đáp án chuẩn**: `Phát triển nguồn nhân lực nông nghiệp`
+- **Các lựa chọn**: A. Phát triển nguồn nhân lực nông nghiệp, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Năng suất nông nghiệp theo các...
+
+### Câu 325: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.
+- **Đáp án chuẩn**: `Rộng hơn`
+- **Các lựa chọn**: A. Rộng hơn, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT...
+
+### Câu 326: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?
+- **Đáp án chuẩn**: `Quản trị viên nghiên cứu và nhà hoạch định chính sách`
+- **Các lựa chọn**: A. Quản trị viên nghiên cứu và nhà hoạch định chính sách, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ...
+
+### Câu 327: Vai trò chính của nông nghiệp bao gồm những gì?
+- **Đáp án chuẩn**: `Tất cả các ý trên`
+- **Các lựa chọn**: A. Tất cả các ý trên, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vai trò chính của nông nghiệp bao gồm những gì?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vai trò chính của nông nghiệp ...
+
+### Câu 328: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?
+- **Đáp án chuẩn**: `Phân tích thống kê không gian`
+- **Các lựa chọn**: A. Phân tích thống kê không gian, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Loại phân tích không gian nào ...
+
+### Câu 329: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?
+- **Đáp án chuẩn**: `GIS và Viễn thám`
+- **Các lựa chọn**: A. GIS và Viễn thám, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Danh sách công nghệ vệ tinh th...
+
+### Câu 330: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?
+- **Đáp án chuẩn**: `Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách`
+- **Các lựa chọn**: A. Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ...
+
+### Câu 331: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?
+- **Đáp án chuẩn**: `Vệ tinh NOAA`
+- **Các lựa chọn**: A. Vệ tinh NOAA, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
+- **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?
+- **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Vệ tinh nào sau đây được sử dụ...
 
 ### Câu 335: Chỉ ra đâu không phải là 1 lý do để ứng dụng công nghệ thông tin trong nông nghiệp
 - **Đáp án chuẩn**: `Không có phương án`
@@ -2039,7 +2039,7 @@
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Chỉ ra đâu không phải là 1 lý do để ứng dụng công nghệ thông tin trong nông nghiệp
 - **Mẹo nhớ**: 💡 Ghi nhớ từ khóa: Chỉ ra đâu không phải là 1 lý ...
 
-### Câu 337: Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?
+### Câu 336: Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?
 - **Đáp án chuẩn**: `A. Hệ thống định vị toàn cầu`
 - **Các lựa chọn**: A. A. Hệ thống định vị toàn cầu, B. Lựa chọn B, C. Lựa chọn C, D. Lựa chọn D
 - **Giải thích bản chất**: Bản chất kỹ thuật của câu hỏi: Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?

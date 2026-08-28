@@ -2301,54 +2301,6 @@
   },
   {
     "id": 145,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?",
-    "answer": "Tạo đa giác Thiessen (Sơ đồ Voronoi)",
-    "options": [
-      "A. Tạo đa giác Thiessen (Sơ đồ Voronoi)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng lượng mưa dựa trê..."
-  },
-  {
-    "id": 146,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?",
-    "answer": "In ấn",
-    "options": [
-      "A. In ấn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Sự phát minh ra giấy giúp hình..."
-  },
-  {
-    "id": 147,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Nội suy không gian là gì?",
-    "answer": "Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết",
-    "options": [
-      "A. Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Nội suy không gian là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Nội suy không gian là gì?..."
-  },
-  {
-    "id": 148,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng Gradient Overlay tạo hiệu ứng gì cho lớp ảnh (layer)?",
@@ -2364,20 +2316,68 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Gradient Overlay tạo..."
   },
   {
-    "id": 149,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Mã màu #FFFFFF là mã của màu gì trong Photoshop?",
-    "answer": "White (Trắng)",
+    "id": 146,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?",
+    "answer": "Tạo đa giác Thiessen (Sơ đồ Voronoi)",
     "options": [
-      "A. White (Trắng)",
+      "A. Tạo đa giác Thiessen (Sơ đồ Voronoi)",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Mã màu #FFFFFF là mã của màu gì trong Photoshop?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu #FFFFFF là mã của màu g..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng lượng mưa dựa trên số liệu từ các trạm đo mưa thì phải dùng phép phân tích không gian nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng lượng mưa dựa trê..."
+  },
+  {
+    "id": 147,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?",
+    "answer": "In ấn",
+    "options": [
+      "A. In ấn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Sự phát minh ra giấy giúp hình thành một ngành công nghiệp mới nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Sự phát minh ra giấy giúp hình..."
+  },
+  {
+    "id": 148,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Nội suy không gian là gì?",
+    "answer": "Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết",
+    "options": [
+      "A. Ước lượng những giá trị chưa biết dựa trên những giá trị mẫu đã biết",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Nội suy không gian là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Nội suy không gian là gì?..."
+  },
+  {
+    "id": 149,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?",
+    "answer": "View / Tool box",
+    "options": [
+      "A. View / Tool box",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để ẩn hoặc hiện thanh công cụ ..."
   },
   {
     "id": 150,
@@ -2397,22 +2397,6 @@
   },
   {
     "id": 151,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?",
-    "answer": "View / Tool box",
-    "options": [
-      "A. View / Tool box",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để ẩn hoặc hiện thanh công cụ trong Photoshop thì làm cách nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để ẩn hoặc hiện thanh công cụ ..."
-  },
-  {
-    "id": 152,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến yếu tố nào?",
@@ -2426,6 +2410,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Về cơ bản, canh tác chính xác cung cấp một khung thông tin cho nông dân để đưa ra quyết định quản lý và sản xuất. Vậy nó không thể trả lời các câu hỏi liên quan đến yếu tố nào?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Về cơ bản, canh tác chính xác ..."
+  },
+  {
+    "id": 152,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Mã màu #FFFFFF là mã của màu gì trong Photoshop?",
+    "answer": "White (Trắng)",
+    "options": [
+      "A. White (Trắng)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mã màu #FFFFFF là mã của màu gì trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu #FFFFFF là mã của màu g..."
   },
   {
     "id": 153,
@@ -2445,38 +2445,22 @@
   },
   {
     "id": 154,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Đâu là ví dụ về ứng dụng của GIS?",
-    "answer": "Tất cả các đáp án trên",
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào menu Select / Deselection để làm gì?",
+    "answer": "Hủy vùng chọn",
     "options": [
-      "A. Tất cả các đáp án trên",
+      "A. Hủy vùng chọn",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đâu là ví dụ về ứng dụng của GIS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là ví dụ về ứng dụng của G..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselection để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des..."
   },
   {
     "id": 155,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?",
-    "answer": "Cặp thẻ <head>",
-    "options": [
-      "A. Cặp thẻ <head>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong cấu trúc một tài liệu HT..."
-  },
-  {
-    "id": 156,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ \"Tìm kiếm\" ta dùng cú pháp nào sau đây?",
@@ -2490,6 +2474,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút submit hiển thị trên trang web có chữ \"Tìm kiếm\" ta dùng cú pháp nào sau đây?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m..."
+  },
+  {
+    "id": 156,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Đâu là ví dụ về ứng dụng của GIS?",
+    "answer": "Tất cả các đáp án trên",
+    "options": [
+      "A. Tất cả các đáp án trên",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đâu là ví dụ về ứng dụng của GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là ví dụ về ứng dụng của G..."
   },
   {
     "id": 157,
@@ -2511,17 +2511,17 @@
     "id": 158,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thao tác vào menu Select / Deselection để làm gì?",
-    "answer": "Hủy vùng chọn",
+    "question": "Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?",
+    "answer": "Cặp thẻ <head>",
     "options": [
-      "A. Hủy vùng chọn",
+      "A. Cặp thẻ <head>",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselection để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong cấu trúc một tài liệu HTML, phần định nghĩa các mô tả về trang web (phần thông tin không hiển thị trực tiếp) được đặt trong thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong cấu trúc một tài liệu HT..."
   },
   {
     "id": 159,
@@ -2589,6 +2589,22 @@
   },
   {
     "id": 163,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Sharpen Tool trong Photoshop dùng để làm gì?",
+    "answer": "Tạo độ sắc nét cho vùng ảnh",
+    "options": [
+      "A. Tạo độ sắc nét cho vùng ảnh",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool trong Photoshop dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool trong Pho..."
+  },
+  {
+    "id": 164,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Bố cục bản đồ luôn bao gồm những thành phần chính nào?",
@@ -2604,7 +2620,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Bố cục bản đồ luôn bao gồm nhữ..."
   },
   {
-    "id": 164,
+    "id": 165,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "HTTP là gì?",
@@ -2618,22 +2634,6 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: HTTP là gì?",
     "memory_hook": "💡 Ghi nhớ từ khóa: HTTP là gì?..."
-  },
-  {
-    "id": 165,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Công cụ Sharpen Tool trong Photoshop dùng để làm gì?",
-    "answer": "Tạo độ sắc nét cho vùng ảnh",
-    "options": [
-      "A. Tạo độ sắc nét cho vùng ảnh",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool trong Photoshop dùng để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool trong Pho..."
   },
   {
     "id": 166,
@@ -2655,22 +2655,6 @@
     "id": 167,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?",
-    "answer": "border-left-width",
-    "options": [
-      "A. border-left-width",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để chỉ thiết lập duy..."
-  },
-  {
-    "id": 168,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Tag nào trong HTML dùng để tạo ra 1 drop-down list?",
     "answer": "<select>",
     "options": [
@@ -2682,6 +2666,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Tag nào trong HTML dùng để tạo ra 1 drop-down list?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Tag nào trong HTML dùng để tạo..."
+  },
+  {
+    "id": 168,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?",
+    "answer": "border-left-width",
+    "options": [
+      "A. border-left-width",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS để chỉ thiết lập duy nhất độ dày cho đường biên trái ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS để chỉ thiết lập duy..."
   },
   {
     "id": 169,
@@ -2703,22 +2703,6 @@
     "id": 170,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?",
-    "answer": "Đúng",
-    "options": [
-      "A. Đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ thuộc ..."
-  },
-  {
-    "id": 171,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML, thẻ <PRE> dùng để làm gì?",
     "answer": "Hiển thị đúng dạng văn bản đã soạn thảo (khoảng trắng, xuống dòng, tag...)",
     "options": [
@@ -2732,23 +2716,23 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, thẻ <PRE> dùng để ..."
   },
   {
-    "id": 172,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?",
-    "answer": "Cho biết thông tin đó ở đâu, tọa độ bao nhiêu",
+    "id": 171,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?",
+    "answer": "Đúng",
     "options": [
-      "A. Cho biết thông tin đó ở đâu, tọa độ bao nhiêu",
+      "A. Đúng",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thông tin không gian trong thô..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi truy vấn dữ liệu từ thuộc tính không gian trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian. Phát biểu này Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ thuộc ..."
   },
   {
-    "id": 173,
+    "id": 172,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các nhà phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
@@ -2762,6 +2746,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Các nhà phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Các nhà phân tích của FAO theo..."
+  },
+  {
+    "id": 173,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?",
+    "answer": "Cho biết thông tin đó ở đâu, tọa độ bao nhiêu",
+    "options": [
+      "A. Cho biết thông tin đó ở đâu, tọa độ bao nhiêu",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thông tin không gian trong thông tin GIS cho chúng ta biết điều gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thông tin không gian trong thô..."
   },
   {
     "id": 174,
@@ -2829,19 +2829,19 @@
   },
   {
     "id": 178,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?",
-    "answer": "Window \\ Tool box",
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?",
+    "answer": "Nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy được mối quan hệ giữa chúng",
     "options": [
-      "A. Window \\ Tool box",
+      "A. Nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy được mối quan hệ giữa chúng",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để bật / tắt Tools Box trong P..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trực quan hóa là một trong các..."
   },
   {
     "id": 179,
@@ -2861,22 +2861,6 @@
   },
   {
     "id": 180,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?",
-    "answer": "Nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy được mối quan hệ giữa chúng",
-    "options": [
-      "A. Nhìn vào dữ liệu trên bản đồ để nắm bắt được thông tin và thấy được mối quan hệ giữa chúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trực quan hóa là một trong các chức năng của GIS. Trực quan hóa nghĩa là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trực quan hóa là một trong các..."
-  },
-  {
-    "id": 181,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách nào?",
@@ -2890,6 +2874,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách nào?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Các đối tác phát triển và chín..."
+  },
+  {
+    "id": 181,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?",
+    "answer": "Window \\ Tool box",
+    "options": [
+      "A. Window \\ Tool box",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tools Box trong Photoshop ta chọn lệnh nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để bật / tắt Tools Box trong P..."
   },
   {
     "id": 182,
@@ -2927,22 +2927,6 @@
     "id": 184,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thuộc tính nào trong CSS thay đổi kích cỡ chữ?",
-    "answer": "font-size",
-    "options": [
-      "A. font-size",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính nào trong CSS thay đổi kích cỡ chữ?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính nào trong CSS thay ..."
-  },
-  {
-    "id": 185,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thao tác vào menu Select / Load Selection để làm gì?",
     "answer": "Lấy lại vùng chọn đã lưu",
     "options": [
@@ -2954,6 +2938,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Load Selection để làm gì?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Loa..."
+  },
+  {
+    "id": 185,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thuộc tính nào trong CSS thay đổi kích cỡ chữ?",
+    "answer": "font-size",
+    "options": [
+      "A. font-size",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính nào trong CSS thay đổi kích cỡ chữ?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính nào trong CSS thay ..."
   },
   {
     "id": 186,
@@ -3007,22 +3007,6 @@
     "id": 189,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?",
-    "answer": "padding-bottom",
-    "options": [
-      "A. padding-bottom",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập vùng đ..."
-  },
-  {
-    "id": 190,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chức năng Rotate 90 CW có tác dụng để làm gì?",
     "answer": "Để xoay ảnh 90 độ theo chiều kim đồng hồ",
     "options": [
@@ -3036,1015 +3020,39 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Rotate 90 CW có tác ..."
   },
   {
+    "id": 190,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?",
+    "answer": "padding-bottom",
+    "options": [
+      "A. padding-bottom",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập vùng đệm dưới cho mô hình hộp ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập vùng đ..."
+  },
+  {
     "id": 191,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Để liên kết tới External Style sheet ta sử dụng thẻ nào?",
-    "answer": "<link>",
+    "question": "Thẻ HTML <input type=\"button\"> dùng để làm gì?",
+    "answer": "Tạo một nút lệnh",
     "options": [
-      "A. <link>",
+      "A. Tạo một nút lệnh",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết tới External Style sheet ta sử dụng thẻ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết tới External Style..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML <input type=\"button\"> dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML <input type=\"button\">..."
   },
   {
     "id": 192,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?",
-    "answer": "border-style",
-    "options": [
-      "A. border-style",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập kiểu d..."
-  },
-  {
-    "id": 193,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...",
-    "answer": "và cung cấp tri thức chuyên môn",
-    "options": [
-      "A. và cung cấp tri thức chuyên môn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
-  },
-  {
-    "id": 194,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?",
-    "answer": "Đúng",
-    "options": [
-      "A. Đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn cần tìm tất cả các tỉn..."
-  },
-  {
-    "id": 195,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?",
-    "answer": "Phát triển nguồn nhân lực nông nghiệp",
-    "options": [
-      "A. Phát triển nguồn nhân lực nông nghiệp",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Năng suất nông nghiệp theo các..."
-  },
-  {
-    "id": 196,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?",
-    "answer": "Đúng",
-    "options": [
-      "A. Đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ..."
-  },
-  {
-    "id": 197,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ HTML nào tạo ra chữ gạch chân?",
-    "answer": "<u>",
-    "options": [
-      "A. <u>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra chữ gạch chân?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra chữ gạch c..."
-  },
-  {
-    "id": 198,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?",
-    "answer": "Chồng lớp điểm",
-    "options": [
-      "A. Chồng lớp điểm",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn muốn xác định khu vực ..."
-  },
-  {
-    "id": 199,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Đặc điểm của dữ liệu RASTER là gì?",
-    "answer": "Phụ thuộc vào độ phân giải không gian",
-    "options": [
-      "A. Phụ thuộc vào độ phân giải không gian",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặc điểm của dữ liệu RASTER là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đặc điểm của dữ liệu RASTER là..."
-  },
-  {
-    "id": 200,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?",
-    "answer": "<tr>",
-    "options": [
-      "A. <tr>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để tạo một dòng tr..."
-  },
-  {
-    "id": 201,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?",
-    "answer": "Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp",
-    "options": [
-      "A. Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Drop Shadow tạo hiệu..."
-  },
-  {
-    "id": 202,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?",
-    "answer": "font-weight: bold",
-    "options": [
-      "A. font-weight: bold",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính nào làm chữ trong t..."
-  },
-  {
-    "id": 203,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?",
-    "answer": "4 bước",
-    "options": [
-      "A. 4 bước",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Khi xem xét cách tốt nhất để p..."
-  },
-  {
-    "id": 204,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?",
-    "answer": "Ellipsoid WGS 84",
-    "options": [
-      "A. Ellipsoid WGS 84",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Hiện nay Việt Nam đang sử dụng..."
-  },
-  {
-    "id": 205,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?",
-    "answer": "Sharpen Tool",
-    "options": [
-      "A. Sharpen Tool",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ nào sau đây tạo độ sắc..."
-  },
-  {
-    "id": 206,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?",
-    "answer": "Đúng",
-    "options": [
-      "A. Đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Ảnh chụp từ vệ tinh Landsat là..."
-  },
-  {
-    "id": 207,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thao tác vào menu Select / Save Selection để làm gì?",
-    "answer": "Lưu vùng chọn đã chọn",
-    "options": [
-      "A. Lưu vùng chọn đã chọn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Save Selection để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Sav..."
-  },
-  {
-    "id": 208,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.",
-    "answer": "Rộng hơn",
-    "options": [
-      "A. Rộng hơn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
-  },
-  {
-    "id": 209,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?",
-    "answer": "background-image",
-    "options": [
-      "A. background-image",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập ảnh nề..."
-  },
-  {
-    "id": 210,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?",
-    "answer": "Ctrl + E",
-    "options": [
-      "A. Ctrl + E",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết các layer với nhau..."
-  },
-  {
-    "id": 211,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?",
-    "answer": "Thiết lập độ phân giải cho hình ảnh",
-    "options": [
-      "A. Thiết lập độ phân giải cho hình ảnh",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, tham số ..."
-  },
-  {
-    "id": 212,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Thiết bị nào được sử dụng để xuất dữ liệu GIS?",
-    "answer": "Máy scanner / Plotter",
-    "options": [
-      "A. Máy scanner / Plotter",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x..."
-  },
-  {
-    "id": 213,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Công cụ Sharpen Tool dùng để làm gì?",
-    "answer": "Tạo độ sắc nét cho vùng ảnh",
-    "options": [
-      "A. Tạo độ sắc nét cho vùng ảnh",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool dùng để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool dùng để l..."
-  },
-  {
-    "id": 214,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Số nhóm ứng dụng chính của GIS là bao nhiêu?",
-    "answer": "4",
-    "options": [
-      "A. 4",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng chính của GIS là bao nhiêu?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Số nhóm ứng dụng chính của GIS..."
-  },
-  {
-    "id": 215,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?",
-    "answer": "Phân tích vùng đệm (Buffer)",
-    "options": [
-      "A. Phân tích vùng đệm (Buffer)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản..."
-  },
-  {
-    "id": 216,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trang Web là gì?",
-    "answer": "Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML",
-    "options": [
-      "A. Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trang Web là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trang Web là gì?..."
-  },
-  {
-    "id": 217,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?",
-    "answer": "Đúng",
-    "options": [
-      "A. Đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Outer Glow tạo hiệu ..."
-  },
-  {
-    "id": 218,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
-    "answer": "Kiểu đường (Polyline)",
-    "options": [
-      "A. Kiểu đường (Polyline)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
-  },
-  {
-    "id": 219,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?",
-    "answer": "Quản trị viên nghiên cứu và nhà hoạch định chính sách",
-    "options": [
-      "A. Quản trị viên nghiên cứu và nhà hoạch định chính sách",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
-  },
-  {
-    "id": 220,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?",
-    "answer": "Elliptical Marquee Tool",
-    "options": [
-      "A. Elliptical Marquee Tool",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình trò..."
-  },
-  {
-    "id": 221,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?",
-    "answer": "2 điểm",
-    "options": [
-      "A. 2 điểm",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Mặc định số điểm mẫu được sử d..."
-  },
-  {
-    "id": 222,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ <input type=\"text\"> dùng để làm gì trong HTML?",
-    "answer": "Tạo một ô text cho phép nhập văn bản 1 dòng",
-    "options": [
-      "A. Tạo một ô text cho phép nhập văn bản 1 dòng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\"> dùng để làm gì trong HTML?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\"> dùng đ..."
-  },
-  {
-    "id": 223,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?",
-    "answer": "Bài toán tối ưu vị trí - phân bố (Location-Allocation)",
-    "options": [
-      "A. Bài toán tối ưu vị trí - phân bố (Location-Allocation)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Xác định nơi đặt trạm chuyển p..."
-  },
-  {
-    "id": 224,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?",
-    "answer": "<td>",
-    "options": [
-      "A. <td>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ..."
-  },
-  {
-    "id": 225,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?",
-    "answer": "Phân tích thống kê không gian",
-    "options": [
-      "A. Phân tích thống kê không gian",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Loại phân tích không gian nào ..."
-  },
-  {
-    "id": 226,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?",
-    "answer": "Điểm bất kỳ trên hình ảnh",
-    "options": [
-      "A. Điểm bất kỳ trên hình ảnh",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Eyedropper Tool trong Photosho..."
-  },
-  {
-    "id": 227,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Vai trò chính của nông nghiệp bao gồm những gì?",
-    "answer": "Tất cả các ý trên",
-    "options": [
-      "A. Tất cả các ý trên",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Vai trò chính của nông nghiệp bao gồm những gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò chính của nông nghiệp ..."
-  },
-  {
-    "id": 228,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong khi thiết kế form, tạo một nút Submit hiển thị chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
-    "answer": "<input type=\"submit\" value=\"Tìm kiếm\">",
-    "options": [
-      "A. <input type=\"submit\" value=\"Tìm kiếm\">",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m..."
-  },
-  {
-    "id": 229,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?",
-    "answer": "Xây dựng phần mềm quản lý hạ tầng viễn thông",
-    "options": [
-      "A. Xây dựng phần mềm quản lý hạ tầng viễn thông",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Ví dụ nào sau đây là ứng dụng ..."
-  },
-  {
-    "id": 230,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Thao tác vào View / Screen Mode trong Photoshop để làm gì?",
-    "answer": "Để chuyển qua các chế độ hiển thị màn hình khác nhau",
-    "options": [
-      "A. Để chuyển qua các chế độ hiển thị màn hình khác nhau",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Screen Mode trong Photoshop để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào View / Screen Mod..."
-  },
-  {
-    "id": 231,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?",
-    "answer": "Gạch nung / Đất sét",
-    "options": [
-      "A. Gạch nung / Đất sét",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các sản phẩm thời kỳ đầu của t..."
-  },
-  {
-    "id": 232,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?",
-    "answer": "Giảm n^2 lần",
-    "options": [
-      "A. Giảm n^2 lần",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Khi kích thước cạnh pixel của ..."
-  },
-  {
-    "id": 233,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Đâu là những thẻ dành cho việc tạo bảng trong HTML?",
-    "answer": "<table>, <tr>, <td>",
-    "options": [
-      "A. <table>, <tr>, <td>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đâu là những thẻ dành cho việc tạo bảng trong HTML?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là những thẻ dành cho việc..."
-  },
-  {
-    "id": 234,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thao tác vào menu Select / Deselect để làm gì?",
-    "answer": "Hủy vùng chọn",
-    "options": [
-      "A. Hủy vùng chọn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselect để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des..."
-  },
-  {
-    "id": 235,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?",
-    "answer": "Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách",
-    "options": [
-      "A. Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
-  },
-  {
-    "id": 236,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?",
-    "answer": "Window / Tools",
-    "options": [
-      "A. Window / Tools",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để bật / tắt Tool Box trong Ph..."
-  },
-  {
-    "id": 237,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?",
-    "answer": "Trong phần thẻ <head> của trang HTML",
-    "options": [
-      "A. Trong phần thẻ <head> của trang HTML",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đặt dòng liên kết với file CSS..."
-  },
-  {
-    "id": 238,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?",
-    "answer": "border-left-width",
-    "options": [
-      "A. border-left-width",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập duy nh..."
-  },
-  {
-    "id": 239,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?",
-    "answer": "Ctrl + D",
-    "options": [
-      "A. Ctrl + D",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để hủy vùng chọn trong Photosh..."
-  },
-  {
-    "id": 240,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Mã màu đen trong Photoshop (HEX code) là gì?",
-    "answer": "#000000",
-    "options": [
-      "A. #000000",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Mã màu đen trong Photoshop (HEX code) là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu đen trong Photoshop (HE..."
-  },
-  {
-    "id": 241,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Menu nào để thao tác lưu tệp tin trong Photoshop?",
-    "answer": "File",
-    "options": [
-      "A. File",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Menu nào để thao tác lưu tệp tin trong Photoshop?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tệp t..."
-  },
-  {
-    "id": 242,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ <input type=\"text\"> dùng để làm gì?",
-    "answer": "Tạo một ô textbox cho phép nhập văn bản 1 dòng",
-    "options": [
-      "A. Tạo một ô textbox cho phép nhập văn bản 1 dòng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\"> dùng để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\"> dùng đ..."
-  },
-  {
-    "id": 243,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?",
-    "answer": "<td>",
-    "options": [
-      "A. <td>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ..."
-  },
-  {
-    "id": 244,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?",
-    "answer": "font-family",
-    "options": [
-      "A. font-family",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, đâu là thuộc tính đ..."
-  },
-  {
-    "id": 245,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?",
-    "answer": "Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập",
-    "options": [
-      "A. Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đâu ..."
-  },
-  {
-    "id": 246,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ HTML nào tạo ra 1 checkbox?",
-    "answer": "<input type=\"checkbox\">",
-    "options": [
-      "A. <input type=\"checkbox\">",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra 1 checkbox?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra 1 checkbox..."
-  },
-  {
-    "id": 247,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?",
-    "answer": "Máy in / Máy vẽ (Plotter)",
-    "options": [
-      "A. Máy in / Máy vẽ (Plotter)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x..."
-  },
-  {
-    "id": 248,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?",
-    "answer": "Kiểu đường (Polyline)",
-    "options": [
-      "A. Kiểu đường (Polyline)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
-  },
-  {
-    "id": 249,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?",
-    "answer": "Phân tích vùng đệm (Buffer)",
-    "options": [
-      "A. Phân tích vùng đệm (Buffer)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản..."
-  },
-  {
-    "id": 250,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?",
-    "answer": "GIS và Viễn thám",
-    "options": [
-      "A. GIS và Viễn thám",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Danh sách công nghệ vệ tinh th..."
-  },
-  {
-    "id": 251,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?",
-    "answer": "Tất cả các ý trên",
-    "options": [
-      "A. Tất cả các ý trên",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu thô đã thu thập sẽ vô ..."
-  },
-  {
-    "id": 252,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?",
-    "answer": "Vệ tinh NOAA",
-    "options": [
-      "A. Vệ tinh NOAA",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Vệ tinh nào sau đây được sử dụ..."
-  },
-  {
-    "id": 253,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?",
-    "answer": "Đúng",
-    "options": [
-      "A. Đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ..."
-  },
-  {
-    "id": 254,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Nếu bạn cảm thấy tắt tất cả các tính năng phát hiện phối hợp Hà Nội, bạn có thể sử dụng tên vùng thuộc tính nào?",
@@ -4060,36 +3068,1028 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn cảm thấy tắt tất cả cá..."
   },
   {
+    "id": 193,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?",
+    "answer": "a:hover { color: red; }",
+    "options": [
+      "A. a:hover { color: red; }",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để tạo hiệu ứng màu..."
+  },
+  {
+    "id": 194,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?",
+    "answer": "<STRONG>",
+    "options": [
+      "A. <STRONG>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Hiển thị nội dung văn bản đậm ..."
+  },
+  {
+    "id": 195,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?",
+    "answer": "Ẩn / Hiện tab trước đó",
+    "options": [
+      "A. Ẩn / Hiện tab trước đó",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Tổ hợp phím tắt Shift + Tab có..."
+  },
+  {
+    "id": 196,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?",
+    "answer": "Dấu chấm (.)",
+    "options": [
+      "A. Dấu chấm (.)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Tên miền gồm nhiều trường được..."
+  },
+  {
+    "id": 197,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?",
+    "answer": "Inline Style > Internal Style Sheet > External Style Sheet > Browser default",
+    "options": [
+      "A. Inline Style > Internal Style Sheet > External Style Sheet > Browser default",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thứ tự ưu tiên áp dụng định dạ..."
+  },
+  {
+    "id": 198,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?",
+    "answer": "Dạng điểm",
+    "options": [
+      "A. Dạng điểm",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính của dữ liệu vector ..."
+  },
+  {
+    "id": 199,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ngôn ngữ siêu văn bản được viết tắt là gì?",
+    "answer": "HTML",
+    "options": [
+      "A. HTML",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ngôn ngữ siêu văn bản được viết tắt là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ngôn ngữ siêu văn bản được viế..."
+  },
+  {
+    "id": 200,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?",
+    "answer": "Hai dấu gạch chéo (//)",
+    "options": [
+      "A. Hai dấu gạch chéo (//)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong URL, phần định danh giao..."
+  },
+  {
+    "id": 201,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?",
+    "answer": "<font face=\"Arial\">",
+    "options": [
+      "A. <font face=\"Arial\">",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để định dạng tên f..."
+  },
+  {
+    "id": 202,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?",
+    "answer": "Nghịch đảo vùng chọn",
+    "options": [
+      "A. Nghịch đảo vùng chọn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Inv..."
+  },
+  {
+    "id": 203,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?",
+    "answer": "border-top-style",
+    "options": [
+      "A. border-top-style",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để chỉ thiết lập du..."
+  },
+  {
+    "id": 204,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?",
+    "answer": "body { color: black; }",
+    "options": [
+      "A. body { color: black; }",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dòng nào sau đây tuân theo đún..."
+  },
+  {
+    "id": 205,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ <input type=\"text\"> dùng để làm gì trong HTML?",
+    "answer": "Tạo một ô text để nhập dữ liệu 1 dòng",
+    "options": [
+      "A. Tạo một ô text để nhập dữ liệu 1 dòng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\"> dùng để làm gì trong HTML?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\"> dùng đ..."
+  },
+  {
+    "id": 206,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?",
+    "answer": "<h6>",
+    "options": [
+      "A. <h6>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào sau đây cho định ..."
+  },
+  {
+    "id": 207,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?",
+    "answer": "Dữ liệu thu thập được truyền tải nhanh và rộng rãi",
+    "options": [
+      "A. Dữ liệu thu thập được truyền tải nhanh và rộng rãi",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Một trong những thuận lợi khi ..."
+  },
+  {
+    "id": 208,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Tổ chức nào tạo ra các chuẩn Web (Web Standards)?",
+    "answer": "World Wide Web Consortium (W3C)",
+    "options": [
+      "A. World Wide Web Consortium (W3C)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Tổ chức nào tạo ra các chuẩn Web (Web Standards)?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Tổ chức nào tạo ra các chuẩn W..."
+  },
+  {
+    "id": 209,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?",
+    "answer": "<input type=\"submit\" value=\"Tìm kiếm\">",
+    "options": [
+      "A. <input type=\"submit\" value=\"Tìm kiếm\">",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, tạo một nút submit..."
+  },
+  {
+    "id": 210,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?",
+    "answer": "Các ô lưới hình vuông",
+    "options": [
+      "A. Các ô lưới hình vuông",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mô hình GRID được thành lập tr..."
+  },
+  {
+    "id": 211,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?",
+    "answer": "Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang",
+    "options": [
+      "A. Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Điều nào sau đây là đúng đối v..."
+  },
+  {
+    "id": 212,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?",
+    "answer": "FormBuilder",
+    "options": [
+      "A. FormBuilder",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu..."
+  },
+  {
+    "id": 213,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?",
+    "answer": "Sử dụng công nghệ mới một cách linh hoạt hơn",
+    "options": [
+      "A. Sử dụng công nghệ mới một cách linh hoạt hơn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các công nghệ tích hợp dữ liệu..."
+  },
+  {
+    "id": 214,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?",
+    "answer": "VERCON",
+    "options": [
+      "A. VERCON",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu..."
+  },
+  {
+    "id": 215,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mạng nào cho phép chia sẻ tệp tin và tài nguyên?",
+    "answer": "Mạng máy tính (LAN / Internet)",
+    "options": [
+      "A. Mạng máy tính (LAN / Internet)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mạng nào cho phép chia sẻ tệp tin và tài nguyên?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mạng nào cho phép chia sẻ tệp ..."
+  },
+  {
+    "id": 216,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, thuộc tính font-style được dùng để làm gì?",
+    "answer": "Thiết lập kiểu chữ in nghiêng cho văn bản",
+    "options": [
+      "A. Thiết lập kiểu chữ in nghiêng cho văn bản",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, thuộc tính font-style được dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, thuộc tính font-sty..."
+  },
+  {
+    "id": 217,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Cách mạng Xanh bắt nguồn từ quốc gia nào?",
+    "answer": "Mexico",
+    "options": [
+      "A. Mexico",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Cách mạng Xanh bắt nguồn từ quốc gia nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Cách mạng Xanh bắt nguồn từ qu..."
+  },
+  {
+    "id": 218,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?",
+    "answer": "Định dạng khoảng đệm phía dưới 20px",
+    "options": [
+      "A. Định dạng khoảng đệm phía dưới 20px",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, khai báo padding-bo..."
+  },
+  {
+    "id": 219,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?",
+    "answer": "Phép chiếu mặt trụ",
+    "options": [
+      "A. Phép chiếu mặt trụ",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các quốc gia ở khu vực gần xíc..."
+  },
+  {
+    "id": 220,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?",
+    "answer": "Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác)",
+    "options": [
+      "A. Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Lượng carbon hữu cơ có trong đ..."
+  },
+  {
+    "id": 221,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?",
+    "answer": "h1 { background-color: #FFFFFF; }",
+    "options": [
+      "A. h1 { background-color: #FFFFFF; }",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Làm thế nào để thêm màu nền ch..."
+  },
+  {
+    "id": 222,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?",
+    "answer": "Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD)",
+    "options": [
+      "A. Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào hỗ trợ cho việc l..."
+  },
+  {
+    "id": 223,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?",
+    "answer": "Hành động",
+    "options": [
+      "A. Hành động",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong các thông tin sau, thông..."
+  },
+  {
+    "id": 224,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?",
+    "answer": "Tất cả các phương án trên (GPS, GIS, Wifi và SMS)",
+    "options": [
+      "A. Tất cả các phương án trên (GPS, GIS, Wifi và SMS)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ nào có thể phổ biến kế..."
+  },
+  {
+    "id": 225,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Độ dốc (Slope) được định nghĩa là thế nào?",
+    "answer": "Là sự chênh cao giữa mặt nghiêng và mặt ngang",
+    "options": [
+      "A. Là sự chênh cao giữa mặt nghiêng và mặt ngang",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Độ dốc (Slope) được định nghĩa là thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Độ dốc (Slope) được định nghĩa..."
+  },
+  {
+    "id": 226,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?",
+    "answer": "5 Record được chọn (5 hàng dữ liệu)",
+    "options": [
+      "A. 5 Record được chọn (5 hàng dữ liệu)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu thuộc t..."
+  },
+  {
+    "id": 227,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?",
+    "answer": "text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*",
+    "options": [
+      "A. text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, làm sao để mỗi từ t..."
+  },
+  {
+    "id": 228,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trang Web (Web page) là gì?",
+    "answer": "Tất cả đều đúng",
+    "options": [
+      "A. Tất cả đều đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trang Web (Web page) là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trang Web (Web page) là gì?..."
+  },
+  {
+    "id": 229,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?",
+    "answer": "Tranh sơn dầu",
+    "options": [
+      "A. Tranh sơn dầu",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Sản phẩm nào không phải là sản..."
+  },
+  {
+    "id": 230,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?",
+    "answer": "<h6>",
+    "options": [
+      "A. <h6>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào định dạng tiêu đề..."
+  },
+  {
+    "id": 231,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?",
+    "answer": "border-style",
+    "options": [
+      "A. border-style",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập kiểu dáng của cả 4 đường viền cho một thành phần trong một khối, ta sử dụng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập kiểu d..."
+  },
+  {
+    "id": 232,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?",
+    "answer": "rowspan",
+    "options": [
+      "A. rowspan",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để gộp 2 hay nhiều..."
+  },
+  {
+    "id": 233,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để liên kết tới External Style sheet ta sử dụng thẻ nào?",
+    "answer": "<link>",
+    "options": [
+      "A. <link>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết tới External Style sheet ta sử dụng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết tới External Style..."
+  },
+  {
+    "id": 234,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?",
+    "answer": "Đúng",
+    "options": [
+      "A. Đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Nếu bạn cần tìm tất cả các tỉnh thành giáp với thành phố Hà Nội, bạn có thể sử dụng truy vấn thuộc tính. Phát biểu này Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn cần tìm tất cả các tỉn..."
+  },
+  {
+    "id": 235,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?",
+    "answer": "<tr>",
+    "options": [
+      "A. <tr>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để tạo một dòng trong bảng cho trang Web ta dùng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để tạo một dòng tr..."
+  },
+  {
+    "id": 236,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào tạo ra chữ gạch chân?",
+    "answer": "<u>",
+    "options": [
+      "A. <u>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra chữ gạch chân?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra chữ gạch c..."
+  },
+  {
+    "id": 237,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?",
+    "answer": "font-weight: bold",
+    "options": [
+      "A. font-weight: bold",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính nào làm chữ trong thẻ <p> trở thành chữ in đậm?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính nào làm chữ trong t..."
+  },
+  {
+    "id": 238,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?",
+    "answer": "4 bước",
+    "options": [
+      "A. 4 bước",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi xem xét cách tốt nhất để phát triển hạ tầng viễn thông giá cả phải chăng ở các nước đang phát triển, cần thực hiện bao nhiêu bước?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi xem xét cách tốt nhất để p..."
+  },
+  {
+    "id": 239,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào menu Select / Save Selection để làm gì?",
+    "answer": "Lưu vùng chọn đã chọn",
+    "options": [
+      "A. Lưu vùng chọn đã chọn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Save Selection để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Sav..."
+  },
+  {
+    "id": 240,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?",
+    "answer": "background-image",
+    "options": [
+      "A. background-image",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập ảnh nền cho một thành phần ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập ảnh nề..."
+  },
+  {
+    "id": 241,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trang Web là gì?",
+    "answer": "Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML",
+    "options": [
+      "A. Một tài liệu HTML trong đó lưu trữ các nội dung và định dạng văn bản, hình ảnh, âm thanh... theo chuẩn HTML",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trang Web là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trang Web là gì?..."
+  },
+  {
+    "id": 242,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form, tạo một nút Submit hiển thị chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
+    "answer": "<input type=\"submit\" value=\"Tìm kiếm\">",
+    "options": [
+      "A. <input type=\"submit\" value=\"Tìm kiếm\">",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong khi thiết kế form, tạo một nút Submit hiển thị chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong khi thiết kế form, tạo m..."
+  },
+  {
+    "id": 243,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?",
+    "answer": "<td>",
+    "options": [
+      "A. <td>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô chứa dữ liệu của bảng ta dùng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ..."
+  },
+  {
+    "id": 244,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?",
+    "answer": "2 điểm",
+    "options": [
+      "A. 2 điểm",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mặc định số điểm mẫu được sử d..."
+  },
+  {
+    "id": 245,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?",
+    "answer": "Gạch nung / Đất sét",
+    "options": [
+      "A. Gạch nung / Đất sét",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các sản phẩm thời kỳ đầu của thiết kế đồ họa được tìm thấy trên vật liệu nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các sản phẩm thời kỳ đầu của t..."
+  },
+  {
+    "id": 246,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Đâu là những thẻ dành cho việc tạo bảng trong HTML?",
+    "answer": "<table>, <tr>, <td>",
+    "options": [
+      "A. <table>, <tr>, <td>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đâu là những thẻ dành cho việc tạo bảng trong HTML?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đâu là những thẻ dành cho việc..."
+  },
+  {
+    "id": 247,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?",
+    "answer": "Trong phần thẻ <head> của trang HTML",
+    "options": [
+      "A. Trong phần thẻ <head> của trang HTML",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặt dòng liên kết với file CSS ở vị trí nào trong file HTML?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đặt dòng liên kết với file CSS..."
+  },
+  {
+    "id": 248,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào menu Select / Deselect để làm gì?",
+    "answer": "Hủy vùng chọn",
+    "options": [
+      "A. Hủy vùng chọn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Deselect để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Des..."
+  },
+  {
+    "id": 249,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?",
+    "answer": "border-left-width",
+    "options": [
+      "A. border-left-width",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để thiết lập duy nhất độ dày cho đường viền trái ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để thiết lập duy nh..."
+  },
+  {
+    "id": 250,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?",
+    "answer": "<td>",
+    "options": [
+      "A. <td>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, khi thiết kế bảng dữ liệu, để tạo một ô của bảng ta dùng thẻ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, khi thiết kế bảng ..."
+  },
+  {
+    "id": 251,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ <input type=\"text\"> dùng để làm gì?",
+    "answer": "Tạo một ô textbox cho phép nhập văn bản 1 dòng",
+    "options": [
+      "A. Tạo một ô textbox cho phép nhập văn bản 1 dòng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ <input type=\"text\"> dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ <input type=\"text\"> dùng đ..."
+  },
+  {
+    "id": 252,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?",
+    "answer": "font-family",
+    "options": [
+      "A. font-family",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, đâu là thuộc tính để thiết lập tên font chữ hoặc họ font chữ cho văn bản?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, đâu là thuộc tính đ..."
+  },
+  {
+    "id": 253,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào tạo ra 1 checkbox?",
+    "answer": "<input type=\"checkbox\">",
+    "options": [
+      "A. <input type=\"checkbox\">",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào tạo ra 1 checkbox?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào tạo ra 1 checkbox..."
+  },
+  {
+    "id": 254,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?",
+    "answer": "Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập",
+    "options": [
+      "A. Xây dựng bản đồ vị trí thích hợp từ dữ liệu thu thập",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong các ví dụ dưới đây, đâu là bài toán chuyển đổi dữ liệu không gian?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong các ví dụ dưới đây, đâu ..."
+  },
+  {
     "id": 255,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?",
-    "answer": "Tất cả đáp án trên",
+    "question": "Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?",
+    "answer": "Tất cả các ý trên",
     "options": [
-      "A. Tất cả đáp án trên",
+      "A. Tất cả các ý trên",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu thô đã thu thập sẽ vô dụng nếu thiếu các công cụ phân tích nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu thô đã thu thập sẽ vô ..."
   },
   {
     "id": 256,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ HTML <input type=\"button\"> dùng để làm gì?",
-    "answer": "Tạo một nút lệnh",
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?",
+    "answer": "Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar)",
     "options": [
-      "A. Tạo một nút lệnh",
+      "A. Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar)",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML <input type=\"button\"> dùng để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML <input type=\"button\">..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để cuộn xem hình ảnh mà kích t..."
   },
   {
     "id": 257,
@@ -4109,118 +4109,6 @@
   },
   {
     "id": 258,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?",
-    "answer": "<STRONG>",
-    "options": [
-      "A. <STRONG>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Hiển thị nội dung văn bản đậm để soạn thảo (in đậm) là thẻ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Hiển thị nội dung văn bản đậm ..."
-  },
-  {
-    "id": 259,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?",
-    "answer": "Tất cả đáp án trên đều sai",
-    "options": [
-      "A. Tất cả đáp án trên đều sai",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Canh tác chính xác qua công ng..."
-  },
-  {
-    "id": 260,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
-    "answer": "NOAA",
-    "options": [
-      "A. NOAA",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi..."
-  },
-  {
-    "id": 261,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?",
-    "answer": "a:hover { color: red; }",
-    "options": [
-      "A. a:hover { color: red; }",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để tạo hiệu ứng màu chữ cho đường link sang màu đỏ khi rê chuột lên ta dùng cú pháp nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để tạo hiệu ứng màu..."
-  },
-  {
-    "id": 262,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?",
-    "answer": "Ẩn / Hiện tab trước đó",
-    "options": [
-      "A. Ẩn / Hiện tab trước đó",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Tổ hợp phím tắt Shift + Tab có tác dụng làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Tổ hợp phím tắt Shift + Tab có..."
-  },
-  {
-    "id": 263,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?",
-    "answer": "Dấu chấm (.)",
-    "options": [
-      "A. Dấu chấm (.)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Tên miền gồm nhiều trường được phân tách nhau bởi ký hiệu nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Tên miền gồm nhiều trường được..."
-  },
-  {
-    "id": 264,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Ngôn ngữ siêu văn bản được viết tắt là gì?",
-    "answer": "HTML",
-    "options": [
-      "A. HTML",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Ngôn ngữ siêu văn bản được viết tắt là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Ngôn ngữ siêu văn bản được viế..."
-  },
-  {
-    "id": 265,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để ghép các đối tượng được lưu trong các layer khác nhau từ các file tài liệu khác nhau thì ta có thể làm như thế nào?",
@@ -4236,7 +4124,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Để ghép các đối tượng được lưu..."
   },
   {
-    "id": 266,
+    "id": 259,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Muốn gộp các lớp mới (các layer) thành một layer ta dùng tổ hợp phím nào trong Photoshop?",
@@ -4252,23 +4140,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Muốn gộp các lớp mới (các laye..."
   },
   {
-    "id": 267,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?",
-    "answer": "Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar)",
-    "options": [
-      "A. Cả hai thao tác đều đúng (Dùng công cụ Hand hoặc giữ phím Space Bar)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Để cuộn xem hình ảnh mà kích thước hình ảnh lớn hơn cửa sổ hiển thị nó ta làm thế nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Để cuộn xem hình ảnh mà kích t..."
-  },
-  {
-    "id": 268,
+    "id": 260,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Vẽ biểu đồ, cảnh báo chính xác cung cấp một lượng thông tin cho nông dân dựa trên quy trình sản xuất. Vậy nó không thể sai lệch thông tin nào dưới đây?",
@@ -4284,167 +4156,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Vẽ biểu đồ, cảnh báo chính xác..."
   },
   {
-    "id": 269,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?",
-    "answer": "Dạng điểm",
-    "options": [
-      "A. Dạng điểm",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thuộc tính của dữ liệu vector được thể hiện dạng nào sau đây?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thuộc tính của dữ liệu vector ..."
-  },
-  {
-    "id": 270,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?",
-    "answer": "Inline Style > Internal Style Sheet > External Style Sheet > Browser default",
-    "options": [
-      "A. Inline Style > Internal Style Sheet > External Style Sheet > Browser default",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thứ tự ưu tiên áp dụng định dạng khi sử dụng các loại CSS (từ cao đến thấp) là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thứ tự ưu tiên áp dụng định dạ..."
-  },
-  {
-    "id": 271,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?",
-    "answer": "Hai dấu gạch chéo (//)",
-    "options": [
-      "A. Hai dấu gạch chéo (//)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong URL, phần định danh giao thức và tên tài nguyên được phân biệt bởi ký hiệu nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong URL, phần định danh giao..."
-  },
-  {
-    "id": 272,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?",
-    "answer": "Mối quan hệ không gian giữa các đối tượng",
-    "options": [
-      "A. Mối quan hệ không gian giữa các đối tượng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu từ khôn..."
-  },
-  {
-    "id": 273,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?",
-    "answer": "<font face=\"Arial\">",
-    "options": [
-      "A. <font face=\"Arial\">",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để định dạng tên font chữ cho đoạn văn bản là ‘Arial’ ta dùng cú pháp nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để định dạng tên f..."
-  },
-  {
-    "id": 274,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?",
-    "answer": "Hệ thống eLearning",
-    "options": [
-      "A. Hệ thống eLearning",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng nào của CNTT và truyề..."
-  },
-  {
-    "id": 275,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?",
-    "answer": "Nghịch đảo vùng chọn",
-    "options": [
-      "A. Nghịch đảo vùng chọn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào menu Select / Inverse trong Photoshop có tác dụng gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào menu Select / Inv..."
-  },
-  {
-    "id": 276,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?",
-    "answer": "body { color: black; }",
-    "options": [
-      "A. body { color: black; }",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Dòng nào sau đây tuân theo đúng cú pháp định dạng của CSS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Dòng nào sau đây tuân theo đún..."
-  },
-  {
-    "id": 277,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?",
-    "answer": "border-top-style",
-    "options": [
-      "A. border-top-style",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, để chỉ thiết lập duy nhất kiểu dáng của đường biên trên ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, để chỉ thiết lập du..."
-  },
-  {
-    "id": 278,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?",
-    "answer": "Color Overlay",
-    "options": [
-      "A. Color Overlay",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng nào tạo hiệu ứng phủ..."
-  },
-  {
-    "id": 279,
+    "id": 261,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Muốn làm mờ đối tượng nào đó trong Photoshop ta KHÔNG THỂ sử dụng cách nào?",
@@ -4460,39 +4172,23 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Muốn làm mờ đối tượng nào đó t..."
   },
   {
-    "id": 280,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?",
-    "answer": "<h6>",
+    "id": 262,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?",
+    "answer": "Mối quan hệ không gian giữa các đối tượng",
     "options": [
-      "A. <h6>",
+      "A. Mối quan hệ không gian giữa các đối tượng",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào sau đây cho định dạng đoạn tiêu đề (đề mục) kích thước nhỏ nhất?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào sau đây cho định ..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu từ không gian, yếu tố quan trọng ảnh hưởng đến kết quả truy vấn là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu từ khôn..."
   },
   {
-    "id": 281,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?",
-    "answer": "Dữ liệu thu thập được truyền tải nhanh và rộng rãi",
-    "options": [
-      "A. Dữ liệu thu thập được truyền tải nhanh và rộng rãi",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Một trong những thuận lợi khi chia sẻ dữ liệu người nông dân thu thập được là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Một trong những thuận lợi khi ..."
-  },
-  {
-    "id": 282,
+    "id": 263,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Ảnh trong máy tính được tạo bởi yếu tố nào?",
@@ -4508,55 +4204,23 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Ảnh trong máy tính được tạo bở..."
   },
   {
-    "id": 283,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?",
-    "answer": "<input type=\"submit\" value=\"Tìm kiếm\">",
+    "id": 264,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?",
+    "answer": "Color Overlay",
     "options": [
-      "A. <input type=\"submit\" value=\"Tìm kiếm\">",
+      "A. Color Overlay",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, tạo một nút submit biểu thị trạng thái có tên “Tìm kiếm” được mã hóa như thế nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, tạo một nút submit..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng nào tạo hiệu ứng phủ màu phẳng/trơn cho lớp ảnh (layer) trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng nào tạo hiệu ứng phủ..."
   },
   {
-    "id": 284,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?",
-    "answer": "Tất cả các phương án trên",
-    "options": [
-      "A. Tất cả các phương án trên",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: ICT có thể giúp ngành nông ngh..."
-  },
-  {
-    "id": 285,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?",
-    "answer": "Tính toán bản đồ rủi ro thiên tai cho một vùng",
-    "options": [
-      "A. Tính toán bản đồ rủi ro thiên tai cho một vùng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Điều nào dưới đây là một ví dụ..."
-  },
-  {
-    "id": 286,
+    "id": 265,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Trên hình ảnh đã có vùng chọn, việc tạo một vùng chọn mới có giữ phím Alt sẽ cho kết quả gì?",
@@ -4572,7 +4236,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Trên hình ảnh đã có vùng chọn,..."
   },
   {
-    "id": 287,
+    "id": 266,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Muốn vẽ đường thẳng ngang, dọc hoặc nghiêng góc 45 độ bằng công cụ Pen Tool ta kết hợp phím nào?",
@@ -4588,295 +4252,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Muốn vẽ đường thẳng ngang, dọc..."
   },
   {
-    "id": 288,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Tổ chức nào tạo ra các chuẩn Web (Web Standards)?",
-    "answer": "World Wide Web Consortium (W3C)",
-    "options": [
-      "A. World Wide Web Consortium (W3C)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Tổ chức nào tạo ra các chuẩn Web (Web Standards)?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Tổ chức nào tạo ra các chuẩn W..."
-  },
-  {
-    "id": 289,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?",
-    "answer": "Các ô lưới hình vuông",
-    "options": [
-      "A. Các ô lưới hình vuông",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Mô hình GRID được thành lập trên cơ sở ghép nối các phần tử như thế nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Mô hình GRID được thành lập tr..."
-  },
-  {
-    "id": 290,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?",
-    "answer": "60 múi",
-    "options": [
-      "A. 60 múi",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Với mỗi chiều dài vị trí bất k..."
-  },
-  {
-    "id": 291,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?",
-    "answer": "Bàn số hóa, máy quét (Scanner)",
-    "options": [
-      "A. Bàn số hóa, máy quét (Scanner)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các thiết bị nào sau đây hỗ tr..."
-  },
-  {
-    "id": 292,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?",
-    "answer": "Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang",
-    "options": [
-      "A. Ellipsoid Trái Đất tiếp xúc bề mặt theo hình trụ ngang",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Điều nào sau đây là đúng đối với phép chiếu Gauss - Kruger?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Điều nào sau đây là đúng đối v..."
-  },
-  {
-    "id": 293,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?",
-    "answer": "Sử dụng công nghệ mới một cách linh hoạt hơn",
-    "options": [
-      "A. Sử dụng công nghệ mới một cách linh hoạt hơn",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các công nghệ tích hợp dữ liệu và phần mềm mô hình hóa giúp các tổ chức đạt được lợi ích gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các công nghệ tích hợp dữ liệu..."
-  },
-  {
-    "id": 294,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?",
-    "answer": "VERCON",
-    "options": [
-      "A. VERCON",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu và chia sẻ tri thức về nông thôn là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu..."
-  },
-  {
-    "id": 295,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?",
-    "answer": "FormBuilder",
-    "options": [
-      "A. FormBuilder",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng giúp thu thập dữ liệu hiện trường một cách hiệu quả là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng giúp thu thập dữ liệu..."
-  },
-  {
-    "id": 296,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Mạng nào cho phép chia sẻ tệp tin và tài nguyên?",
-    "answer": "Mạng máy tính (LAN / Internet)",
-    "options": [
-      "A. Mạng máy tính (LAN / Internet)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Mạng nào cho phép chia sẻ tệp tin và tài nguyên?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Mạng nào cho phép chia sẻ tệp ..."
-  },
-  {
-    "id": 297,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?",
-    "answer": "Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn)",
-    "options": [
-      "A. Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của ICT đối với các dị..."
-  },
-  {
-    "id": 298,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?",
-    "answer": "Magic Wand Tool",
-    "options": [
-      "A. Magic Wand Tool",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Bộ chọn các đối tượng dạng màu..."
-  },
-  {
-    "id": 299,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Đầu ra là tập tạo ra cho in đệm trong GIS:",
-    "answer": "<48>",
-    "options": [
-      "A. <48>",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đầu ra là tập tạo ra cho in đệm trong GIS:",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đầu ra là tập tạo ra cho in đệ..."
-  },
-  {
-    "id": 300,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, thuộc tính font-style được dùng để làm gì?",
-    "answer": "Thiết lập kiểu chữ in nghiêng cho văn bản",
-    "options": [
-      "A. Thiết lập kiểu chữ in nghiêng cho văn bản",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, thuộc tính font-style được dùng để làm gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, thuộc tính font-sty..."
-  },
-  {
-    "id": 301,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?",
-    "answer": "Phát triển ngành nông nghiệp công nghệ cao",
-    "options": [
-      "A. Phát triển ngành nông nghiệp công nghệ cao",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Tăng năng suất nông nghiệp the..."
-  },
-  {
-    "id": 302,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Cách mạng Xanh bắt nguồn từ quốc gia nào?",
-    "answer": "Mexico",
-    "options": [
-      "A. Mexico",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Cách mạng Xanh bắt nguồn từ quốc gia nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Cách mạng Xanh bắt nguồn từ qu..."
-  },
-  {
-    "id": 303,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?",
-    "answer": "Phép chiếu mặt trụ",
-    "options": [
-      "A. Phép chiếu mặt trụ",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Các quốc gia ở khu vực gần xích đạo thường sử dụng phép chiếu nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Các quốc gia ở khu vực gần xíc..."
-  },
-  {
-    "id": 304,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?",
-    "answer": "Định dạng khoảng đệm phía dưới 20px",
-    "options": [
-      "A. Định dạng khoảng đệm phía dưới 20px",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, khai báo padding-bottom: 20px có nghĩa là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, khai báo padding-bo..."
-  },
-  {
-    "id": 305,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?",
-    "answer": "Dạng điểm (Point)",
-    "options": [
-      "A. Dạng điểm (Point)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Dùng một lớp bản đồ để biểu di..."
-  },
-  {
-    "id": 306,
+    "id": 267,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để chọn các đối tượng hình vuông / chữ nhật trong Photoshop nên dùng công cụ nào?",
@@ -4892,39 +4268,23 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình vuô..."
   },
   {
-    "id": 307,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?",
-    "answer": "h1 { background-color: #FFFFFF; }",
+    "id": 268,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?",
+    "answer": "Magic Wand Tool",
     "options": [
-      "A. h1 { background-color: #FFFFFF; }",
+      "A. Magic Wand Tool",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Làm thế nào để thêm màu nền cho tất cả các phần tử <h1> trong CSS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Làm thế nào để thêm màu nền ch..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Bộ chọn các đối tượng dạng màu theo màu tương đồng nhau thì nên dùng công cụ vùng chọn nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Bộ chọn các đối tượng dạng màu..."
   },
   {
-    "id": 308,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?",
-    "answer": "Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác)",
-    "options": [
-      "A. Tất cả các yếu tố trên (Lượng nước, loại đất, phương pháp canh tác)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Lượng carbon hữu cơ có trong đất phụ thuộc vào những yếu tố nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Lượng carbon hữu cơ có trong đ..."
-  },
-  {
-    "id": 309,
+    "id": 269,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Dodge Tool trong Photoshop dùng để làm gì?",
@@ -4940,119 +4300,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Dodge Tool trong Photo..."
   },
   {
-    "id": 310,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?",
-    "answer": "Hành động",
-    "options": [
-      "A. Hành động",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong các thông tin sau, thông tin nào KHÔNG PHẢI là thuộc tính của dữ liệu không gian?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong các thông tin sau, thông..."
-  },
-  {
-    "id": 311,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?",
-    "answer": "Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD)",
-    "options": [
-      "A. Tất cả các đáp án trên (Đĩa mềm, Ổ cứng di động, Đĩa CD)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào hỗ trợ cho việc lưu trữ dữ liệu địa lý?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào hỗ trợ cho việc l..."
-  },
-  {
-    "id": 312,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?",
-    "answer": "Truyền tuyến đường truyền (VRP)",
-    "options": [
-      "A. Truyền tuyến đường truyền (VRP)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Lý do nào dưới đây KHÔNG PHẢI ..."
-  },
-  {
-    "id": 313,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?",
-    "answer": "5 Record được chọn (5 hàng dữ liệu)",
-    "options": [
-      "A. 5 Record được chọn (5 hàng dữ liệu)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong truy vấn dữ liệu thuộc tính, có 5 quốc gia có GDP bình quân vượt trên 100,000 USD. Kết quả thu về sẽ được thể hiện như thế nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong truy vấn dữ liệu thuộc t..."
-  },
-  {
-    "id": 314,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Độ dốc (Slope) được định nghĩa là thế nào?",
-    "answer": "Là sự chênh cao giữa mặt nghiêng và mặt ngang",
-    "options": [
-      "A. Là sự chênh cao giữa mặt nghiêng và mặt ngang",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Độ dốc (Slope) được định nghĩa là thế nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Độ dốc (Slope) được định nghĩa..."
-  },
-  {
-    "id": 315,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?",
-    "answer": "Click và rê chuột trái liên tục để vẽ vùng chọn tự do",
-    "options": [
-      "A. Click và rê chuột trái liên tục để vẽ vùng chọn tự do",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác nào dưới đây đúng để ..."
-  },
-  {
-    "id": 316,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?",
-    "answer": "Tất cả các phương án trên (GPS, GIS, Wifi và SMS)",
-    "options": [
-      "A. Tất cả các phương án trên (GPS, GIS, Wifi và SMS)",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ nào có thể phổ biến kết quả sau khi phân tích dữ liệu đến những người dân?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ nào có thể phổ biến kế..."
-  },
-  {
-    "id": 317,
+    "id": 270,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Sao chép một layer trong Photoshop ta dùng tổ hợp phím tắt nào?",
@@ -5068,55 +4316,7 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Sao chép một layer trong Photo..."
   },
   {
-    "id": 318,
-    "category": "gis",
-    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-    "question": "Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?",
-    "answer": "Sai",
-    "options": [
-      "A. Sai",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Tốt nhất nên sử dụng mô hình d..."
-  },
-  {
-    "id": 319,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?",
-    "answer": "text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*",
-    "options": [
-      "A. text-transform: capitalize;` *(Lưu ý: `uppercase` là viết hoa toàn bộ ký tự)*",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS, làm sao để mỗi từ trong 1 dòng đều viết hoa ký tự đầu tiên?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS, làm sao để mỗi từ t..."
-  },
-  {
-    "id": 320,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Đường lưới trong Photoshop & Portable có màu gì?",
-    "answer": "Xanh lơ",
-    "options": [
-      "A. Xanh lơ",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Đường lưới trong Photoshop & Portable có màu gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Đường lưới trong Photoshop & P..."
-  },
-  {
-    "id": 321,
+    "id": 271,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để quay lại một số bước trước đó đã thực hiện trong Photoshop ta cần sử dụng tổ hợp phím tắt nào?",
@@ -5132,55 +4332,39 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Để quay lại một số bước trước ..."
   },
   {
-    "id": 322,
+    "id": 272,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Công cụ Lasso Tool trong Photoshop có chức năng gì?",
-    "answer": "Công cụ tạo vùng chọn tự do",
+    "question": "Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?",
+    "answer": "Click và rê chuột trái liên tục để vẽ vùng chọn tự do",
     "options": [
-      "A. Công cụ tạo vùng chọn tự do",
+      "A. Click và rê chuột trái liên tục để vẽ vùng chọn tự do",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Lasso Tool trong Photoshop có chức năng gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Lasso Tool trong Photo..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác nào dưới đây đúng để sử dụng công cụ Lasso Tool?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác nào dưới đây đúng để ..."
   },
   {
-    "id": 323,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trang Web (Web page) là gì?",
-    "answer": "Tất cả đều đúng",
+    "id": 273,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Đường lưới trong Photoshop & Portable có màu gì?",
+    "answer": "Xanh lơ",
     "options": [
-      "A. Tất cả đều đúng",
+      "A. Xanh lơ",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trang Web (Web page) là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trang Web (Web page) là gì?..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đường lưới trong Photoshop & Portable có màu gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đường lưới trong Photoshop & P..."
   },
   {
-    "id": 324,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?",
-    "answer": "Tranh sơn dầu",
-    "options": [
-      "A. Tranh sơn dầu",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Sản phẩm nào không phải là sản..."
-  },
-  {
-    "id": 325,
+    "id": 274,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Mã màu #FFFFFF là mã màu gì trong Photoshop?",
@@ -5196,7 +4380,23 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu #FFFFFF là mã màu gì tr..."
   },
   {
-    "id": 326,
+    "id": 275,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Lasso Tool trong Photoshop có chức năng gì?",
+    "answer": "Công cụ tạo vùng chọn tự do",
+    "options": [
+      "A. Công cụ tạo vùng chọn tự do",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Lasso Tool trong Photoshop có chức năng gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Lasso Tool trong Photo..."
+  },
+  {
+    "id": 276,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Định dạng file chuẩn của Photoshop là gì?",
@@ -5212,39 +4412,407 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Định dạng file chuẩn của Photo..."
   },
   {
-    "id": 327,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?",
-    "answer": "<h6>",
+    "id": 277,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?",
+    "answer": "PSD (.psd)",
     "options": [
-      "A. <h6>",
+      "A. PSD (.psd)",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Thẻ HTML nào định dạng tiêu đề (đề mục) kích thước nhỏ nhất?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Thẻ HTML nào định dạng tiêu đề..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Định dạng tệp tin mặc định khi..."
   },
   {
-    "id": 328,
-    "category": "ict_agri",
-    "category_title": "🌾 ICT trong Nông nghiệp",
-    "question": "WSN / WSNS là viết tắt của cụm từ gì?",
-    "answer": "Mạng cảm biến không dây (Wireless Sensor Network)",
+    "id": 278,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?",
+    "answer": "Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp",
     "options": [
-      "A. Mạng cảm biến không dây (Wireless Sensor Network)",
+      "A. Tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: WSN / WSNS là viết tắt của cụm từ gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: WSN / WSNS là viết tắt của cụm..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng Drop Shadow tạo hiệu ứng gì cho lớp ảnh (layer)?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Drop Shadow tạo hiệu..."
   },
   {
-    "id": 329,
+    "id": 279,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?",
+    "answer": "Sharpen Tool",
+    "options": [
+      "A. Sharpen Tool",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ nào sau đây tạo độ sắc nét cho vùng ảnh trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ nào sau đây tạo độ sắc..."
+  },
+  {
+    "id": 280,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?",
+    "answer": "Đúng",
+    "options": [
+      "A. Đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ảnh chụp từ vệ tinh Landsat là một ví dụ về ảnh Raster. Đúng hay sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ảnh chụp từ vệ tinh Landsat là..."
+  },
+  {
+    "id": 281,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?",
+    "answer": "Thiết lập độ phân giải cho hình ảnh",
+    "options": [
+      "A. Thiết lập độ phân giải cho hình ảnh",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, tham số Resolution có ý nghĩa gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, tham số ..."
+  },
+  {
+    "id": 282,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?",
+    "answer": "Ctrl + E",
+    "options": [
+      "A. Ctrl + E",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để liên kết các layer với nhau ta dùng tổ hợp phím nào trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để liên kết các layer với nhau..."
+  },
+  {
+    "id": 283,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Sharpen Tool dùng để làm gì?",
+    "answer": "Tạo độ sắc nét cho vùng ảnh",
+    "options": [
+      "A. Tạo độ sắc nét cho vùng ảnh",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Công cụ Sharpen Tool dùng để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Công cụ Sharpen Tool dùng để l..."
+  },
+  {
+    "id": 284,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?",
+    "answer": "Phân tích vùng đệm (Buffer)",
+    "options": [
+      "A. Phân tích vùng đệm (Buffer)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích không gian nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản..."
+  },
+  {
+    "id": 285,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?",
+    "answer": "Đúng",
+    "options": [
+      "A. Đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chức năng Outer Glow tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp. Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chức năng Outer Glow tạo hiệu ..."
+  },
+  {
+    "id": 286,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?",
+    "answer": "Điểm bất kỳ trên hình ảnh",
+    "options": [
+      "A. Điểm bất kỳ trên hình ảnh",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Eyedropper Tool trong Photoshop cho phép lấy mẫu màu tại vị trí nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Eyedropper Tool trong Photosho..."
+  },
+  {
+    "id": 287,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?",
+    "answer": "Elliptical Marquee Tool",
+    "options": [
+      "A. Elliptical Marquee Tool",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để chọn các đối tượng hình tròn / elip thì nên dùng công cụ vùng chọn nào sau đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để chọn các đối tượng hình trò..."
+  },
+  {
+    "id": 288,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Thao tác vào View / Screen Mode trong Photoshop để làm gì?",
+    "answer": "Để chuyển qua các chế độ hiển thị màn hình khác nhau",
+    "options": [
+      "A. Để chuyển qua các chế độ hiển thị màn hình khác nhau",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thao tác vào View / Screen Mode trong Photoshop để làm gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thao tác vào View / Screen Mod..."
+  },
+  {
+    "id": 289,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?",
+    "answer": "Window / Tools",
+    "options": [
+      "A. Window / Tools",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để bật / tắt Tool Box trong Photoshop ta chọn lệnh nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để bật / tắt Tool Box trong Ph..."
+  },
+  {
+    "id": 290,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Menu nào để thao tác lưu tệp tin trong Photoshop?",
+    "answer": "File",
+    "options": [
+      "A. File",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Menu nào để thao tác lưu tệp tin trong Photoshop?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Menu nào để thao tác lưu tệp t..."
+  },
+  {
+    "id": 291,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Mã màu đen trong Photoshop (HEX code) là gì?",
+    "answer": "#000000",
+    "options": [
+      "A. #000000",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Mã màu đen trong Photoshop (HEX code) là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Mã màu đen trong Photoshop (HE..."
+  },
+  {
+    "id": 292,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?",
+    "answer": "Ctrl + D",
+    "options": [
+      "A. Ctrl + D",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để hủy vùng chọn trong Photoshop ta dùng tổ hợp phím tắt nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để hủy vùng chọn trong Photosh..."
+  },
+  {
+    "id": 293,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?",
+    "answer": "Máy in / Máy vẽ (Plotter)",
+    "options": [
+      "A. Máy in / Máy vẽ (Plotter)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS ra giấy?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x..."
+  },
+  {
+    "id": 294,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?",
+    "answer": "Phân tích vùng đệm (Buffer)",
+    "options": [
+      "A. Phân tích vùng đệm (Buffer)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Để phân vùng mức độ phạm vi ảnh hưởng của tiếng ồn gây ra từ hệ thống đường giao thông ta dùng phép phân tích nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Để phân vùng mức độ phạm vi ản..."
+  },
+  {
+    "id": 295,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?",
+    "answer": "Tính toán bản đồ rủi ro thiên tai cho một vùng",
+    "options": [
+      "A. Tính toán bản đồ rủi ro thiên tai cho một vùng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Điều nào dưới đây là một ví dụ về phân tích không gian trong GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Điều nào dưới đây là một ví dụ..."
+  },
+  {
+    "id": 296,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?",
+    "answer": "Bàn số hóa, máy quét (Scanner)",
+    "options": [
+      "A. Bàn số hóa, máy quét (Scanner)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các thiết bị nào sau đây hỗ trợ cho việc nhập dữ liệu trong Hệ thống thông tin địa lý (GIS)?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các thiết bị nào sau đây hỗ tr..."
+  },
+  {
+    "id": 297,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?",
+    "answer": "60 múi",
+    "options": [
+      "A. 60 múi",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Với mỗi chiều dài vị trí bất kỳ, mặt Trái Đất được chia thành bao nhiêu múi chiếu 6 độ?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Với mỗi chiều dài vị trí bất k..."
+  },
+  {
+    "id": 298,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Đầu ra là tập tạo ra cho in đệm trong GIS:",
+    "answer": "<48>",
+    "options": [
+      "A. <48>",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đầu ra là tập tạo ra cho in đệm trong GIS:",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đầu ra là tập tạo ra cho in đệ..."
+  },
+  {
+    "id": 299,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?",
+    "answer": "Sai",
+    "options": [
+      "A. Sai",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Tốt nhất nên sử dụng mô hình dữ liệu Raster khi muốn thực hiện các phép đo chính xác. Phát biểu này Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Tốt nhất nên sử dụng mô hình d..."
+  },
+  {
+    "id": 300,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?",
+    "answer": "Dạng điểm (Point)",
+    "options": [
+      "A. Dạng điểm (Point)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dùng một lớp bản đồ để biểu diễn trạm vòi chữa cháy, lớp đó nên dùng kiểu dữ liệu nào thích hợp nhất?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dùng một lớp bản đồ để biểu di..."
+  },
+  {
+    "id": 301,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?",
+    "answer": "Truyền tuyến đường truyền (VRP)",
+    "options": [
+      "A. Truyền tuyến đường truyền (VRP)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Lý do nào dưới đây KHÔNG PHẢI là bài toán phân tích mạng lưới trong GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Lý do nào dưới đây KHÔNG PHẢI ..."
+  },
+  {
+    "id": 302,
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Hai mô hình dữ liệu chính được sử dụng trong GIS là Vector và Raster. Đặc điểm nào đúng cho mô hình Vector?",
@@ -5260,36 +4828,468 @@
     "memory_hook": "💡 Ghi nhớ từ khóa: Hai mô hình dữ liệu chính được..."
   },
   {
-    "id": 330,
+    "id": 303,
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?",
-    "answer": "rowspan",
+    "question": "Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?",
+    "answer": "Chồng lớp điểm",
     "options": [
-      "A. rowspan",
+      "A. Chồng lớp điểm",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong HTML, để gộp 2 hay nhiều dòng liên tiếp trong cùng 1 cột của bảng thành 1 dòng duy nhất ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong HTML, để gộp 2 hay nhiều..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Nếu bạn muốn xác định khu vực dân cư nào của một thành phố nằm trong khu vực có mức độ tiếng ồn cao, loại chồng lớp nào bạn sẽ thực hiện?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Nếu bạn muốn xác định khu vực ..."
+  },
+  {
+    "id": 304,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?",
+    "answer": "Đúng",
+    "options": [
+      "A. Đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Điều này đúng hay sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ..."
+  },
+  {
+    "id": 305,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Đặc điểm của dữ liệu RASTER là gì?",
+    "answer": "Phụ thuộc vào độ phân giải không gian",
+    "options": [
+      "A. Phụ thuộc vào độ phân giải không gian",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Đặc điểm của dữ liệu RASTER là gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Đặc điểm của dữ liệu RASTER là..."
+  },
+  {
+    "id": 306,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?",
+    "answer": "Ellipsoid WGS 84",
+    "options": [
+      "A. Ellipsoid WGS 84",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Hiện nay Việt Nam đang sử dụng Ellipsoid nào cho hệ tọa độ quốc gia?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Hiện nay Việt Nam đang sử dụng..."
+  },
+  {
+    "id": 307,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Thiết bị nào được sử dụng để xuất dữ liệu GIS?",
+    "answer": "Máy scanner / Plotter",
+    "options": [
+      "A. Máy scanner / Plotter",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Thiết bị nào được sử dụng để xuất dữ liệu GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Thiết bị nào được sử dụng để x..."
+  },
+  {
+    "id": 308,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
+    "answer": "Kiểu đường (Polyline)",
+    "options": [
+      "A. Kiểu đường (Polyline)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào dưới đây?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
+  },
+  {
+    "id": 309,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Số nhóm ứng dụng chính của GIS là bao nhiêu?",
+    "answer": "4",
+    "options": [
+      "A. 4",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Số nhóm ứng dụng chính của GIS là bao nhiêu?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Số nhóm ứng dụng chính của GIS..."
+  },
+  {
+    "id": 310,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?",
+    "answer": "Giảm n^2 lần",
+    "options": [
+      "A. Giảm n^2 lần",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Khi kích thước cạnh pixel của một dữ liệu raster tăng gấp n lần, kích thước file dữ liệu của nó sẽ thay đổi như thế nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Khi kích thước cạnh pixel của ..."
+  },
+  {
+    "id": 311,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?",
+    "answer": "Bài toán tối ưu vị trí - phân bố (Location-Allocation)",
+    "options": [
+      "A. Bài toán tối ưu vị trí - phân bố (Location-Allocation)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Xác định nơi đặt trạm chuyển phát thư nhằm giảm thiểu tổng quãng đường tới các khách hàng là một ví dụ về loại bài toán nào trong GIS?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Xác định nơi đặt trạm chuyển p..."
+  },
+  {
+    "id": 312,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?",
+    "answer": "Xây dựng phần mềm quản lý hạ tầng viễn thông",
+    "options": [
+      "A. Xây dựng phần mềm quản lý hạ tầng viễn thông",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ví dụ nào sau đây là ứng dụng của Hệ thống thông tin địa lý (GIS)?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ví dụ nào sau đây là ứng dụng ..."
+  },
+  {
+    "id": 313,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?",
+    "answer": "Đúng",
+    "options": [
+      "A. Đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Dữ liệu GIS là dữ liệu về một vùng hoặc một khu vực nào đó trên Trái Đất của chúng ta. Đúng hay Sai?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Dữ liệu GIS là dữ liệu về một ..."
+  },
+  {
+    "id": 314,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?",
+    "answer": "Kiểu đường (Polyline)",
+    "options": [
+      "A. Kiểu đường (Polyline)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Một mạng lưới các đường dây dẫn điện có thể được biểu diễn dưới dạng hình học vector nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Một mạng lưới các đường dây dẫ..."
+  },
+  {
+    "id": 315,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?",
+    "answer": "Tất cả đáp án trên",
+    "options": [
+      "A. Tất cả đáp án trên",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng những vệ tinh nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi..."
+  },
+  {
+    "id": 316,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
+    "answer": "NOAA",
+    "options": [
+      "A. NOAA",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Các phân tích của FAO theo dõi các điều kiện khí hậu và sự thay đổi trên toàn thế giới bằng cách sử dụng vệ tinh nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Các phân tích của FAO theo dõi..."
+  },
+  {
+    "id": 317,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?",
+    "answer": "Tất cả đáp án trên đều sai",
+    "options": [
+      "A. Tất cả đáp án trên đều sai",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Canh tác chính xác qua công nghệ vệ tinh sử dụng những công nghệ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Canh tác chính xác qua công ng..."
+  },
+  {
+    "id": 318,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?",
+    "answer": "Hệ thống eLearning",
+    "options": [
+      "A. Hệ thống eLearning",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng nào của CNTT và truyề..."
+  },
+  {
+    "id": 319,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?",
+    "answer": "Tất cả các phương án trên",
+    "options": [
+      "A. Tất cả các phương án trên",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT có thể giúp ngành nông nghiệp tiết kiệm chi phí và tăng hiệu quả vì lý do nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: ICT có thể giúp ngành nông ngh..."
+  },
+  {
+    "id": 320,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?",
+    "answer": "Phát triển ngành nông nghiệp công nghệ cao",
+    "options": [
+      "A. Phát triển ngành nông nghiệp công nghệ cao",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư lớn vào yếu tố nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Tăng năng suất nông nghiệp the..."
+  },
+  {
+    "id": 321,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?",
+    "answer": "Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn)",
+    "options": [
+      "A. Cả ba đều đúng (Hỗ trợ tiếp cận, cảnh báo và khuyến cáo hiệu quả hơn)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Vai trò của ICT đối với các dịch vụ tư vấn và khuyến nông gồm những gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò của ICT đối với các dị..."
+  },
+  {
+    "id": 322,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSN / WSNS là viết tắt của cụm từ gì?",
+    "answer": "Mạng cảm biến không dây (Wireless Sensor Network)",
+    "options": [
+      "A. Mạng cảm biến không dây (Wireless Sensor Network)",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: WSN / WSNS là viết tắt của cụm từ gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: WSN / WSNS là viết tắt của cụm..."
+  },
+  {
+    "id": 323,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...",
+    "answer": "và cung cấp tri thức chuyên môn",
+    "options": [
+      "A. và cung cấp tri thức chuyên môn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp tri thức chuyên...",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
+  },
+  {
+    "id": 324,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?",
+    "answer": "Phát triển nguồn nhân lực nông nghiệp",
+    "options": [
+      "A. Phát triển nguồn nhân lực nông nghiệp",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Năng suất nông nghiệp theo cách thông minh thích ứng với biến đổi khí hậu đòi hỏi phải đầu tư vào yếu tố nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Năng suất nông nghiệp theo các..."
+  },
+  {
+    "id": 325,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.",
+    "answer": "Rộng hơn",
+    "options": [
+      "A. Rộng hơn",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thể khai thác phạm vi chuyên môn... và cung cấp lời khuyên cụ thể, chính xác hơn.",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Điền vào chỗ trống: Nhờ có ICT..."
+  },
+  {
+    "id": 326,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?",
+    "answer": "Quản trị viên nghiên cứu và nhà hoạch định chính sách",
+    "options": [
+      "A. Quản trị viên nghiên cứu và nhà hoạch định chính sách",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu liên kết với nhóm đối tượng nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
+  },
+  {
+    "id": 327,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vai trò chính của nông nghiệp bao gồm những gì?",
+    "answer": "Tất cả các ý trên",
+    "options": [
+      "A. Tất cả các ý trên",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Vai trò chính của nông nghiệp bao gồm những gì?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Vai trò chính của nông nghiệp ..."
+  },
+  {
+    "id": 328,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?",
+    "answer": "Phân tích thống kê không gian",
+    "options": [
+      "A. Phân tích thống kê không gian",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Loại phân tích không gian nào được sử dụng để xác định độ lệch chuẩn trong số liệu sản lượng nông nghiệp?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Loại phân tích không gian nào ..."
+  },
+  {
+    "id": 329,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?",
+    "answer": "GIS và Viễn thám",
+    "options": [
+      "A. GIS và Viễn thám",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Danh sách công nghệ vệ tinh theo dõi nông nghiệp sử dụng công nghệ nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Danh sách công nghệ vệ tinh th..."
+  },
+  {
+    "id": 330,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?",
+    "answer": "Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách",
+    "options": [
+      "A. Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định chính sách",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: ICT giúp các tổ chức nghiên cứu kết nối hiệu quả với các thành phần nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: ICT giúp các tổ chức nghiên cứ..."
   },
   {
     "id": 331,
-    "category": "photoshop",
-    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
-    "question": "Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?",
-    "answer": "PSD (.psd)",
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?",
+    "answer": "Vệ tinh NOAA",
     "options": [
-      "A. PSD (.psd)",
+      "A. Vệ tinh NOAA",
       "B. Lựa chọn B",
       "C. Lựa chọn C",
       "D. Lựa chọn D"
     ],
     "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Định dạng tệp tin mặc định khi lưu dự án trong Photoshop là gì?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Định dạng tệp tin mặc định khi..."
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Vệ tinh nào sau đây được sử dụng để theo dõi khí hậu nông nghiệp?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Vệ tinh nào sau đây được sử dụ..."
   },
   {
     "id": 332,
@@ -5309,22 +5309,6 @@
   },
   {
     "id": 333,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
-    "answer": "B. display",
-    "options": [
-      "A. B. display",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS,để thiết lập kiểu hi..."
-  },
-  {
-    "id": 334,
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight",
@@ -5338,6 +5322,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Khi tạo file ảnh mới, để thiết lập Độ phân giải cho hình ảnh và thiết lập tham số nào? Width Background color Resolutionheight",
     "memory_hook": "💡 Ghi nhớ từ khóa: Khi tạo file ảnh mới, để thiết..."
+  },
+  {
+    "id": 334,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
+    "answer": "B. display",
+    "options": [
+      "A. B. display",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Trong CSS,để thiết lập kiểu hi..."
   },
   {
     "id": 335,
@@ -5357,22 +5357,6 @@
   },
   {
     "id": 336,
-    "category": "web",
-    "category_title": "🌐 Thiết kế Web & HTML/CSS",
-    "question": "Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
-    "answer": "A. Tất cả đều đúng",
-    "options": [
-      "A. A. Tất cả đều đúng",
-      "B. Lựa chọn B",
-      "C. Lựa chọn C",
-      "D. Lựa chọn D"
-    ],
-    "type": "multiple_choice",
-    "explanation": "Bản chất kỹ thuật của câu hỏi: Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
-    "memory_hook": "💡 Ghi nhớ từ khóa: Chế độ hiển thị màn hình full ..."
-  },
-  {
-    "id": 337,
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
@@ -5386,6 +5370,22 @@
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
     "memory_hook": "💡 Ghi nhớ từ khóa: Dịch vụ nào KHÔNG THỂ là ứng d..."
+  },
+  {
+    "id": 337,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
+    "answer": "A. Tất cả đều đúng",
+    "options": [
+      "A. A. Tất cả đều đúng",
+      "B. Lựa chọn B",
+      "C. Lựa chọn C",
+      "D. Lựa chọn D"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của câu hỏi: Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
+    "memory_hook": "💡 Ghi nhớ từ khóa: Chế độ hiển thị màn hình full ..."
   },
   {
     "id": 338,
