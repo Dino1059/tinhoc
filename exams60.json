@@ -38,22 +38,6 @@
         "memory_hook": "💡 Ghi nhớ từ khóa: Độ dốc (Slope) được định nghĩa..."
       },
       {
-        "id": 338,
-        "category": "gis",
-        "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
-        "question": "Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian",
-        "answer": "A. A. Chưa có đáp án",
-        "options": [
-          "A. A. Chưa có đáp án",
-          "B. Lựa chọn B",
-          "C. Lựa chọn C",
-          "D. Lựa chọn D"
-        ],
-        "type": "multiple_choice",
-        "explanation": "Bản chất kỹ thuật của câu hỏi: Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian",
-        "memory_hook": "💡 Ghi nhớ từ khóa: Khi truy vấn dữ liệu từ không ..."
-      },
-      {
         "id": 103,
         "category": "web",
         "category_title": "🌐 Thiết kế Web & HTML/CSS",
@@ -1276,22 +1260,6 @@
         "type": "multiple_choice",
         "explanation": "Bản chất kỹ thuật của câu hỏi: Ứng dụng nào của CNTT và truyền thông giúp người sản xuất nông nghiệp có cơ hội tiếp cận kiến thức từ nghiên cứu?",
         "memory_hook": "💡 Ghi nhớ từ khóa: Ứng dụng nào của CNTT và truyề..."
-      },
-      {
-        "id": 336,
-        "category": "ict_agri",
-        "category_title": "🌾 ICT trong Nông nghiệp",
-        "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
-        "answer": "A. A. Hệ thống định vị toàn cầu",
-        "options": [
-          "A. A. Hệ thống định vị toàn cầu",
-          "B. Lựa chọn B",
-          "C. Lựa chọn C",
-          "D. Lựa chọn D"
-        ],
-        "type": "multiple_choice",
-        "explanation": "Bản chất kỹ thuật của câu hỏi: Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
-        "memory_hook": "💡 Ghi nhớ từ khóa: Dịch vụ nào KHÔNG THỂ là ứng d..."
       },
       {
         "id": 190,

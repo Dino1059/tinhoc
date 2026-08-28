@@ -1,0 +1,232 @@
+[
+  {
+    "id": 152,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
+    "answer": "A. Hệ thống định vị toàn cầu",
+    "options": [
+      "A. Hệ thống định vị toàn cầu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Dịch vụ nào KHÔNG THỂ là ứng d...",
+    "memory_hook": "💡 Mẹo nhớ: Dịch vụ nào KHÔNG THỂ là ứng d..."
+  },
+  {
+    "id": 153,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian",
+    "answer": "A. Chưa có đáp án",
+    "options": [
+      "A. Chưa có đáp án"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Khi truy vấn dữ liệu từ không ...",
+    "memory_hook": "💡 Mẹo nhớ: Khi truy vấn dữ liệu từ không ..."
+  },
+  {
+    "id": 155,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
+    "answer": "A. Tất cả đều đúng",
+    "options": [
+      "A. Tất cả đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chế độ hiển thị màn hình full ...",
+    "memory_hook": "💡 Mẹo nhớ: Chế độ hiển thị màn hình full ..."
+  },
+  {
+    "id": 157,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML,để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính",
+    "answer": "A. bordercolor",
+    "options": [
+      "A. bordercolor",
+      "B. Tất cả đều sai",
+      "C. ### Đề cương tin đầu ra",
+      "D. #### Câu 1 : Dòng nào tuân theo đúng cú pháp của GSS ?"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML,để tô màu đường viề...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML,để tô màu đường viề..."
+  },
+  {
+    "id": 158,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mặc định số mũ được sử dụng trong phương pháp IDW để tính** **trọng số các điểm mẫu là**",
+    "answer": "A. Tạo vùng đêm (",
+    "options": [
+      "A. Tạo vùng đêm (",
+      "B. Kỹ thuật cắt (",
+      "C. Kỹ thuật trộn (Mege)",
+      "D. Kỹ thuật hòa tan ("
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mặc định số mũ được sử dụng tr...",
+    "memory_hook": "💡 Mẹo nhớ: Mặc định số mũ được sử dụng tr..."
+  },
+  {
+    "id": 159,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Chọn đán đúng nhất. Các vấn đề của ICT ở vùng nông thôn ?**",
+    "answer": "B. cơ sở hạ tầng",
+    "options": [
+      "A. các thiết bị",
+      "B. cơ sở hạ tầng",
+      "C. dịch vụ",
+      "D. **Câu 14 : Nông nghiệp ( hay canh tác ) chính xác là gì ?**"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chọn đán đúng nhất. Các vấn đề...",
+    "memory_hook": "💡 Mẹo nhớ: Chọn đán đúng nhất. Các vấn đề..."
+  },
+  {
+    "id": 160,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "ứng dụng được sử dụng để phân tích dữ liệu**",
+    "answer": "D. Genstat** **",
+    "options": [
+      "A. Google",
+      "B. Wiki",
+      "C. iFrom",
+      "D. Genstat** **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ứng dụng được sử dụng để phân ...",
+    "memory_hook": "💡 Mẹo nhớ: ứng dụng được sử dụng để phân ..."
+  },
+  {
+    "id": 161,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form, tạo 1 nút submit hiện thị trên trang web** **có chữ “Tìm kiếm” ta dùng cú pháp nào sau đây**",
+    "answer": "B. <input type = ‘submit’ value = ‘tìm kiếm’>",
+    "options": [
+      "A. <input type = ‘submit’ string= ‘tìm kiếm’>",
+      "B. <input type = ‘submit’ value = ‘tìm kiếm’>",
+      "C. D<submit name = ‘ tìm kiếm’ >",
+      "D. **Câu 19 : Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí** **hậu đòi hỏi phải đầu tư liên tục**"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong khi thiết kế form, tạo 1...",
+    "memory_hook": "💡 Mẹo nhớ: Trong khi thiết kế form, tạo 1..."
+  },
+  {
+    "id": 162,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ngôn ngữ siêu văn bản được viết tắt là**",
+    "answer": "B. HTML**",
+    "options": [
+      "A. URL **",
+      "B. HTML**",
+      "C. HTTP",
+      "D. WWW"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ngôn ngữ siêu văn bản được viế...",
+    "memory_hook": "💡 Mẹo nhớ: Ngôn ngữ siêu văn bản được viế..."
+  },
+  {
+    "id": 164,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là 1** **ví dụ của phân tích không giang**",
+    "answer": "B. Đúng** *",
+    "options": [
+      "A. sai",
+      "B. Đúng** *",
+      "C. *Câu 28 : Để tạo hành lang 20m xung quanh chân đê nhằm tạo danh giới** **bảo vệ đê .Chúng ta sử dụng kĩ thuật phân tích nào ?**",
+      "D. tạo vùng đệm (buffer )**"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Xác định vị trí thích hợp nhất...",
+    "memory_hook": "💡 Mẹo nhớ: Xác định vị trí thích hợp nhất..."
+  },
+  {
+    "id": 165,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Định dạng file chuẩn của photoshop là?** PSD",
+    "answer": "A. **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu? → Text –Transform:Uppercase TEXT TRANFROM CAPITALZE",
+    "options": [
+      "A. **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu? → Text –Transform:Uppercase TEXT TRANFROM CAPITALZE",
+      "B. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Định dạng file chuẩn của photo...",
+    "memory_hook": "💡 Mẹo nhớ: Định dạng file chuẩn của photo..."
+  },
+  {
+    "id": 166,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSNS là gì?** Mạng cảm biến k dây",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của WSNS là gì?** Mạng cảm biến k ...",
+    "memory_hook": "💡 Mẹo nhớ: WSNS là gì?** Mạng cảm biến k ..."
+  },
+  {
+    "id": 167,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính:** Tranh sơn dầu",
+    "answer": "A. **Câu 56 : Mã màu #FFFFF là mà màu gì trong photoshop ?** Màu trắng **",
+    "options": [
+      "A. **Câu 56 : Mã màu #FFFFF là mà màu gì trong photoshop ?** Màu trắng **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Sản phẩm nào không phải là sản...",
+    "memory_hook": "💡 Mẹo nhớ: Sản phẩm nào không phải là sản..."
+  },
+  {
+    "id": 168,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ html định dạng tiêu đề nhỏ nhất** <h6>",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thẻ html định dạng tiêu đề nhỏ...",
+    "memory_hook": "💡 Mẹo nhớ: Thẻ html định dạng tiêu đề nhỏ..."
+  },
+  {
+    "id": 169,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào** Số nhị phân",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của dữ liệu GIS được lưu giữ trong...",
+    "memory_hook": "💡 Mẹo nhớ: dữ liệu GIS được lưu giữ trong..."
+  },
+  {
+    "id": 170,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "hai mô hình dữ liệu chính được sử dụng tromg GIS là vector và** **raster. Chọn phương án đúng cho vector** Thích hợp cho các sự vật hiện tượng biến đổi liên tục",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của hai mô hình dữ liệu chính được...",
+    "memory_hook": "💡 Mẹo nhớ: hai mô hình dữ liệu chính được..."
+  }
+]
