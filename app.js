@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- APP STATE ---
     let state = {
         allData: typeof KNOWLEDGE_DATA !== 'undefined' ? KNOWLEDGE_DATA : [],
+        flashcardsData: typeof FLASHCARD_DATA !== 'undefined' ? FLASHCARD_DATA : [],
         userProgress: loadProgress(),
         currentTab: 'tab-theory',
         
@@ -537,10 +538,11 @@ document.addEventListener('DOMContentLoaded', () => {
             } catch(e) {}
         }
 
+        const fcSource = (state.flashcardsData && state.flashcardsData.length > 0) ? state.flashcardsData : state.allData;
         if (cat === 'all') {
-            state.fcFilteredData = [...state.allData];
+            state.fcFilteredData = [...fcSource];
         } else {
-            state.fcFilteredData = state.allData.filter(d => d.category === cat);
+            state.fcFilteredData = fcSource.filter(d => d.category === cat);
         }
         state.fcCurrentIndex = 0;
     }
