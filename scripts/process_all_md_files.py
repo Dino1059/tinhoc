@@ -12,7 +12,7 @@ OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 client = OpenAI(api_key=OPENAI_API_KEY) if (OPENAI_API_KEY and OPENAI_API_KEY.startswith("sk-")) else None
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA_DIR = os.path.join(BASE_DIR, "data")
+DATA_DIR = os.path.join(BASE_DIR, "data_filter")
 DATA_JSON_PATH = os.path.join(BASE_DIR, "data.json")
 DATA_JS_PATH = os.path.join(BASE_DIR, "data.js")
 MD_SUMMARY_PATH = os.path.join(BASE_DIR, "Ly_Thuyet_Tong_Hop_Tin_Hoc_Dau_Ra.md")
@@ -79,30 +79,27 @@ Trả về JSON duy nhất format:
 
 def classify_category(q_line):
     q_lower = q_line.lower()
-    if any(w in q_lower for w in ['html', 'css', 'web', 'wordpress', 'url', 'font', 'align', 'border', 'select', 'input']):
+    if any(w in q_lower for w in ['html', 'css', 'web', 'wordpress', 'url', 'font', 'align', 'border', 'select', 'input', 'thẻ', 'thuộc tính']):
         return "web"
-    elif any(w in q_lower for w in ['photoshop', 'cmyk', 'rgb', 'layer', 'lasso', 'tool', 'marquee', 'dodge', 'burn', 'gradient', 'stroke', 'inner shadow']):
+    elif any(w in q_lower for w in ['photoshop', 'cmyk', 'rgb', 'layer', 'lasso', 'tool', 'marquee', 'dodge', 'burn', 'gradient', 'stroke', 'inner shadow', 'ảnh', 'vùng chọn']):
         return "photoshop"
-    elif any(w in q_lower for w in ['gis', 'raster', 'vector', 'dem', 'vĩ tuyến', 'kinh tuyến', 'múi', 'bản đồ', 'overlay', 'buffer', 'arcview']):
+    elif any(w in q_lower for w in ['gis', 'raster', 'vector', 'dem', 'vĩ tuyến', 'kinh tuyến', 'múi', 'bản đồ', 'overlay', 'buffer', 'arcview', 'tọa độ']):
         return "gis"
-    elif any(w in q_lower for w in ['nông nghiệp', 'nitơ', 'wsn', 'cacbon', 'cây trồng', 'vercon', 'tư vấn nông thôn']):
+    elif any(w in q_lower for w in ['nông nghiệp', 'nitơ', 'wsn', 'cacbon', 'cây trồng', 'vercon', 'tư vấn nông thôn', 'ict']):
         return "ict_agri"
     return "web"
 
 def parse_md_file(md_path):
-    filename = os.path.basename(md_path)
     with open(md_path, "r", encoding="utf-8") as f:
         text = f.read()
 
-    # Filter out watermarks / comments
     text = re.sub(r'PHOTO MẠNH HÀO[^\n]*', '', text)
     text = re.sub(r'\#+\s*PHOTO[^\n]*', '', text)
 
     questions_to_llm = []
     questions_ready = []
 
-    # Split by Question headers (Câu \d+ or \d+.)
-    blocks = re.split(r'(?:\n|\r\n)(?=(?:Câu\s*\d+[:.]|\b\d+[\.\)]\s+))', text, flags=re.IGNORECASE)
+    blocks = re.split(r'\n(?=###\s*|\#+\s*|Câu\s*\d+[:.]|\b\d+[\.\)]\s+)', text, flags=re.IGNORECASE)
     
     cat_titles = {
         "web": "🌐 Thiết kế Web & HTML/CSS",
@@ -113,10 +110,7 @@ def parse_md_file(md_path):
 
     for block in blocks:
         block = block.strip()
-        # Rule 1: Skip if doesn't match question structure or too short
-        if not re.match(r'^(Câu\s*\d+[:.]|\b\d+[\.\)]\s+)', block, re.IGNORECASE):
-            continue
-        if len(block) < 10:
+        if not block or block.startswith("# BỘ") or block.startswith("# 📄") or block.startswith("# 📊"):
             continue
 
         lines = [l.strip() for l in block.split('\n') if l.strip()]
@@ -124,35 +118,30 @@ def parse_md_file(md_path):
             continue
 
         q_line = lines[0]
+        q_line = re.sub(r'^(###\s*|\#+\s*)', '', q_line).strip()
         q_line = re.sub(r'^(Câu\s*\d+[:.]|\b\d+[\.\)]\s+)', '', q_line, flags=re.IGNORECASE).strip()
+
         if len(q_line) < 5:
             continue
 
-        # Extract options A/B/C/D if present
         opts = []
         ans = ""
         
-        # Check for inline bold answer e.g. "**Đáp án**"
-        bold_match = re.search(r'\*\*(.*?)\*\*', block)
-        if bold_match:
-            ans = bold_match.group(1).strip()
-            # Remove bold answer from question line if it was part of it
-            q_line = re.sub(r'\*\*(.*?)\*\*', '', q_line).strip()
+        m_ans_inline = re.search(r'\*\*(?:Đáp án đúng|Đáp án)\*\*\s*[:.]?\s*`?(.*?)`?$', block, flags=re.IGNORECASE | re.MULTILINE)
+        if m_ans_inline:
+            ans = m_ans_inline.group(1).strip()
 
         for line in lines[1:]:
-            if line.startswith('- '):
-                line = line[2:].strip()
-            if re.match(r'^([A-D][\.\)]|[\u2022\u25cf\u25cb\u25a0\u25a1\u25ca\u2724\u203a\uf0b7])', line, re.IGNORECASE):
-                cleaned_opt = re.sub(r'^[\u2022\u25cf\u25cb\u25a0\u25a1\u25ca\u2724\u203a\uf0b7]\s*', '', line).strip()
-                opts.append(cleaned_opt)
-            if re.search(r'(Đáp án|Đáp án đúng|Key|Đúng)[:.]?\s*([A-D]|.+)', line, flags=re.IGNORECASE):
-                m = re.search(r'(Đáp án|Đáp án đúng|Key|Đúng)[:.]?\s*([A-D]|.+)', line, flags=re.IGNORECASE)
-                if not ans:
+            clean_l = line[2:].strip() if line.startswith('- ') else line
+            if re.match(r'^[A-E][\.\)]', clean_l):
+                opts.append(clean_l)
+            if 'Đáp án đúng:' in line or 'Đáp án:' in line:
+                m = re.search(r'(Đáp án đúng:|Đáp án:)\s*`?(.*?)`?$', line)
+                if m and not ans:
                     ans = m.group(2).strip()
 
         cat = classify_category(q_line)
 
-        # Rule 2: Question + Answer only (No 4 options) -> Send to LLM to generate 4 options A/B/C/D
         if len(opts) < 2 and ans:
             questions_to_llm.append({
                 "question": q_line,
@@ -160,8 +149,6 @@ def parse_md_file(md_path):
                 "category": cat,
                 "category_title": cat_titles.get(cat, "KIẾN THỨC MỚI")
             })
-
-        # Rule 3: Question + 4 Options -> Deploy directly as multiple choice question
         elif len(opts) >= 2:
             questions_ready.append({
                 "question": q_line,
@@ -177,11 +164,10 @@ def parse_md_file(md_path):
     return questions_to_llm, questions_ready
 
 def main():
-    print("🔄 Bắt đầu nạp và xử lý toàn bộ các file Markdown trong data/*.md...")
+    print("🔄 Bắt đầu nạp và xử lý toàn bộ các file Markdown trong data_filter/*.md...")
     
     md_files = glob.glob(os.path.join(DATA_DIR, "*.md"))
-    # Exclude generated summary file if present
-    md_files = [f for f in md_files if not os.path.basename(f).startswith("Ly_Thuyet")]
+    md_files = [f for f in md_files if not os.path.basename(f).startswith("Ly_Thuyet") and not os.path.basename(f).startswith("audit_") and not os.path.basename(f).startswith("eval_") and not os.path.basename(f).startswith("accuracy_")]
 
     all_to_llm = []
     all_ready = []
@@ -217,10 +203,8 @@ def main():
                 generated_from_llm.append(res)
                 print(f"  ✓ Sinh xong 4 đáp án cho: {res['question'][:35]}...")
 
-    # Combine ready questions + LLM generated questions
     all_questions = all_ready + generated_from_llm
     
-    # Deduplicate by normalized question text
     seen_keys = set()
     final_data = []
     
@@ -255,15 +239,13 @@ def main():
 
     print(f"\n✅ ĐÃ HOÀN THÀNH CHUẨN HÓA TOÀN BỘ: {len(final_data)} CÂU TRẮC NGHIỆM TẠO THÀNH HỆ THỐNG!")
 
-    # Save to data.json and data.js
     with open(DATA_JSON_PATH, 'w', encoding='utf-8') as f:
         json.dump(final_data, f, ensure_ascii=False, indent=2)
 
     with open(DATA_JS_PATH, 'w', encoding='utf-8') as f:
         f.write("const KNOWLEDGE_DATA = " + json.dumps(final_data, ensure_ascii=False, indent=2) + ";")
 
-    # Generate Summary Markdown and TXT files
-    md_summary = "# TÀI LIỆU LÝ THUYẾT TỔNG HỢP ÔN THI TIN HỌC ĐẦU RA\n"
+    md_summary = "# TÀI LIỆU LÝ THUYẾT TỔNG HỢP ÔN THI TIN HỌC ĐẦU RA (DỮ LIỆU ĐÃ LỌC DATA_FILTER)\n"
     md_summary += f"*Ngày cập nhật: {datetime.datetime.now().strftime('%d/%m/%Y')} | Tổng số câu: {len(final_data)}*\n\n---\n\n"
     
     for cat_key, cat_title in cat_titles.items():

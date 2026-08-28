@@ -689,11 +689,6 @@ document.addEventListener('DOMContentLoaded', () => {
             shuffleArray(topicPool);
             state.quizQuestions = topicPool.slice(0, 15);
             state.quizTimeRemaining = 15 * 60;
-        } else if (type === 'short_answer') {
-            const shortPool = [...state.allData];
-            shuffleArray(shortPool);
-            state.quizQuestions = shortPool.slice(0, 15).map(q => ({ ...q, type: 'short_answer' }));
-            state.quizTimeRemaining = 15 * 60;
         } else {
             const examPool = [...state.allData];
             shuffleArray(examPool);
