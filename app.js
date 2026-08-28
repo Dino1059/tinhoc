@@ -931,13 +931,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
         expBox.classList.remove('hidden');
         if (isCorrect) {
-            statusEl.innerHTML = `<span style="color: var(--accent-color);"><i class="fa-solid fa-circle-check"></i> CHÍNH XÁC! HOÀN HẢO.</span>`;
+            statusEl.innerHTML = `<span style="color: var(--accent-color); font-weight: 700; font-size: 15px;"><i class="fa-solid fa-circle-check"></i> CHÍNH XÁC! HOÀN HẢO.</span>`;
         } else {
-            statusEl.innerHTML = `<span style="color: var(--danger-color);"><i class="fa-solid fa-circle-xmark"></i> CHƯA ĐÚNG. Đáp án đúng là: ${escapeHtml(item.answer)}</span>`;
+            statusEl.innerHTML = `<span style="color: var(--danger-color); font-weight: 700; font-size: 15px;"><i class="fa-solid fa-circle-xmark"></i> CHƯA ĐÚNG. Đáp án đúng là: ${escapeHtml(item.answer)}</span>`;
         }
 
-        textEl.innerHTML = `<strong>Giải thích bản chất:</strong> ${escapeHtml(item.explanation || "Ghi nhớ kiến thức cốt lõi.")}`;
-        hookEl.innerHTML = item.memory_hook || "";
+        const expText = item.explanation || "";
+        if (expText && !expText.includes("Bản chất kỹ thuật của")) {
+            textEl.style.display = 'block';
+            textEl.innerHTML = `<strong>Giải thích bản chất:</strong> ${escapeHtml(expText)}`;
+        } else {
+            textEl.style.display = 'none';
+        }
+
+        const hookText = item.memory_hook || "";
+        if (hookText && !hookText.includes("Bản chất kỹ thuật của")) {
+            hookEl.style.display = 'block';
+            hookEl.innerHTML = escapeHtml(hookText);
+        } else {
+            hookEl.style.display = 'none';
+        }
     }
 
     function prevQuizQuestion() {

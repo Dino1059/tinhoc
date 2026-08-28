@@ -20,7 +20,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Tổ hợp phím tắt Ctrl + N trong Photoshop dùng để làm gì?",
-    "answer": "A. Đóng tệp tin đang mở",
+    "answer": "C. Tạo tệp tin mới",
     "options": [
       "A. Đóng tệp tin đang mở",
       "B. Lưu tệp tin",
@@ -36,7 +36,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Dodge Tool dùng để làm gì?",
-    "answer": "A. Tạo vết xước",
+    "answer": "B. Tạo độ sáng",
     "options": [
       "A. Tạo vết xước",
       "B. Tạo độ sáng",
@@ -52,7 +52,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Mạng cảm biến không dây WSN là gì?",
-    "answer": "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
+    "answer": "C. Là một nhóm các thiết bị cảm biến nhỏ hoặc các nút thu nhập dữ liệu ở một vị trí nhất định",
     "options": [
       "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
       "B. Là chương trình Ứng dụng người nông dân đăng ký sử dụng trên điện thoại để biết giá nông sản",
@@ -68,7 +68,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Một trong những cách mà ICT có thể giúp ngăn ngừa và giảm tổn thất cho cây trồng",
-    "answer": "A. Các khoản đầu tư được lên kế hoạch tốt",
+    "answer": "C. Lên kế hoạch tưới nước",
     "options": [
       "A. Các khoản đầu tư được lên kế hoạch tốt",
       "B. Xử lý đất",
@@ -84,7 +84,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để định dạng tên font chữ cho đoạn văn bản ‘Arial’ ta dùng cú pháp",
-    "answer": "A. <font-family= 'Arial'>",
+    "answer": "D. <font= 'Arial'>",
     "options": [
       "A. <font-family= 'Arial'>",
       "B. <font-face= 'Arial'>",
@@ -100,7 +100,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Lượng cacbon hữu cơ có trong đất phụ thuộc vào",
-    "answer": "A. Lượng nước",
+    "answer": "D. Tất cả đáp án trên",
     "options": [
       "A. Lượng nước",
       "B. Loại đất",
@@ -132,7 +132,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER",
-    "answer": "A. JPEG",
+    "answer": "C. SHP",
     "options": [
       "A. JPEG",
       "B. PNG",
@@ -164,7 +164,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng Gradient overlay tạo hiệu ứng gì cho lớp ảnh?",
-    "answer": "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+    "answer": "D. Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp",
     "options": [
       "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
       "B. Tạo hiệu ứng phủ màu trơn/trắng cho phần ảnh của lớp",
@@ -180,7 +180,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để bật/tắt Tools Box ta chọn lệnh nào?",
-    "answer": "A. Layer \\ Tool box",
+    "answer": "D. View \\ Tool box",
     "options": [
       "A. Layer \\ Tool box",
       "B. File \\ Tool box",
@@ -196,7 +196,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách",
-    "answer": "A. Tăng nguồn nhân lực cho sản xuất nông nghiệp",
+    "answer": "C. Liên kết công nghệ cho năng suất nông nghiệp với Công nghệ thông tin và truyền thông (ICT)",
     "options": [
       "A. Tăng nguồn nhân lực cho sản xuất nông nghiệp",
       "B. Tăng diện tích đất cho sản xuất nông nghiệp",
@@ -212,7 +212,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Menu nào để thao tác làm việc với các lớp ảnh (layer)?",
-    "answer": "A. View",
+    "answer": "D. Layer",
     "options": [
       "A. View",
       "B. Window",
@@ -228,7 +228,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để xóa bỏ vùng ranh giới không cần thiết giữa các vùng liền kề có cùng tính chất, chúng ta sử dụng kỹ thuật phân tích nào?",
-    "answer": "A. Phép phân tích chia",
+    "answer": "B. Phép phân tích hòa tan (Dissolve)",
     "options": [
       "A. Phép phân tích chia",
       "B. Phép phân tích hòa tan (Dissolve)",
@@ -244,7 +244,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "URL bao gồm các thành phần được sắp xếp theo trật tự nào sau đây?",
-    "answer": "A. Tên miền, giao thức, đường dẫn",
+    "answer": "C. Giao thức, tên miền, đường dẫn",
     "options": [
       "A. Tên miền, giao thức, đường dẫn",
       "B. Giao thức, đường dẫn, tên miền",
@@ -260,7 +260,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ nào?",
-    "answer": "A. <bg-sound>",
+    "answer": "D. <bgsound>",
     "options": [
       "A. <bg-sound>",
       "B. <sound>",
@@ -276,7 +276,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT có thể ngăn ngừa và giảm tổn thất cho cây trồng thông qua",
-    "answer": "A. Các cảnh báo thảm họa hoặc các cảnh báo tức thời nhạy cảm về thời gian",
+    "answer": "C. Các khoản đầu tư được lên kế hoạch tốt và các cảnh báo thảm họa tức thời nhạy cảm về thời gian",
     "options": [
       "A. Các cảnh báo thảm họa hoặc các cảnh báo tức thời nhạy cảm về thời gian",
       "B. Các cảnh báo phòng chống dịch bệnh",
@@ -292,7 +292,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Khi tạo file ảnh mới, để thiết lập độ phân giải cho hình ảnh ta thiết lập tham số nào?",
-    "answer": "A. Width",
+    "answer": "D. Resolution",
     "options": [
       "A. Width",
       "B. Height",
@@ -308,7 +308,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Bộ công cụ Marquee Tool có thể tạo vùng chọn theo những hình dạng nào?",
-    "answer": "A. Hình chữ nhật",
+    "answer": "D. Tất cả đều đúng",
     "options": [
       "A. Hình chữ nhật",
       "B. Hình vuông",
@@ -340,7 +340,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng Stroke tạo hiệu ứng gì cho lớp ảnh (layer)?",
-    "answer": "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+    "answer": "C. Tạo hiệu ứng đường viền cho phần ảnh của lớp",
     "options": [
       "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
       "B. Tạo hiệu ứng phủ màu trơn/trắng cho phần ảnh của lớp",
@@ -356,7 +356,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh nào?",
-    "answer": "A. Tin nhắn văn bản / Video",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Tin nhắn văn bản / Video",
       "B. Internet / Mobile",
@@ -372,7 +372,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Các đường vĩ tuyến có đặc điểm gì?",
-    "answer": "A. Là các nửa đường tròn theo hướng Đông Tây",
+    "answer": "C. Là các đường tròn theo hướng Đông Tây",
     "options": [
       "A. Là các nửa đường tròn theo hướng Đông Tây",
       "B. Là các đường tròn theo hướng Bắc Nam",
@@ -404,7 +404,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Phần mềm nào dưới đây là trình duyệt Web?",
-    "answer": "A. Google Search",
+    "answer": "B. Google Chrome",
     "options": [
       "A. Google Search",
       "B. Google Chrome",
@@ -420,7 +420,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Để tạo ra bản đồ đầu ra chứa một phần bản đồ gốc chúng ta sử dụng kỹ thuật phân tích liền kề nào?",
-    "answer": "A. Kỹ thuật loại bỏ (Eliminate)",
+    "answer": "C. Kỹ thuật cắt (Clip)",
     "options": [
       "A. Kỹ thuật loại bỏ (Eliminate)",
       "B. Kỹ thuật hòa tan (Dissolve)",
@@ -436,7 +436,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nông nghiệp (hay canh tác) chính xác là gì?",
-    "answer": "A. Nuôi trồng theo đúng mật độ / khoảng cách yêu cầu",
+    "answer": "D. Gồm tất cả các phương án trên",
     "options": [
       "A. Nuôi trồng theo đúng mật độ / khoảng cách yêu cầu",
       "B. Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản lý lĩnh vực riêng biệt",
@@ -452,7 +452,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Đâu là ví dụ về ứng dụng của mô hình DEM?",
-    "answer": "A. Tạo các bản đồ gốc",
+    "answer": "D. Tất cả các ý trên",
     "options": [
       "A. Tạo các bản đồ gốc",
       "B. Tính toán thể tích khối",
@@ -468,7 +468,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
-    "answer": "A. color",
+    "answer": "B. bgcolor",
     "options": [
       "A. color",
       "B. bgcolor",
@@ -484,7 +484,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng Inner Shadow để tạo hiệu ứng gì cho lớp ảnh?",
-    "answer": "A. Tạo hiệu ứng đổ bóng bên ngoài phần ảnh của lớp",
+    "answer": "B. Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp",
     "options": [
       "A. Tạo hiệu ứng đổ bóng bên ngoài phần ảnh của lớp",
       "B. Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp",
@@ -500,7 +500,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML khi thiết kế bảng dữ liệu để tạo một ô của bảng ta dùng thẻ nào sau đây?",
-    "answer": "A. <tr>",
+    "answer": "B. <td>",
     "options": [
       "A. <tr>",
       "B. <td>",
@@ -532,7 +532,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Để phân tích số ca tử vong trong khu vực xảy ra dịch tả chúng ta sử dụng kỹ thuật phân tích chồng lớp nào?",
-    "answer": "A. Chồng lớp vùng trên vùng",
+    "answer": "D. Tất cả các đáp án trên",
     "options": [
       "A. Chồng lớp vùng trên vùng",
       "B. Chồng lớp điểm trong vùng",
@@ -548,7 +548,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Đâu là ví dụ về thu thập dữ liệu cho quá trình lập mô hình DEM?",
-    "answer": "A. Từ tập hợp các điểm độ cao",
+    "answer": "D. Tất cả các đáp án trên",
     "options": [
       "A. Từ tập hợp các điểm độ cao",
       "B. Từ ảnh vẽ tranh",
@@ -564,7 +564,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Số nhóm ứng dụng của GIS là bao nhiêu?",
-    "answer": "A. 5 nhóm",
+    "answer": "B. 4 nhóm",
     "options": [
       "A. 5 nhóm",
       "B. 4 nhóm",
@@ -580,7 +580,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công cụ Move Tool trong Photoshop có tác dụng gì?",
-    "answer": "A. Tạo viền vùng ảnh",
+    "answer": "B. Di chuyển ảnh (vùng chọn / layer)",
     "options": [
       "A. Tạo viền vùng ảnh",
       "B. Di chuyển ảnh (vùng chọn / layer)",
@@ -596,7 +596,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào?",
-    "answer": "A. Dạng ký tự",
+    "answer": "D. Dạng số nhị phân",
     "options": [
       "A. Dạng ký tự",
       "B. Dạng chữ",
@@ -612,7 +612,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các công cụ giúp người dùng nhận được các thông tin sau phân tích bao gồm",
-    "answer": "A. SMS, Radio, Knowledge management system, Wifi",
+    "answer": "B. Radio, Knowledge management system",
     "options": [
       "A. SMS, Radio, Knowledge management system, Wifi",
       "B. Radio, Knowledge management system",
@@ -628,7 +628,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Phân tích dữ liệu GIS là gì?",
-    "answer": "A. Là quá trình thu thập dữ liệu để phục vụ cho việc đưa ra thông tin hữu ích",
+    "answer": "C. Là quá trình kiểm tra, làm sạch, chuyển đổi và mô hình hóa dữ liệu GIS",
     "options": [
       "A. Là quá trình thu thập dữ liệu để phục vụ cho việc đưa ra thông tin hữu ích",
       "B. Là quá trình lưu trữ dữ liệu nhằm phục vụ cho quá trình triển khai hoạt động GIS",
@@ -644,7 +644,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Có bao nhiêu bài toán phân tích chồng lớp trong GIS?",
-    "answer": "A. 3",
+    "answer": "C. 4",
     "options": [
       "A. 3",
       "B. 5",
@@ -660,7 +660,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Thiết bị nào hỗ trợ cho việc nhập dữ liệu GIS?",
-    "answer": "A. Keyboard",
+    "answer": "D. Tất cả các đáp án trên",
     "options": [
       "A. Keyboard",
       "B. Scanner",
@@ -676,7 +676,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Dự án Dải tần số thấp được thí điểm ở đâu?",
-    "answer": "A. Hà Lan",
+    "answer": "C. Hoa Kỳ",
     "options": [
       "A. Hà Lan",
       "B. Nhật Bản",
@@ -692,7 +692,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mạng lưới các thủ đô của các quốc gia trên thế giới biểu diễn như thế nào trong GIS?",
-    "answer": "A. Dạng vùng",
+    "answer": "B. Dạng điểm",
     "options": [
       "A. Dạng vùng",
       "B. Dạng điểm",
@@ -708,7 +708,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để định dạng chữ in nghiêng cho văn bản ta dùng thuộc tính nào?",
-    "answer": "A. font-size",
+    "answer": "D. font-style",
     "options": [
       "A. font-size",
       "B. font-italic",
@@ -724,7 +724,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "SQL là gì?",
-    "answer": "A. Ngôn ngữ truy vấn không gian",
+    "answer": "B. Ngôn ngữ truy vấn có cấu trúc (Structured Query Language)",
     "options": [
       "A. Ngôn ngữ truy vấn không gian",
       "B. Ngôn ngữ truy vấn có cấu trúc (Structured Query Language)",
@@ -740,7 +740,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Bản đồ mô tả các loại hình sử dụng đất của Việt Nam được biểu diễn dưới dạng nào trong GIS?",
-    "answer": "A. Dạng đường",
+    "answer": "C. Dạng vùng",
     "options": [
       "A. Dạng đường",
       "B. Dạng điểm",
@@ -756,7 +756,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML phát biểu nào sau đây là sai?",
-    "answer": "A. Có một số trường hợp thẻ HTML chỉ có thẻ mở không cần thẻ đóng",
+    "answer": "D. Thẻ HTML bắt buộc phải có một cặp thẻ gồm thẻ mở và thẻ đóng",
     "options": [
       "A. Có một số trường hợp thẻ HTML chỉ có thẻ mở không cần thẻ đóng",
       "B. HTML cho phép các thẻ được lồng nhau nhiều cấp độ",
@@ -772,7 +772,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Đâu là cách viết đúng của một địa chỉ URL?",
-    "answer": "A. https.vnua.edu.vn",
+    "answer": "B. https://vnua.edu.vn",
     "options": [
       "A. https.vnua.edu.vn",
       "B. https://vnua.edu.vn",
@@ -804,7 +804,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Nhóm công cụ vùng chọn Marquee Tool gồm có các công cụ vùng chọn nào?",
-    "answer": "A. Tất cả đều sai",
+    "answer": "D. Rectangular Marquee Tool, Elliptical Marquee Tool",
     "options": [
       "A. Tất cả đều sai",
       "B. Lasso Tool, Polygonal Lasso Tool",
@@ -820,7 +820,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chỉ ra đâu không phải là một lý do để ứng dụng công nghệ thông tin trong nông nghiệp?",
-    "answer": "A. Các công cụ thích ứng và giá cả phải chăng",
+    "answer": "C. Tập trung hóa thông tin",
     "options": [
       "A. Các công cụ thích ứng và giá cả phải chăng",
       "B. Kết nối chi phí thấp và phổ biến",
@@ -836,7 +836,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "WSN là viết tắt của cụm từ nào?",
-    "answer": "A. Wireless Sensor Network",
+    "answer": "D. Wireless Sensor Networks",
     "options": [
       "A. Wireless Sensor Network",
       "B. Wireless Sensors Network",
@@ -852,7 +852,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Quản lý thủy lợi là một tính năng của hệ thống nào?",
-    "answer": "A. ARTEMIS",
+    "answer": "B. GIS",
     "options": [
       "A. ARTEMIS",
       "B. GIS",
@@ -868,7 +868,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để thiết lập màu sắc của cả 4 đường biên cho một thành phần trong một khai báo ta dùng thuộc tính nào?",
-    "answer": "A. color",
+    "answer": "C. border-color",
     "options": [
       "A. color",
       "B. style-color",
@@ -900,7 +900,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Mã màu RGB(0,0,0) là mã màu của màu gì?",
-    "answer": "A. Green",
+    "answer": "D. Black",
     "options": [
       "A. Green",
       "B. Blue",
@@ -916,7 +916,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "WSN là gì?",
-    "answer": "A. WSN là trạm cơ sở hoạt động như một cánh cửa vào internet cung cấp cho nhà khai thác quyền truy cập từ xa",
+    "answer": "D. WSN là một nhóm các thiết bị cảm biến nhỏ gửi dữ liệu thô đến trạm cơ sở để máy tính trung tâm phân tích",
     "options": [
       "A. WSN là trạm cơ sở hoạt động như một cánh cửa vào internet cung cấp cho nhà khai thác quyền truy cập từ xa",
       "B. WSN là cảm biến nhỏ hoặc các nút thu nhập dữ liệu ở một vị trí nhất định",
@@ -932,7 +932,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Để ẩn hoặc hiện thanh công cụ trong Photoshop ta làm cách nào?",
-    "answer": "A. File / Tool box",
+    "answer": "C. Window / Tool box",
     "options": [
       "A. File / Tool box",
       "B. Layer / Tool box",
@@ -964,7 +964,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thao tác vào View / Show / Grid để hiển thị cái gì?",
-    "answer": "A. Hiện thanh công cụ",
+    "answer": "D. Hiện lưới (Grid)",
     "options": [
       "A. Hiện thanh công cụ",
       "B. Hiện thanh thước",
@@ -980,7 +980,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng thông qua kênh nào?",
-    "answer": "A. SMS",
+    "answer": "B. Internet, bảng tin trực tuyến, email, SMS",
     "options": [
       "A. SMS",
       "B. Internet, bảng tin trực tuyến, email, SMS",
@@ -996,7 +996,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Mặt nào được coi là mặt xấp xỉ tốt nhất dạng hình học thực của Trái Đất?",
-    "answer": "A. Mặt Geoid",
+    "answer": "B. Mặt Ellipsoid",
     "options": [
       "A. Mặt Geoid",
       "B. Mặt Ellipsoid",
@@ -1028,7 +1028,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
-    "answer": "A. position",
+    "answer": "D. display",
     "options": [
       "A. position",
       "B. block",
@@ -1044,7 +1044,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Mạng lưới các con sông ở Việt Nam được biểu diễn như thế nào trong GIS?",
-    "answer": "A. Dạng vùng",
+    "answer": "B. Dạng đường",
     "options": [
       "A. Dạng vùng",
       "B. Dạng đường",
@@ -1076,7 +1076,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công nghệ Thông tin và Truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào?",
-    "answer": "A. Thiết bị, công cụ và ứng dụng",
+    "answer": "C. Thiết bị, công cụ, ứng dụng và con người",
     "options": [
       "A. Thiết bị, công cụ và ứng dụng",
       "B. Thiết bị",
@@ -1092,7 +1092,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Menu nào để thao tác lưu tập tin trong Photoshop?",
-    "answer": "A. Window",
+    "answer": "D. File",
     "options": [
       "A. Window",
       "B. View",
@@ -1124,7 +1124,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong CSS để thiết lập chiều rộng cho một phần tử ta dùng thuộc tính nào?",
-    "answer": "A. padding",
+    "answer": "B. width",
     "options": [
       "A. padding",
       "B. width",
@@ -1140,7 +1140,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Địa chỉ https://vnua.edu.vn được gọi là gì?",
-    "answer": "A. Tên miền",
+    "answer": "B. Địa chỉ URL",
     "options": [
       "A. Tên miền",
       "B. Địa chỉ URL",
@@ -1172,7 +1172,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chế độ hiển thị màn hình Full Screen là chế độ hiển thị như thế nào?",
-    "answer": "A. Chế độ hiển thị toàn màn hình có kèm theo hiển thị Menu",
+    "answer": "C. Chế độ hiển thị toàn màn hình",
     "options": [
       "A. Chế độ hiển thị toàn màn hình có kèm theo hiển thị Menu",
       "B. Chế độ hiển thị thông thường",
@@ -1188,7 +1188,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Khi truy vấn dữ liệu từ thuộc tính trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian tương ứng. Phát biểu này Đúng hay Sai?",
-    "answer": "A. Đúng",
+    "answer": "B. Sai",
     "options": [
       "A. Đúng",
       "B. Sai"
@@ -1202,7 +1202,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong nông nghiệp / công nghiệp?",
-    "answer": "A. Cảm biến từ xa",
+    "answer": "C. Chuyển phát thư",
     "options": [
       "A. Cảm biến từ xa",
       "B. Dự báo thời tiết",
@@ -1218,7 +1218,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
-    "answer": "A. bordercolor",
+    "answer": "D. Tất cả đều sai",
     "options": [
       "A. bordercolor",
       "B. color",
@@ -1234,7 +1234,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công cụ Brightness and Contrast dùng để làm gì?",
-    "answer": "A. Tạo độ sáng theo kênh màu",
+    "answer": "B. Đo độ sáng và độ tương phản",
     "options": [
       "A. Tạo độ sáng theo kênh màu",
       "B. Đo độ sáng và độ tương phản",
@@ -1250,7 +1250,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Những thực trạng nào ảnh hưởng đến lĩnh vực nông nghiệp?",
-    "answer": "A. Giá lương thực tăng",
+    "answer": "D. Biến đổi khí hậu",
     "options": [
       "A. Giá lương thực tăng",
       "B. Dân số tăng",
@@ -1282,7 +1282,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Theo World bank (2008), có bao nhiêu phần trăm dân số làm nông nghiệp tại các nước có thu nhập bình quân 400-1800 USD/năm?",
-    "answer": "A. 0.3",
+    "answer": "C. 0.5",
     "options": [
       "A. 0.3",
       "B. 0.4",
@@ -1298,7 +1298,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng của ICT cho nông nghiệp",
-    "answer": "A. Dự báo thời tiết",
+    "answer": "D. Chuyển phát thư",
     "options": [
       "A. Dự báo thời tiết",
       "B. Hệ thống định vị toàn cầu",
@@ -1314,7 +1314,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công nghệ thông tin và truyền thông (ICT) có thể có vai trò gì trong việc giải quyết những thách thức của nông nghiệp",
-    "answer": "A. ICT không liên quan đến nông nghiệp",
+    "answer": "D. ICT là 1 trong những giải pháp hiệu quả cho những thách thức dài hạn và ngắn hạn",
     "options": [
       "A. ICT không liên quan đến nông nghiệp",
       "B. ICT có ảnh hưởng nhưng không đáng kể đến nông nghiệp",
@@ -1346,7 +1346,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Ứng dụng nào của CNTT và truyền thông giúp những người sản xuất nhỏ tăng cơ hội có kiến thức, kỹ năng từ nghiên cứu nông nghiệp?",
-    "answer": "A. Hệ thống truyền thanh",
+    "answer": "C. Hệ thống elearning",
     "options": [
       "A. Hệ thống truyền thanh",
       "B. Hệ thống truyền hình",
@@ -1362,7 +1362,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Thách thức đối với vấn đề an ninh lương thực là:",
-    "answer": "A. Thiếu lương thực và thiếu dinh dưỡng",
+    "answer": "D. Tát cả các ý trên",
     "options": [
       "A. Thiếu lương thực và thiếu dinh dưỡng",
       "B. Giá cả tăng",
@@ -1378,7 +1378,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nhiệm vụ của các quốc gia để khuyến khích CNTT ứng dụng trong nông nghiệp là gì?",
-    "answer": "A. Hỗ trợ nông dân nghèo các tài sản và dịch vụ ICT",
+    "answer": "B. Khai thác ICT một cách hiệu quả",
     "options": [
       "A. Hỗ trợ nông dân nghèo các tài sản và dịch vụ ICT",
       "B. Khai thác ICT một cách hiệu quả",
@@ -1394,7 +1394,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là:",
-    "answer": "A. Cải tiến công tác chọn giống, sử dụng giống ngắn ngày thay cho những giống dài ngày",
+    "answer": "B. Quản lý thủy lợi, công nghệ sinh học, quản lý sâu bệnh và đánh giá đất, cải thiện chất dinh dưỡng và quản lý đất đai, cải thiện thị trường và",
     "options": [
       "A. Cải tiến công tác chọn giống, sử dụng giống ngắn ngày thay cho những giống dài ngày",
       "B. Quản lý thủy lợi, công nghệ sinh học, quản lý sâu bệnh và đánh giá đất, cải thiện chất dinh dưỡng và quản lý đất đai, cải thiện thị trường và",
@@ -1410,7 +1410,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Ở cấp quốc gia hoặc khu vực các mô hình được tạo ra từ bản đồ đất kỹ thuật số có thể được sử dụng để:",
-    "answer": "A. Cải thiện việc lựa chọn cây trồng và giống",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Cải thiện việc lựa chọn cây trồng và giống",
       "B. Sử dụng trong các hệ thống cảnh báo sớm, cho phép các nhà hoạch định chính sách có thêm thời gian để phản ứng trước những thiếu hụt ở thị trường trong",
@@ -1426,7 +1426,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của nông nghiệp",
-    "answer": "A. Nông nghiệp là 1 lĩnh vực quan trọng cho sự tăng trưởng bền vững của các nước đang phát triển, đặc biệt là các nước nông nghiệp như ở các nước cận Sahara và Châu Phi",
+    "answer": "D. Tất cả các ý trên",
     "options": [
       "A. Nông nghiệp là 1 lĩnh vực quan trọng cho sự tăng trưởng bền vững của các nước đang phát triển, đặc biệt là các nước nông nghiệp như ở các nước cận Sahara và Châu Phi",
       "B. Nông nghiệp là một lĩnh vực cung cấp cho việc làm cho phần lớn lao động ở nông thôn",
@@ -1458,7 +1458,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ý nghĩa của việc quản lý dinh dưỡng tối ưu là:",
-    "answer": "A. Tăng năng suất, cải thiện sức khỏe đất",
+    "answer": "D. Cả 2 đáp án A,B đều đúng",
     "options": [
       "A. Tăng năng suất, cải thiện sức khỏe đất",
       "B. Làm giảm chi phí đầu tư vào phân bón",
@@ -1522,7 +1522,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Canh tác chính xác cung cấp những thông tin gì giúp người nông dân đưa ra quyết định quản lý và sản xuất phù hợp",
-    "answer": "A. Thông tin về đất bao gồm: độ sâu, loại đất, quản lý dư lượng và chất hữu cơ",
+    "answer": "C. Cả A và B đều đúng",
     "options": [
       "A. Thông tin về đất bao gồm: độ sâu, loại đất, quản lý dư lượng và chất hữu cơ",
       "B. Thông tin về hạt giống và ngày thu hoạch: ngày trồng và luân canh, mật độ và độ sâu trồng, ngày thu",
@@ -1538,7 +1538,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Canh tác chính xác có thể được thực hiện",
-    "answer": "A. Mạng cảm biến không dây ( WSN)",
+    "answer": "C. Cả 2 đáp án trên đều đúng",
     "options": [
       "A. Mạng cảm biến không dây ( WSN)",
       "B. Công nghệ vệ tinh",
@@ -1554,7 +1554,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Việc thiết kế và thực hiện WSN đòi hỏi những tính năng quan trọng nào?",
-    "answer": "A. Các nút sẽ hoạt động liên tục không cần bảo dưỡng ít nhất 1 mùa vụ (hoặc 1- 6 tháng)",
+    "answer": "D. Tất cả các đáp án trên đều đúng",
     "options": [
       "A. Các nút sẽ hoạt động liên tục không cần bảo dưỡng ít nhất 1 mùa vụ (hoặc 1- 6 tháng)",
       "B. Chịu được điều kiện môi trường khắc nghiệt như gió mùa và cái nóng tột độ",
@@ -1570,7 +1570,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Mạng cảm biến không dây (WSN) có thể được ứng dụng vào đâu?",
-    "answer": "A. Kiểm tra chất lượng nước và canh tác chính xác",
+    "answer": "D. Tất cả các phương án trên đều đúng",
     "options": [
       "A. Kiểm tra chất lượng nước và canh tác chính xác",
       "B. Quản lý thiên tai và đánh giá môi trường",
@@ -1586,7 +1586,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Công nghệ vệ tinh sử dụng những công nghệ nào sau đây:",
-    "answer": "A. GPS",
+    "answer": "B. GPS, GIS",
     "options": [
       "A. GPS",
       "B. GPS, GIS",
@@ -1634,7 +1634,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Công cụ được sử dụng để trong quản lýcô thủy lợi là: SMS a) b) c) d) Geographical information systems ( GIS) Global positioning system (GPS) WIFI và SMS Tất cả phương áo trên",
-    "answer": "A. Máy ảnh GPS",
+    "answer": "D.",
     "options": [
       "A. Máy ảnh GPS",
       "B. LiDAR",
@@ -1650,7 +1650,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Các công nghệ khai thác dữ liệu, các hệ thống hỗ trợ quyết định và phần mềm mô hình hóa giúp cho chính phủ hoặc các đối tác phát triển",
-    "answer": "A. Biết nông dân đang sử dụng các công nghệ tăng cường năng suất nào",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Biết nông dân đang sử dụng các công nghệ tăng cường năng suất nào",
       "B. Có khả năng hiểu các tác động của những công nghệ tăng cường năng suất mà nông dân",
@@ -1666,7 +1666,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Công cụ phân tích dữ liệu là:",
-    "answer": "A. Laster scanning or light detetion and ranging ( LiDAR)",
+    "answer": "C. Geographical information systems ( GIS)",
     "options": [
       "A. Laster scanning or light detetion and ranging ( LiDAR)",
       "B. Mô hình không gian ( spatial modeling) và khai phá dữ liệu ( data",
@@ -1682,7 +1682,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT có thể giúp ngăn ngừa thiệt hại do dịch và sâu bệnh do: Tất cả các công cụ trên",
-    "answer": "A. dụng trong BVTV ICT giúp nông dân giảm hoặc sử dụng hiệu quả hơn tổng lượng thuốc trừ sâu được sử",
+    "answer": "C. bảo vệ cây trồng, động vật và sinh kế của họ tốt hơn ICT giúp các nhà sản xuất có thể xác định, theo dõi và bảo vệ cây trồng, động vật và",
     "options": [
       "A. dụng trong BVTV ICT giúp nông dân giảm hoặc sử dụng hiệu quả hơn tổng lượng thuốc trừ sâu được sử",
       "B. cho động vật bị bệnh hoặc xác định sự bùng phát ICT giúp những người chăn gia súc và ngư dân dành tài nguyên và thời gian để điều trị",
@@ -1698,7 +1698,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT có thể được sử dụng trong thành phấn nào có dưới đây liên quan đến kiến thức nông nghiệp và hệ thống thông tin? Tất cả các phương án trên",
-    "answer": "A. Hệ thống nghiên cứu và chia sẻ kiến thức",
+    "answer": "D. Trong cả 3 thành phần trên",
     "options": [
       "A. Hệ thống nghiên cứu và chia sẻ kiến thức",
       "B. Dịch vụ tư vấn",
@@ -1730,7 +1730,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Nghiên cứu nông nghiệp là 1 hoạt động quan trọng để:",
-    "answer": "A. Cải thiện năng suất và khả năng duy trì của ngành nông nghiệp",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Cải thiện năng suất và khả năng duy trì của ngành nông nghiệp",
       "B. Thúc đẩy sự phát triển của hoạt động khoa học công nghệ",
@@ -1746,7 +1746,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của ICT với nghiên cứu nông nghiệp?",
-    "answer": "A. ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với các bên liên quan và hiểu nhu cầu",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với các bên liên quan và hiểu nhu cầu",
       "B. Thu thập và phân tích dữ liệu nghiên cứu",
@@ -1762,7 +1762,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ứng dụng giúp thu thập dữ liệu khảo sát nông thôn là: Phương án A, B",
-    "answer": "A. Hệ quản lý tri thức (Knowledge managenment system)",
+    "answer": "B. iFormBuilder",
     "options": [
       "A. Hệ quản lý tri thức (Knowledge managenment system)",
       "B. iFormBuilder",
@@ -1794,7 +1794,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Một số ứng dụng ICT hiện đại nhất trong phân tích dữ liệu là: Google Driver",
-    "answer": "A. Hệ thống quản lý nội dung và nhắn tin tức thời",
+    "answer": "C. Mô hình hóa, mô phỏng, trực quan hóa và điện toán",
     "options": [
       "A. Hệ thống quản lý nội dung và nhắn tin tức thời",
       "B. Wiki",
@@ -1826,7 +1826,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu Blog",
-    "answer": "A. Giai đoạn lập kế hoạch nghiên cứu",
+    "answer": "D. Trong suốt quá trình nghiên cứu",
     "options": [
       "A. Giai đoạn lập kế hoạch nghiên cứu",
       "B. Giai đoạn thực hiện nghiên cứu",
@@ -1842,7 +1842,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: Ngoài việc thu thập dữ liệu chính, các nhà nghiên cứu thường dựa vào….để hoàn thành các phân tích của họ",
-    "answer": "A. Các công cụ thu thập dữ liệu",
+    "answer": "C. Dữ liệu thứ cấp",
     "options": [
       "A. Các công cụ thu thập dữ liệu",
       "B. Các công cụ phân tích dữ liệu",
@@ -1858,7 +1858,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với",
-    "answer": "A. Quản trị viên nghiên cứu và nhà hoạch định chính sách",
+    "answer": "D. Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định",
     "options": [
       "A. Quản trị viên nghiên cứu và nhà hoạch định chính sách",
       "B. Nhóm sản xuất và chuyên gia kỹ thuật",
@@ -1874,7 +1874,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Điền vào chỗ trống: Công nghệ….khiến việc lưu trữ và chia sẻ dữ liệu và thông tin trở nên ít tốn kém hơn",
-    "answer": "A. Thu thập thông tin",
+    "answer": "D. Lưu trữ đám mây",
     "options": [
       "A. Thu thập thông tin",
       "B. Xử lý dữ liệu",
@@ -1906,7 +1906,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chức năng của các công nghệ và thiết bị ICT trong dịch vụ tư vấn nông thôn là:",
-    "answer": "A. Phân phối hoặc cung cấp quyền truy cập thông tin: xác định nhu cầu thông tin thích hợp với người dùng nông thôn: định dạng dễ hiểu,",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Phân phối hoặc cung cấp quyền truy cập thông tin: xác định nhu cầu thông tin thích hợp với người dùng nông thôn: định dạng dễ hiểu,",
       "B. Tổ chức cơ sở tri thức cho các dịch vụ tư vấn và khuyến nông về công nghệ, tài liệu vốn đang phân tán, nhiều định dạng",
@@ -1922,7 +1922,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Vai trò của các ICT với các dịch vụ tư vấn và khuyến nông gồm:",
-    "answer": "A. Thông báo cho đại lý khuyến nông và nhà cung cấp dịch",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Thông báo cho đại lý khuyến nông và nhà cung cấp dịch",
       "B. Sử dụng radio và video để tiếp cận nông dân",
@@ -1938,7 +1938,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Chọn phát biểu đúng :",
-    "answer": "A. ICT giúp chia sẻ và khai thác kiến thức địa phương",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. ICT giúp chia sẻ và khai thác kiến thức địa phương",
       "B. ICT giúp huy động và xây dựng tài liệu kiến thức bản địa",
@@ -1954,7 +1954,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT đang tích hợp các dịch vụ tư vấn nông thông qua các kênh:",
-    "answer": "A. Radio. TV, video, bản in, thư viện",
+    "answer": "D. Tất cả các phương án trên",
     "options": [
       "A. Radio. TV, video, bản in, thư viện",
       "B. In nhắn văn bản/ video",
@@ -2002,7 +2002,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "VERCON là gì?",
-    "answer": "A. Mạng truyền thông nghiên cứu và khuyến nông ảo",
+    "answer": "C. Là công cụ phân tích dữ liệu được sử dụng trong nghiên cứu nông",
     "options": [
       "A. Mạng truyền thông nghiên cứu và khuyến nông ảo",
       "B. Là 1 hệ thống e- learning",
@@ -2034,7 +2034,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ưu điểm của học tập điện tử (e-learning) là:",
-    "answer": "A. Nội dung có thể được cập nhật nhanh chóng và đáp ứng như càu thay đổi nhanh chóng",
+    "answer": "D. Tất cả phương án trên đều đúng",
     "options": [
       "A. Nội dung có thể được cập nhật nhanh chóng và đáp ứng như càu thay đổi nhanh chóng",
       "B. Cung cấp các phương pháp mới, tập trung vào người học",
@@ -2050,7 +2050,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "L3F là gì?",
-    "answer": "A. Một hệ thống tư vấn khuyến nông ảo",
+    "answer": "B. Một ứng dụng học tập từ xa mở, được xây dựng bởi Commonwealth of Learning",
     "options": [
       "A. Một hệ thống tư vấn khuyến nông ảo",
       "B. Một ứng dụng học tập từ xa mở, được xây dựng bởi Commonwealth of Learning",
@@ -2066,7 +2066,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Công Cụ dodge took dùng để làm gì?",
-    "answer": "A. A Tạo vết xước",
+    "answer": "B. B tạo độ sáng",
     "options": [
       "A. A Tạo vết xước",
       "B. B tạo độ sáng",
@@ -2082,7 +2082,7 @@
     "category": "gis",
     "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
     "question": "Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER JPEG",
-    "answer": "A. PNG",
+    "answer": "B. SHP",
     "options": [
       "A. PNG",
       "B. SHP",
@@ -2097,7 +2097,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "để bật/tắt tools box ta chọn lệnh?",
-    "answer": "A. tayer\\tool box",
+    "answer": "C. window\\tool box ( đúng)",
     "options": [
       "A. tayer\\tool box",
       "B. file\\tool box",
@@ -2129,7 +2129,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Mạng cầu bến không dây WSN là gì?",
-    "answer": "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
+    "answer": "C. Là một nhóm các thiết bị cảm biến nhỏ hoặc các nút",
     "options": [
       "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
       "B. Là chương trình Ứng dụng người nông dân đăng ký sử dụng trên điện thoại để biết giá của nông sản hằng ngày",
@@ -2161,7 +2161,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Để xóa bỏ vùng ranh giới không cần thiết giữa các vùng liên kề có cùng tính chất, chúng ta sử dụng kĩ thuật phân tích nào? ( A hoặc C- Các em cùng tìm hiểu rồi báo lại anh đáp án nha)",
-    "answer": "A. phép phân tích chia",
+    "answer": "B. phép phân tích hoà tan",
     "options": [
       "A. phép phân tích chia",
       "B. phép phân tích hoà tan",
@@ -2177,7 +2177,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh?",
-    "answer": "A. A Tin nhắn văn bản/ video",
+    "answer": "D. D tất cả các phương án trên",
     "options": [
       "A. A Tin nhắn văn bản/ video",
       "B. B Internet/ mobile",
@@ -2193,7 +2193,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ?",
-    "answer": "A. A <bg-sound>",
+    "answer": "D. D <bgsound>",
     "options": [
       "A. A <bg-sound>",
       "B. B <sound>",
@@ -2209,7 +2209,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "bộ công cụ marquee tool có thể tạo vùng chọn theo:",
-    "answer": "A. A hình chữ nhật",
+    "answer": "D. D tất cả đều đúng",
     "options": [
       "A. A hình chữ nhật",
       "B. B hình vuông",
@@ -2257,7 +2257,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng stroke tạo hiệu ứng gì cho lớp ảnh ?",
-    "answer": "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+    "answer": "C. Tạo hiệu đường viền cho phần ảnh của lớp",
     "options": [
       "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
       "B. Tạo hiệu ứng phủ màu trơn/trăng cho phần ảnh của lớp",
@@ -2273,7 +2273,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "chúc năng Inner shadow để tạo hiệu ứng gì cho lớp ảnh",
-    "answer": "A. tạo hiệu ứng đổ bóng bên phía ngoài phần ảnh của lớp",
+    "answer": "B. Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp",
     "options": [
       "A. tạo hiệu ứng đổ bóng bên phía ngoài phần ảnh của lớp",
       "B. Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp",
@@ -2289,7 +2289,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "nông nghiệp (haycanh tác) chính xác là gì",
-    "answer": "A. nuôi trồng theo đúng mật độ/ khoảng cách yêu cầu",
+    "answer": "D. Gồm tất cả các phương án trên",
     "options": [
       "A. nuôi trồng theo đúng mật độ/ khoảng cách yêu cầu",
       "B. Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản lý lĩnh vực riêng biệt về khu vực",
@@ -2305,7 +2305,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "là mã màu của màu gì?",
-    "answer": "A. Green",
+    "answer": "B. Blue",
     "options": [
       "A. Green",
       "B. Blue",
@@ -2353,7 +2353,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "HTLM có mấy kiểu danh sách liệt kê",
-    "answer": "A. 2",
+    "answer": "B. 3",
     "options": [
       "A. 2",
       "B. 3",
@@ -2369,7 +2369,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "trong HTML Để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bản ta dùng thuộc tính",
-    "answer": "A. color",
+    "answer": "B. bgcolor",
     "options": [
       "A. color",
       "B. bgcolor",
@@ -2398,7 +2398,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Menu nào để thao tác lưu tập tin",
-    "answer": "A. Window",
+    "answer": "D. File",
     "options": [
       "A. Window",
       "B. view",
@@ -2467,7 +2467,7 @@
     "category": "photoshop",
     "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
     "question": "Chức năng nào tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp**",
-    "answer": "A. Inner shadow",
+    "answer": "C. Outer glow",
     "options": [
       "A. Inner shadow",
       "B. Satin",
@@ -2515,7 +2515,7 @@
     "category": "ict_agri",
     "category_title": "🌾 ICT trong Nông nghiệp",
     "question": "Chọn đán đúng nhất. Các vấn đề của ICT ở vùng nông thôn ?**",
-    "answer": "A. các thiết bị",
+    "answer": "B. cơ sở hạ tầng",
     "options": [
       "A. các thiết bị",
       "B. cơ sở hạ tầng",
@@ -2531,7 +2531,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "ứng dụng được sử dụng để phân tích dữ liệu**",
-    "answer": "A. Google",
+    "answer": "D. Genstat** **",
     "options": [
       "A. Google",
       "B. Wiki",
@@ -2547,7 +2547,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Trong khi thiết kế form, tạo 1 nút submit hiện thị trên trang web** **có chữ “Tìm kiếm” ta dùng cú pháp nào sau đây**",
-    "answer": "A. <input type = ‘submit’ string= ‘tìm kiếm’>",
+    "answer": "B. <input type = ‘submit’ value = ‘tìm kiếm’>",
     "options": [
       "A. <input type = ‘submit’ string= ‘tìm kiếm’>",
       "B. <input type = ‘submit’ value = ‘tìm kiếm’>",
@@ -2563,7 +2563,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Ngôn ngữ siêu văn bản được viết tắt là**",
-    "answer": "A. URL **",
+    "answer": "B. HTML**",
     "options": [
       "A. URL **",
       "B. HTML**",
@@ -2595,7 +2595,7 @@
     "category": "web",
     "category_title": "🌐 Thiết kế Web & HTML/CSS",
     "question": "Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là 1** **ví dụ của phân tích không giang**",
-    "answer": "A. sai",
+    "answer": "B. Đúng** *",
     "options": [
       "A. sai",
       "B. Đúng** *",
