@@ -151,7 +151,7 @@
 ---
 
 ### Câu 31: Thiết bị nào được sử dụng để xuất dữ liệu GIS?
-- **Đáp án**: `Máy in / Plotter`
+- **Đáp án**: `Máy scanner / Plotter`
 
 ---
 
@@ -196,7 +196,7 @@
 ---
 
 ### Câu 40: Mặc định số điểm mẫu được sử dụng trong phương pháp IDW để tính trọng số là bao nhiêu?
-- **Đáp án**: `12 điểm`
+- **Đáp án**: `2 điểm`
 
 ---
 
