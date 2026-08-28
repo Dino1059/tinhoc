@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- INITIALIZATION ---
     initTheme();
     initTabs();
+    initOnboardingModal();
     initTheoryTab();
     initTheoryOnlineModal();
     initSingleMindmapZoom();
@@ -80,6 +81,40 @@ document.addEventListener('DOMContentLoaded', () => {
             const isDark = document.body.classList.contains('dark-mode');
             localStorage.setItem('app_theme', isDark ? 'dark' : 'light');
             themeBtn.innerHTML = isDark ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+        });
+    }
+
+    function initOnboardingModal() {
+        const modal = document.getElementById('onboarding-modal');
+        const openBtn = document.getElementById('open-onboarding-btn');
+        const closeBtn = document.getElementById('close-onboarding-btn');
+        const startBtn = document.getElementById('start-learning-btn');
+        const dontShowCb = document.getElementById('dont-show-onboarding');
+
+        if (!modal) return;
+
+        // Auto show on first visit if preference not set to hide
+        const hidePref = localStorage.getItem('hide_onboarding_guide');
+        if (!hidePref) {
+            setTimeout(() => modal.classList.add('active'), 500);
+        }
+
+        if (openBtn) {
+            openBtn.addEventListener('click', () => modal.classList.add('active'));
+        }
+
+        const closeModal = () => {
+            if (dontShowCb && dontShowCb.checked) {
+                localStorage.setItem('hide_onboarding_guide', 'true');
+            }
+            modal.classList.remove('active');
+        };
+
+        if (closeBtn) closeBtn.addEventListener('click', closeModal);
+        if (startBtn) startBtn.addEventListener('click', closeModal);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
         });
     }
 
@@ -629,6 +664,15 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
     // 6. TAB 4: THI TRẮC NGHIỆM (QUIZ ENGINE)
     // ==========================================
+    function getSelectedQuizSourceData() {
+        const sourceSelect = document.getElementById('quiz-source-select');
+        const sourceVal = sourceSelect ? sourceSelect.value : 'core';
+        if (sourceVal === 'core' && typeof CORE_183_DATA !== 'undefined') {
+            return CORE_183_DATA;
+        }
+        return state.allData;
+    }
+
     function initQuizTab() {
         document.querySelectorAll('.start-quiz-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
@@ -637,11 +681,47 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
+        document.querySelectorAll('.start-exam60-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const examId = parseInt(e.currentTarget.getAttribute('data-examid'));
+                startExam60(examId);
+            });
+        });
+
         document.getElementById('quit-quiz-btn').addEventListener('click', quitQuiz);
         document.getElementById('quiz-prev-btn').addEventListener('click', prevQuizQuestion);
         document.getElementById('quiz-next-btn').addEventListener('click', nextQuizQuestion);
         document.getElementById('restart-quiz-btn').addEventListener('click', () => switchQuizScreen('setup'));
         document.getElementById('review-wrong-quiz-btn').addEventListener('click', () => switchTab('tab-wrong'));
+    }
+
+    function startExam60(examId) {
+        state.quizMode = `exam60_${examId}`;
+        state.quizUserAnswers = {};
+        state.quizCurrentIndex = 0;
+
+        if (typeof EXAMS_60_DATA !== 'undefined' && EXAMS_60_DATA[examId - 1]) {
+            const examObj = EXAMS_60_DATA[examId - 1];
+            state.quizQuestions = [...examObj.questions];
+            state.quizTimeRemaining = examObj.duration_seconds || 1800;
+        } else {
+            // Fallback: Pick 60 questions evenly across 4 categories
+            const sourcePool = getSelectedQuizSourceData();
+            const cats = ['web', 'photoshop', 'gis', 'ict_agri'];
+            let examQs = [];
+            cats.forEach(c => {
+                let pool = sourcePool.filter(q => q.category === c);
+                shuffleArray(pool);
+                examQs.push(...pool.slice(0, 15));
+            });
+            shuffleArray(examQs);
+            state.quizQuestions = examQs;
+            state.quizTimeRemaining = 1800; // 30 minutes
+        }
+
+        switchQuizScreen('running');
+        startQuizTimer();
+        renderQuizQuestion();
     }
 
     function switchQuizScreen(screenName) {
@@ -662,42 +742,20 @@ document.addEventListener('DOMContentLoaded', () => {
         state.quizUserAnswers = {};
         state.quizCurrentIndex = 0;
 
-        if (state.backendOnline) {
-            try {
-                const cat = document.getElementById('quiz-topic-select').value;
-                const res = await fetch(`${state.backendUrl}/api/v1/quiz/start`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ mode: type, category: cat })
-                });
-
-                if (res.ok) {
-                    const json = await res.json();
-                    state.quizSessionId = json.session_id;
-                    state.quizQuestions = json.questions;
-                    state.quizTimeRemaining = json.duration_seconds;
-
-                    switchQuizScreen('running');
-                    startQuizTimer();
-                    renderQuizQuestion();
-                    return;
-                }
-            } catch(e) {}
-        }
+        const sourcePool = getSelectedQuizSourceData();
 
         if (type === 'topic') {
             const cat = document.getElementById('quiz-topic-select').value;
-            const topicPool = state.allData.filter(d => d.category === cat);
+            const topicPool = sourcePool.filter(d => d.category === cat);
             shuffleArray(topicPool);
             state.quizQuestions = topicPool.slice(0, 15);
             state.quizTimeRemaining = 15 * 60;
         } else {
-            const examPool = [...state.allData];
+            const examPool = [...sourcePool];
             shuffleArray(examPool);
             state.quizQuestions = examPool.slice(0, 50);
             state.quizTimeRemaining = 25 * 60;
         }
-
 
         switchQuizScreen('running');
         startQuizTimer();

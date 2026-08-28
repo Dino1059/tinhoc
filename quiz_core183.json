@@ -1,0 +1,2688 @@
+[
+  {
+    "id": 1,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS để định dạng ký tự thành ký tự in thường ta dùng cú pháp nào",
+    "answer": "A. Text-transform: lowercase;",
+    "options": [
+      "A. Text-transform: lowercase;",
+      "B. Font-style: lowercase;",
+      "C. Tool-style: lowercase;",
+      "D. Text-transform: uppercase;"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong CSS để định dạng ký tự t...",
+    "memory_hook": "💡 Mẹo nhớ: Trong CSS để định dạng ký tự t..."
+  },
+  {
+    "id": 2,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Tổ hợp phím tắt Ctrl + N trong Photoshop dùng để làm gì?",
+    "answer": "A. Đóng tệp tin đang mở",
+    "options": [
+      "A. Đóng tệp tin đang mở",
+      "B. Lưu tệp tin",
+      "C. Tạo tệp tin mới",
+      "D. Mở tệp tin ảnh đã có trong máy tính"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Tổ hợp phím tắt Ctrl + N trong...",
+    "memory_hook": "💡 Mẹo nhớ: Tổ hợp phím tắt Ctrl + N trong..."
+  },
+  {
+    "id": 3,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Dodge Tool dùng để làm gì?",
+    "answer": "A. Tạo vết xước",
+    "options": [
+      "A. Tạo vết xước",
+      "B. Tạo độ sáng",
+      "C. Tạo độ mờ",
+      "D. Tạo độ sắc nét cho vùng ảnh"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ Dodge Tool dùng để làm...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ Dodge Tool dùng để làm..."
+  },
+  {
+    "id": 4,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Mạng cảm biến không dây WSN là gì?",
+    "answer": "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
+    "options": [
+      "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
+      "B. Là chương trình Ứng dụng người nông dân đăng ký sử dụng trên điện thoại để biết giá nông sản",
+      "C. Là một nhóm các thiết bị cảm biến nhỏ hoặc các nút thu nhập dữ liệu ở một vị trí nhất định",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mạng cảm biến không dây WSN là...",
+    "memory_hook": "💡 Mẹo nhớ: Mạng cảm biến không dây WSN là..."
+  },
+  {
+    "id": 5,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Một trong những cách mà ICT có thể giúp ngăn ngừa và giảm tổn thất cho cây trồng",
+    "answer": "A. Các khoản đầu tư được lên kế hoạch tốt",
+    "options": [
+      "A. Các khoản đầu tư được lên kế hoạch tốt",
+      "B. Xử lý đất",
+      "C. Lên kế hoạch tưới nước",
+      "D. Các cảnh báo địa chấn"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Một trong những cách mà ICT có...",
+    "memory_hook": "💡 Mẹo nhớ: Một trong những cách mà ICT có..."
+  },
+  {
+    "id": 6,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML để định dạng tên font chữ cho đoạn văn bản ‘Arial’ ta dùng cú pháp",
+    "answer": "A. <font-family= 'Arial'>",
+    "options": [
+      "A. <font-family= 'Arial'>",
+      "B. <font-face= 'Arial'>",
+      "C. <font-name= 'Arial'>",
+      "D. <font= 'Arial'>"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML để định dạng tên fo...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML để định dạng tên fo..."
+  },
+  {
+    "id": 7,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Lượng cacbon hữu cơ có trong đất phụ thuộc vào",
+    "answer": "A. Lượng nước",
+    "options": [
+      "A. Lượng nước",
+      "B. Loại đất",
+      "C. Phương pháp canh tác",
+      "D. Tất cả đáp án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Lượng cacbon hữu cơ có trong đ...",
+    "memory_hook": "💡 Mẹo nhớ: Lượng cacbon hữu cơ có trong đ..."
+  },
+  {
+    "id": 8,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form để tạo tùy chọn radio button ta dùng cú pháp nào?",
+    "answer": "A. <input type=\"radio\">",
+    "options": [
+      "A. <input type=\"radio\">",
+      "B. <input type=\"button\">",
+      "C. <radio>",
+      "D. Tất cả đều sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong khi thiết kế form để tạo...",
+    "memory_hook": "💡 Mẹo nhớ: Trong khi thiết kế form để tạo..."
+  },
+  {
+    "id": 9,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER",
+    "answer": "A. JPEG",
+    "options": [
+      "A. JPEG",
+      "B. PNG",
+      "C. SHP",
+      "D. BMP"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Kiểu tệp nào sau đây không phả...",
+    "memory_hook": "💡 Mẹo nhớ: Kiểu tệp nào sau đây không phả..."
+  },
+  {
+    "id": 10,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Mã màu #FFFFFF trong Photoshop là mã của màu gì?",
+    "answer": "A. White",
+    "options": [
+      "A. White",
+      "B. Black",
+      "C. Green",
+      "D. Blue"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mã màu #FFFFFF trong Photoshop...",
+    "memory_hook": "💡 Mẹo nhớ: Mã màu #FFFFFF trong Photoshop..."
+  },
+  {
+    "id": 11,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng Gradient overlay tạo hiệu ứng gì cho lớp ảnh?",
+    "answer": "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+    "options": [
+      "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+      "B. Tạo hiệu ứng phủ màu trơn/trắng cho phần ảnh của lớp",
+      "C. Tạo hiệu đường viền cho phần ảnh của lớp",
+      "D. Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chức năng Gradient overlay tạo...",
+    "memory_hook": "💡 Mẹo nhớ: Chức năng Gradient overlay tạo..."
+  },
+  {
+    "id": 12,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để bật/tắt Tools Box ta chọn lệnh nào?",
+    "answer": "A. Layer \\ Tool box",
+    "options": [
+      "A. Layer \\ Tool box",
+      "B. File \\ Tool box",
+      "C. Window \\ Tool box",
+      "D. View \\ Tool box"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để bật/tắt Tools Box ta chọn l...",
+    "memory_hook": "💡 Mẹo nhớ: Để bật/tắt Tools Box ta chọn l..."
+  },
+  {
+    "id": 13,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Các đối tác phát triển và chính phủ thực hiện nâng cao năng suất cây trồng bằng cách",
+    "answer": "A. Tăng nguồn nhân lực cho sản xuất nông nghiệp",
+    "options": [
+      "A. Tăng nguồn nhân lực cho sản xuất nông nghiệp",
+      "B. Tăng diện tích đất cho sản xuất nông nghiệp",
+      "C. Liên kết công nghệ cho năng suất nông nghiệp với Công nghệ thông tin và truyền thông (ICT)",
+      "D. Xóa bỏ dần các hình thức hộ gia đình và thay vào đó là các trang trại tập trung"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các đối tác phát triển và chín...",
+    "memory_hook": "💡 Mẹo nhớ: Các đối tác phát triển và chín..."
+  },
+  {
+    "id": 14,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Menu nào để thao tác làm việc với các lớp ảnh (layer)?",
+    "answer": "A. View",
+    "options": [
+      "A. View",
+      "B. Window",
+      "C. File",
+      "D. Layer"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Menu nào để thao tác làm việc ...",
+    "memory_hook": "💡 Mẹo nhớ: Menu nào để thao tác làm việc ..."
+  },
+  {
+    "id": 15,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để xóa bỏ vùng ranh giới không cần thiết giữa các vùng liền kề có cùng tính chất, chúng ta sử dụng kỹ thuật phân tích nào?",
+    "answer": "A. Phép phân tích chia",
+    "options": [
+      "A. Phép phân tích chia",
+      "B. Phép phân tích hòa tan (Dissolve)",
+      "C. Phép phân tích loại bỏ (Eliminate)",
+      "D. Phép phân tích cắt (Clip)"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để xóa bỏ vùng ranh giới không...",
+    "memory_hook": "💡 Mẹo nhớ: Để xóa bỏ vùng ranh giới không..."
+  },
+  {
+    "id": 16,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "URL bao gồm các thành phần được sắp xếp theo trật tự nào sau đây?",
+    "answer": "A. Tên miền, giao thức, đường dẫn",
+    "options": [
+      "A. Tên miền, giao thức, đường dẫn",
+      "B. Giao thức, đường dẫn, tên miền",
+      "C. Giao thức, tên miền, đường dẫn",
+      "D. Tên miền, đường dẫn"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của URL bao gồm các thành phần đượ...",
+    "memory_hook": "💡 Mẹo nhớ: URL bao gồm các thành phần đượ..."
+  },
+  {
+    "id": 17,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ nào?",
+    "answer": "A. <bg-sound>",
+    "options": [
+      "A. <bg-sound>",
+      "B. <sound>",
+      "C. <background-sound>",
+      "D. <bgsound>"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML để chèn âm thanh và...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML để chèn âm thanh và..."
+  },
+  {
+    "id": 18,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT có thể ngăn ngừa và giảm tổn thất cho cây trồng thông qua",
+    "answer": "A. Các cảnh báo thảm họa hoặc các cảnh báo tức thời nhạy cảm về thời gian",
+    "options": [
+      "A. Các cảnh báo thảm họa hoặc các cảnh báo tức thời nhạy cảm về thời gian",
+      "B. Các cảnh báo phòng chống dịch bệnh",
+      "C. Các khoản đầu tư được lên kế hoạch tốt và các cảnh báo thảm họa tức thời nhạy cảm về thời gian",
+      "D. Các khoản đầu tư được lên kế hoạch tốt"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT có thể ngăn ngừa và giảm t...",
+    "memory_hook": "💡 Mẹo nhớ: ICT có thể ngăn ngừa và giảm t..."
+  },
+  {
+    "id": 19,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Khi tạo file ảnh mới, để thiết lập độ phân giải cho hình ảnh ta thiết lập tham số nào?",
+    "answer": "A. Width",
+    "options": [
+      "A. Width",
+      "B. Height",
+      "C. Background color",
+      "D. Resolution"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Khi tạo file ảnh mới, để thiết...",
+    "memory_hook": "💡 Mẹo nhớ: Khi tạo file ảnh mới, để thiết..."
+  },
+  {
+    "id": 20,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Bộ công cụ Marquee Tool có thể tạo vùng chọn theo những hình dạng nào?",
+    "answer": "A. Hình chữ nhật",
+    "options": [
+      "A. Hình chữ nhật",
+      "B. Hình vuông",
+      "C. Hình tròn / Elip",
+      "D. Tất cả đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Bộ công cụ Marquee Tool có thể...",
+    "memory_hook": "💡 Mẹo nhớ: Bộ công cụ Marquee Tool có thể..."
+  },
+  {
+    "id": 21,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Với múi chiếu 3 độ thì bề mặt Trái Đất được chia thành bao nhiêu múi?",
+    "answer": "A. 120 múi",
+    "options": [
+      "A. 120 múi",
+      "B. 30 múi",
+      "C. 90 múi",
+      "D. 60 múi"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Với múi chiếu 3 độ thì bề mặt ...",
+    "memory_hook": "💡 Mẹo nhớ: Với múi chiếu 3 độ thì bề mặt ..."
+  },
+  {
+    "id": 22,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng Stroke tạo hiệu ứng gì cho lớp ảnh (layer)?",
+    "answer": "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+    "options": [
+      "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+      "B. Tạo hiệu ứng phủ màu trơn/trắng cho phần ảnh của lớp",
+      "C. Tạo hiệu ứng đường viền cho phần ảnh của lớp",
+      "D. Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chức năng Stroke tạo hiệu ứng ...",
+    "memory_hook": "💡 Mẹo nhớ: Chức năng Stroke tạo hiệu ứng ..."
+  },
+  {
+    "id": 23,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh nào?",
+    "answer": "A. Tin nhắn văn bản / Video",
+    "options": [
+      "A. Tin nhắn văn bản / Video",
+      "B. Internet / Mobile",
+      "C. Radio / TV / Video / Bản in / Thư viện",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT đang tích hợp vào các dịch...",
+    "memory_hook": "💡 Mẹo nhớ: ICT đang tích hợp vào các dịch..."
+  },
+  {
+    "id": 24,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Các đường vĩ tuyến có đặc điểm gì?",
+    "answer": "A. Là các nửa đường tròn theo hướng Đông Tây",
+    "options": [
+      "A. Là các nửa đường tròn theo hướng Đông Tây",
+      "B. Là các đường tròn theo hướng Bắc Nam",
+      "C. Là các đường tròn theo hướng Đông Tây",
+      "D. Là các nửa đường tròn theo hướng Bắc Nam"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các đường vĩ tuyến có đặc điểm...",
+    "memory_hook": "💡 Mẹo nhớ: Các đường vĩ tuyến có đặc điểm..."
+  },
+  {
+    "id": 25,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để cắt xén vùng ảnh ta chọn công cụ nào?",
+    "answer": "A. Crop Tool",
+    "options": [
+      "A. Crop Tool",
+      "B. Opacity",
+      "C. Clone Stamp Tool",
+      "D. Eraser Tool"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để cắt xén vùng ảnh ta chọn cô...",
+    "memory_hook": "💡 Mẹo nhớ: Để cắt xén vùng ảnh ta chọn cô..."
+  },
+  {
+    "id": 26,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Phần mềm nào dưới đây là trình duyệt Web?",
+    "answer": "A. Google Search",
+    "options": [
+      "A. Google Search",
+      "B. Google Chrome",
+      "C. Microsoft Outlook",
+      "D. Google Mail"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Phần mềm nào dưới đây là trình...",
+    "memory_hook": "💡 Mẹo nhớ: Phần mềm nào dưới đây là trình..."
+  },
+  {
+    "id": 27,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Để tạo ra bản đồ đầu ra chứa một phần bản đồ gốc chúng ta sử dụng kỹ thuật phân tích liền kề nào?",
+    "answer": "A. Kỹ thuật loại bỏ (Eliminate)",
+    "options": [
+      "A. Kỹ thuật loại bỏ (Eliminate)",
+      "B. Kỹ thuật hòa tan (Dissolve)",
+      "C. Kỹ thuật cắt (Clip)",
+      "D. Kỹ thuật trộn (Merge)"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để tạo ra bản đồ đầu ra chứa m...",
+    "memory_hook": "💡 Mẹo nhớ: Để tạo ra bản đồ đầu ra chứa m..."
+  },
+  {
+    "id": 28,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Nông nghiệp (hay canh tác) chính xác là gì?",
+    "answer": "A. Nuôi trồng theo đúng mật độ / khoảng cách yêu cầu",
+    "options": [
+      "A. Nuôi trồng theo đúng mật độ / khoảng cách yêu cầu",
+      "B. Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản lý lĩnh vực riêng biệt",
+      "C. Sử dụng phân bón, thuốc bảo vệ thực vật hữu cơ",
+      "D. Gồm tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Nông nghiệp (hay canh tác) chí...",
+    "memory_hook": "💡 Mẹo nhớ: Nông nghiệp (hay canh tác) chí..."
+  },
+  {
+    "id": 29,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Đâu là ví dụ về ứng dụng của mô hình DEM?",
+    "answer": "A. Tạo các bản đồ gốc",
+    "options": [
+      "A. Tạo các bản đồ gốc",
+      "B. Tính toán thể tích khối",
+      "C. Tạo bản đồ địa hình tô bóng mặt khuất",
+      "D. Tất cả các ý trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Đâu là ví dụ về ứng dụng của m...",
+    "memory_hook": "💡 Mẹo nhớ: Đâu là ví dụ về ứng dụng của m..."
+  },
+  {
+    "id": 30,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
+    "answer": "A. color",
+    "options": [
+      "A. color",
+      "B. bgcolor",
+      "C. background-color",
+      "D. bg-color"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML để tô màu nền cho t...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML để tô màu nền cho t..."
+  },
+  {
+    "id": 31,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng Inner Shadow để tạo hiệu ứng gì cho lớp ảnh?",
+    "answer": "A. Tạo hiệu ứng đổ bóng bên ngoài phần ảnh của lớp",
+    "options": [
+      "A. Tạo hiệu ứng đổ bóng bên ngoài phần ảnh của lớp",
+      "B. Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp",
+      "C. Tạo hiệu ứng quầng sáng tỏa ra bên ngoài phần ảnh của lớp",
+      "D. Tạo hiệu ứng phủ màu chuyển cho lớp ảnh"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chức năng Inner Shadow để tạo ...",
+    "memory_hook": "💡 Mẹo nhớ: Chức năng Inner Shadow để tạo ..."
+  },
+  {
+    "id": 32,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML khi thiết kế bảng dữ liệu để tạo một ô của bảng ta dùng thẻ nào sau đây?",
+    "answer": "A. <tr>",
+    "options": [
+      "A. <tr>",
+      "B. <td>",
+      "C. <cell>",
+      "D. <table-cell>"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML khi thiết kế bảng d...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML khi thiết kế bảng d..."
+  },
+  {
+    "id": 33,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Các đường kinh tuyến có đặc điểm gì?",
+    "answer": "A. Là các nửa đường tròn theo hướng Bắc - Nam",
+    "options": [
+      "A. Là các nửa đường tròn theo hướng Bắc - Nam",
+      "B. Là các đường tròn theo hướng Bắc - Nam",
+      "C. Là các đường tròn theo hướng Đông - Tây",
+      "D. Là các nửa đường tròn theo hướng Đông - Tây"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các đường kinh tuyến có đặc đi...",
+    "memory_hook": "💡 Mẹo nhớ: Các đường kinh tuyến có đặc đi..."
+  },
+  {
+    "id": 34,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Để phân tích số ca tử vong trong khu vực xảy ra dịch tả chúng ta sử dụng kỹ thuật phân tích chồng lớp nào?",
+    "answer": "A. Chồng lớp vùng trên vùng",
+    "options": [
+      "A. Chồng lớp vùng trên vùng",
+      "B. Chồng lớp điểm trong vùng",
+      "C. Chồng lớp đường trong vùng",
+      "D. Tất cả các đáp án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để phân tích số ca tử vong tro...",
+    "memory_hook": "💡 Mẹo nhớ: Để phân tích số ca tử vong tro..."
+  },
+  {
+    "id": 35,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Đâu là ví dụ về thu thập dữ liệu cho quá trình lập mô hình DEM?",
+    "answer": "A. Từ tập hợp các điểm độ cao",
+    "options": [
+      "A. Từ tập hợp các điểm độ cao",
+      "B. Từ ảnh vẽ tranh",
+      "C. Từ bản đồ giấy các đường bình độ",
+      "D. Tất cả các đáp án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Đâu là ví dụ về thu thập dữ li...",
+    "memory_hook": "💡 Mẹo nhớ: Đâu là ví dụ về thu thập dữ li..."
+  },
+  {
+    "id": 36,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Số nhóm ứng dụng của GIS là bao nhiêu?",
+    "answer": "A. 5 nhóm",
+    "options": [
+      "A. 5 nhóm",
+      "B. 4 nhóm",
+      "C. 3 nhóm",
+      "D. 2 nhóm"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Số nhóm ứng dụng của GIS là ba...",
+    "memory_hook": "💡 Mẹo nhớ: Số nhóm ứng dụng của GIS là ba..."
+  },
+  {
+    "id": 37,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Move Tool trong Photoshop có tác dụng gì?",
+    "answer": "A. Tạo viền vùng ảnh",
+    "options": [
+      "A. Tạo viền vùng ảnh",
+      "B. Di chuyển ảnh (vùng chọn / layer)",
+      "C. Tô vẽ hình ảnh",
+      "D. Sao chép ảnh"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ Move Tool trong Photos...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ Move Tool trong Photos..."
+  },
+  {
+    "id": 38,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào?",
+    "answer": "A. Dạng ký tự",
+    "options": [
+      "A. Dạng ký tự",
+      "B. Dạng chữ",
+      "C. Dạng thập phân",
+      "D. Dạng số nhị phân"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Dữ liệu GIS được lưu giữ trong...",
+    "memory_hook": "💡 Mẹo nhớ: Dữ liệu GIS được lưu giữ trong..."
+  },
+  {
+    "id": 39,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các công cụ giúp người dùng nhận được các thông tin sau phân tích bao gồm",
+    "answer": "A. SMS, Radio, Knowledge management system, Wifi",
+    "options": [
+      "A. SMS, Radio, Knowledge management system, Wifi",
+      "B. Radio, Knowledge management system",
+      "C. SMS, Wifi",
+      "D. SMS, Bluetooth"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các công cụ giúp người dùng nh...",
+    "memory_hook": "💡 Mẹo nhớ: Các công cụ giúp người dùng nh..."
+  },
+  {
+    "id": 40,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Phân tích dữ liệu GIS là gì?",
+    "answer": "A. Là quá trình thu thập dữ liệu để phục vụ cho việc đưa ra thông tin hữu ích",
+    "options": [
+      "A. Là quá trình thu thập dữ liệu để phục vụ cho việc đưa ra thông tin hữu ích",
+      "B. Là quá trình lưu trữ dữ liệu nhằm phục vụ cho quá trình triển khai hoạt động GIS",
+      "C. Là quá trình kiểm tra, làm sạch, chuyển đổi và mô hình hóa dữ liệu GIS",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Phân tích dữ liệu GIS là gì?...",
+    "memory_hook": "💡 Mẹo nhớ: Phân tích dữ liệu GIS là gì?..."
+  },
+  {
+    "id": 41,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Có bao nhiêu bài toán phân tích chồng lớp trong GIS?",
+    "answer": "A. 3",
+    "options": [
+      "A. 3",
+      "B. 5",
+      "C. 4",
+      "D. 2"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Có bao nhiêu bài toán phân tíc...",
+    "memory_hook": "💡 Mẹo nhớ: Có bao nhiêu bài toán phân tíc..."
+  },
+  {
+    "id": 42,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Thiết bị nào hỗ trợ cho việc nhập dữ liệu GIS?",
+    "answer": "A. Keyboard",
+    "options": [
+      "A. Keyboard",
+      "B. Scanner",
+      "C. Microphone",
+      "D. Tất cả các đáp án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thiết bị nào hỗ trợ cho việc n...",
+    "memory_hook": "💡 Mẹo nhớ: Thiết bị nào hỗ trợ cho việc n..."
+  },
+  {
+    "id": 43,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Dự án Dải tần số thấp được thí điểm ở đâu?",
+    "answer": "A. Hà Lan",
+    "options": [
+      "A. Hà Lan",
+      "B. Nhật Bản",
+      "C. Hoa Kỳ",
+      "D. Đan Mạch"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Dự án Dải tần số thấp được thí...",
+    "memory_hook": "💡 Mẹo nhớ: Dự án Dải tần số thấp được thí..."
+  },
+  {
+    "id": 44,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Mạng lưới các thủ đô của các quốc gia trên thế giới biểu diễn như thế nào trong GIS?",
+    "answer": "A. Dạng vùng",
+    "options": [
+      "A. Dạng vùng",
+      "B. Dạng điểm",
+      "C. Dạng đường",
+      "D. Tất cả các đáp án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mạng lưới các thủ đô của các q...",
+    "memory_hook": "💡 Mẹo nhớ: Mạng lưới các thủ đô của các q..."
+  },
+  {
+    "id": 45,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS để định dạng chữ in nghiêng cho văn bản ta dùng thuộc tính nào?",
+    "answer": "A. font-size",
+    "options": [
+      "A. font-size",
+      "B. font-italic",
+      "C. font-decoration",
+      "D. font-style"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong CSS để định dạng chữ in ...",
+    "memory_hook": "💡 Mẹo nhớ: Trong CSS để định dạng chữ in ..."
+  },
+  {
+    "id": 46,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "SQL là gì?",
+    "answer": "A. Ngôn ngữ truy vấn không gian",
+    "options": [
+      "A. Ngôn ngữ truy vấn không gian",
+      "B. Ngôn ngữ truy vấn có cấu trúc (Structured Query Language)",
+      "C. Hệ quản trị dữ liệu không gian",
+      "D. Tất cả các đáp án trên đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của SQL là gì?...",
+    "memory_hook": "💡 Mẹo nhớ: SQL là gì?..."
+  },
+  {
+    "id": 47,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Bản đồ mô tả các loại hình sử dụng đất của Việt Nam được biểu diễn dưới dạng nào trong GIS?",
+    "answer": "A. Dạng đường",
+    "options": [
+      "A. Dạng đường",
+      "B. Dạng điểm",
+      "C. Dạng vùng",
+      "D. Tất cả đáp án trên đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Bản đồ mô tả các loại hình sử ...",
+    "memory_hook": "💡 Mẹo nhớ: Bản đồ mô tả các loại hình sử ..."
+  },
+  {
+    "id": 48,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML phát biểu nào sau đây là sai?",
+    "answer": "A. Có một số trường hợp thẻ HTML chỉ có thẻ mở không cần thẻ đóng",
+    "options": [
+      "A. Có một số trường hợp thẻ HTML chỉ có thẻ mở không cần thẻ đóng",
+      "B. HTML cho phép các thẻ được lồng nhau nhiều cấp độ",
+      "C. HTML không phân biệt chữ hoa và chữ thường",
+      "D. Thẻ HTML bắt buộc phải có một cặp thẻ gồm thẻ mở và thẻ đóng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML phát biểu nào sau đ...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML phát biểu nào sau đ..."
+  },
+  {
+    "id": 49,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Đâu là cách viết đúng của một địa chỉ URL?",
+    "answer": "A. https.vnua.edu.vn",
+    "options": [
+      "A. https.vnua.edu.vn",
+      "B. https://vnua.edu.vn",
+      "C. https:vnua.edu.vn",
+      "D. https//vnua.edu.vn"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Đâu là cách viết đúng của một ...",
+    "memory_hook": "💡 Mẹo nhớ: Đâu là cách viết đúng của một ..."
+  },
+  {
+    "id": 50,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chương trình được sử dụng để truy cập vào các trang Web gọi là gì?",
+    "answer": "A. Trình duyệt Web",
+    "options": [
+      "A. Trình duyệt Web",
+      "B. Trình lướt Web",
+      "C. Chương trình xem Web",
+      "D. Bộ duyệt Web"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chương trình được sử dụng để t...",
+    "memory_hook": "💡 Mẹo nhớ: Chương trình được sử dụng để t..."
+  },
+  {
+    "id": 51,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Nhóm công cụ vùng chọn Marquee Tool gồm có các công cụ vùng chọn nào?",
+    "answer": "A. Tất cả đều sai",
+    "options": [
+      "A. Tất cả đều sai",
+      "B. Lasso Tool, Polygonal Lasso Tool",
+      "C. Magic Wand Tool, Quick Selection Tool",
+      "D. Rectangular Marquee Tool, Elliptical Marquee Tool"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Nhóm công cụ vùng chọn Marquee...",
+    "memory_hook": "💡 Mẹo nhớ: Nhóm công cụ vùng chọn Marquee..."
+  },
+  {
+    "id": 52,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Chỉ ra đâu không phải là một lý do để ứng dụng công nghệ thông tin trong nông nghiệp?",
+    "answer": "A. Các công cụ thích ứng và giá cả phải chăng",
+    "options": [
+      "A. Các công cụ thích ứng và giá cả phải chăng",
+      "B. Kết nối chi phí thấp và phổ biến",
+      "C. Tập trung hóa thông tin",
+      "D. Những tiến bộ trong lưu trữ và trao đổi dữ liệu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chỉ ra đâu không phải là một l...",
+    "memory_hook": "💡 Mẹo nhớ: Chỉ ra đâu không phải là một l..."
+  },
+  {
+    "id": 53,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSN là viết tắt của cụm từ nào?",
+    "answer": "A. Wireless Sensor Network",
+    "options": [
+      "A. Wireless Sensor Network",
+      "B. Wireless Sensors Network",
+      "C. Wireless Sensors Networks",
+      "D. Wireless Sensor Networks"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của WSN là viết tắt của cụm từ nào...",
+    "memory_hook": "💡 Mẹo nhớ: WSN là viết tắt của cụm từ nào..."
+  },
+  {
+    "id": 54,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Quản lý thủy lợi là một tính năng của hệ thống nào?",
+    "answer": "A. ARTEMIS",
+    "options": [
+      "A. ARTEMIS",
+      "B. GIS",
+      "C. GPS",
+      "D. NOAA"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Quản lý thủy lợi là một tính n...",
+    "memory_hook": "💡 Mẹo nhớ: Quản lý thủy lợi là một tính n..."
+  },
+  {
+    "id": 55,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS để thiết lập màu sắc của cả 4 đường biên cho một thành phần trong một khai báo ta dùng thuộc tính nào?",
+    "answer": "A. color",
+    "options": [
+      "A. color",
+      "B. style-color",
+      "C. border-color",
+      "D. color-border"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong CSS để thiết lập màu sắc...",
+    "memory_hook": "💡 Mẹo nhớ: Trong CSS để thiết lập màu sắc..."
+  },
+  {
+    "id": 56,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ý nghĩa của việc quản lý dinh dưỡng tối ưu là gì?",
+    "answer": "A. Tăng năng suất, cải thiện sức khỏe đất",
+    "options": [
+      "A. Tăng năng suất, cải thiện sức khỏe đất",
+      "B. Làm giảm chi phí đầu tư vào phân bón",
+      "C. Hạn chế sản xuất sinh khối cây trồng và làm giảm hàm lượng cacbon trong đất",
+      "D. Cả hai đáp án A, B và C đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ý nghĩa của việc quản lý dinh ...",
+    "memory_hook": "💡 Mẹo nhớ: Ý nghĩa của việc quản lý dinh ..."
+  },
+  {
+    "id": 57,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Mã màu RGB(0,0,0) là mã màu của màu gì?",
+    "answer": "A. Green",
+    "options": [
+      "A. Green",
+      "B. Blue",
+      "C. White",
+      "D. Black"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mã màu RGB(0,0,0) là mã màu củ...",
+    "memory_hook": "💡 Mẹo nhớ: Mã màu RGB(0,0,0) là mã màu củ..."
+  },
+  {
+    "id": 58,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSN là gì?",
+    "answer": "A. WSN là trạm cơ sở hoạt động như một cánh cửa vào internet cung cấp cho nhà khai thác quyền truy cập từ xa",
+    "options": [
+      "A. WSN là trạm cơ sở hoạt động như một cánh cửa vào internet cung cấp cho nhà khai thác quyền truy cập từ xa",
+      "B. WSN là cảm biến nhỏ hoặc các nút thu nhập dữ liệu ở một vị trí nhất định",
+      "C. WSN là một nhóm các thiết bị cảm biến nhỏ hoặc các nút thu nhập dữ liệu ở một vị trí nhất định",
+      "D. WSN là một nhóm các thiết bị cảm biến nhỏ gửi dữ liệu thô đến trạm cơ sở để máy tính trung tâm phân tích"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của WSN là gì?...",
+    "memory_hook": "💡 Mẹo nhớ: WSN là gì?..."
+  },
+  {
+    "id": 59,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Để ẩn hoặc hiện thanh công cụ trong Photoshop ta làm cách nào?",
+    "answer": "A. File / Tool box",
+    "options": [
+      "A. File / Tool box",
+      "B. Layer / Tool box",
+      "C. Window / Tool box",
+      "D. View / Tool box"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để ẩn hoặc hiện thanh công cụ ...",
+    "memory_hook": "💡 Mẹo nhớ: Để ẩn hoặc hiện thanh công cụ ..."
+  },
+  {
+    "id": 60,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Burn Tool trong Photoshop dùng để làm gì?",
+    "answer": "A. Tạo độ tối",
+    "options": [
+      "A. Tạo độ tối",
+      "B. Tạo độ sắc nét cho vùng ảnh",
+      "C. Tạo vết xước",
+      "D. Tạo độ mờ"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ Burn Tool trong Photos...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ Burn Tool trong Photos..."
+  },
+  {
+    "id": 61,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thao tác vào View / Show / Grid để hiển thị cái gì?",
+    "answer": "A. Hiện thanh công cụ",
+    "options": [
+      "A. Hiện thanh công cụ",
+      "B. Hiện thanh thước",
+      "C. Hiện bảng màu",
+      "D. Hiện lưới (Grid)"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thao tác vào View / Show / Gri...",
+    "memory_hook": "💡 Mẹo nhớ: Thao tác vào View / Show / Gri..."
+  },
+  {
+    "id": 62,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng thông qua kênh nào?",
+    "answer": "A. SMS",
+    "options": [
+      "A. SMS",
+      "B. Internet, bảng tin trực tuyến, email, SMS",
+      "C. Email",
+      "D. Internet"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT rất quan trọng trong việc ...",
+    "memory_hook": "💡 Mẹo nhớ: ICT rất quan trọng trong việc ..."
+  },
+  {
+    "id": 63,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mặt nào được coi là mặt xấp xỉ tốt nhất dạng hình học thực của Trái Đất?",
+    "answer": "A. Mặt Geoid",
+    "options": [
+      "A. Mặt Geoid",
+      "B. Mặt Ellipsoid",
+      "C. Mặt Cầu",
+      "D. Mặt Thẳng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mặt nào được coi là mặt xấp xỉ...",
+    "memory_hook": "💡 Mẹo nhớ: Mặt nào được coi là mặt xấp xỉ..."
+  },
+  {
+    "id": 64,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML thuộc tính nào của thẻ đoạn văn cho phép căn lề cho một đoạn văn bản?",
+    "answer": "A. align",
+    "options": [
+      "A. align",
+      "B. align-text",
+      "C. valign",
+      "D. text-align"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML thuộc tính nào của ...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML thuộc tính nào của ..."
+  },
+  {
+    "id": 65,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
+    "answer": "A. position",
+    "options": [
+      "A. position",
+      "B. block",
+      "C. style",
+      "D. display"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong CSS để thiết lập kiểu hi...",
+    "memory_hook": "💡 Mẹo nhớ: Trong CSS để thiết lập kiểu hi..."
+  },
+  {
+    "id": 66,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Mạng lưới các con sông ở Việt Nam được biểu diễn như thế nào trong GIS?",
+    "answer": "A. Dạng vùng",
+    "options": [
+      "A. Dạng vùng",
+      "B. Dạng đường",
+      "C. Dạng điểm",
+      "D. Tất cả đáp án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mạng lưới các con sông ở Việt ...",
+    "memory_hook": "💡 Mẹo nhớ: Mạng lưới các con sông ở Việt ..."
+  },
+  {
+    "id": 67,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "HTML có mấy kiểu danh sách liệt kê?",
+    "answer": "A. 2",
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 4",
+      "D. 5"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của HTML có mấy kiểu danh sách liệ...",
+    "memory_hook": "💡 Mẹo nhớ: HTML có mấy kiểu danh sách liệ..."
+  },
+  {
+    "id": 68,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Công nghệ Thông tin và Truyền thông gồm các thành phần cho phép trao đổi hoặc tập hợp thông tin nào?",
+    "answer": "A. Thiết bị, công cụ và ứng dụng",
+    "options": [
+      "A. Thiết bị, công cụ và ứng dụng",
+      "B. Thiết bị",
+      "C. Thiết bị, công cụ, ứng dụng và con người",
+      "D. Thiết bị và công vụ"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công nghệ Thông tin và Truyền ...",
+    "memory_hook": "💡 Mẹo nhớ: Công nghệ Thông tin và Truyền ..."
+  },
+  {
+    "id": 69,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Menu nào để thao tác lưu tập tin trong Photoshop?",
+    "answer": "A. Window",
+    "options": [
+      "A. Window",
+      "B. View",
+      "C. Layer",
+      "D. File"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Menu nào để thao tác lưu tập t...",
+    "memory_hook": "💡 Mẹo nhớ: Menu nào để thao tác lưu tập t..."
+  },
+  {
+    "id": 70,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu?",
+    "answer": "A. Trong suốt quá trình nghiên cứu",
+    "options": [
+      "A. Trong suốt quá trình nghiên cứu",
+      "B. Giai đoạn lập kế hoạch nghiên cứu",
+      "C. Giai đoạn phổ biến kết quả nghiên cứu",
+      "D. Giai đoạn thực hiện nghiên cứu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các nhà nghiên cứu sử dụng ICT...",
+    "memory_hook": "💡 Mẹo nhớ: Các nhà nghiên cứu sử dụng ICT..."
+  },
+  {
+    "id": 71,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS để thiết lập chiều rộng cho một phần tử ta dùng thuộc tính nào?",
+    "answer": "A. padding",
+    "options": [
+      "A. padding",
+      "B. width",
+      "C. margin",
+      "D. height"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong CSS để thiết lập chiều r...",
+    "memory_hook": "💡 Mẹo nhớ: Trong CSS để thiết lập chiều r..."
+  },
+  {
+    "id": 72,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Địa chỉ https://vnua.edu.vn được gọi là gì?",
+    "answer": "A. Tên miền",
+    "options": [
+      "A. Tên miền",
+      "B. Địa chỉ URL",
+      "C. Tên server",
+      "D. Tên giao thức"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Địa chỉ https://vnua.edu.vn đư...",
+    "memory_hook": "💡 Mẹo nhớ: Địa chỉ https://vnua.edu.vn đư..."
+  },
+  {
+    "id": 73,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Công nghệ cảm biến nitơ được sử dụng để làm gì?",
+    "answer": "A. Quản lý chất lượng dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng",
+    "options": [
+      "A. Quản lý chất lượng dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng",
+      "B. Quản lý chất dinh dưỡng của cây trồng, vật nuôi",
+      "C. Lập bản đồ đất kỹ thuật số",
+      "D. Tất cả các đáp án trên đều sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công nghệ cảm biến nitơ được s...",
+    "memory_hook": "💡 Mẹo nhớ: Công nghệ cảm biến nitơ được s..."
+  },
+  {
+    "id": 74,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chế độ hiển thị màn hình Full Screen là chế độ hiển thị như thế nào?",
+    "answer": "A. Chế độ hiển thị toàn màn hình có kèm theo hiển thị Menu",
+    "options": [
+      "A. Chế độ hiển thị toàn màn hình có kèm theo hiển thị Menu",
+      "B. Chế độ hiển thị thông thường",
+      "C. Chế độ hiển thị toàn màn hình",
+      "D. Tất cả đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chế độ hiển thị màn hình Full ...",
+    "memory_hook": "💡 Mẹo nhớ: Chế độ hiển thị màn hình Full ..."
+  },
+  {
+    "id": 75,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Khi truy vấn dữ liệu từ thuộc tính trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian tương ứng. Phát biểu này Đúng hay Sai?",
+    "answer": "A. Đúng",
+    "options": [
+      "A. Đúng",
+      "B. Sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Khi truy vấn dữ liệu từ thuộc ...",
+    "memory_hook": "💡 Mẹo nhớ: Khi truy vấn dữ liệu từ thuộc ..."
+  },
+  {
+    "id": 76,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong nông nghiệp / công nghiệp?",
+    "answer": "A. Cảm biến từ xa",
+    "options": [
+      "A. Cảm biến từ xa",
+      "B. Dự báo thời tiết",
+      "C. Chuyển phát thư",
+      "D. Hệ thống định vị toàn cầu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Dịch vụ nào KHÔNG THỂ là ứng d...",
+    "memory_hook": "💡 Mẹo nhớ: Dịch vụ nào KHÔNG THỂ là ứng d..."
+  },
+  {
+    "id": 77,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
+    "answer": "A. bordercolor",
+    "options": [
+      "A. bordercolor",
+      "B. color",
+      "C. border-color",
+      "D. Tất cả đều sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML để tô màu đường viề...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML để tô màu đường viề..."
+  },
+  {
+    "id": 78,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Công cụ Brightness and Contrast dùng để làm gì?",
+    "answer": "A. Tạo độ sáng theo kênh màu",
+    "options": [
+      "A. Tạo độ sáng theo kênh màu",
+      "B. Đo độ sáng và độ tương phản",
+      "C. Tạo độ sáng theo đồ thị",
+      "D. Tất cả đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ Brightness and Contras...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ Brightness and Contras..."
+  },
+  {
+    "id": 79,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Những thực trạng nào ảnh hưởng đến lĩnh vực nông nghiệp?",
+    "answer": "A. Giá lương thực tăng",
+    "options": [
+      "A. Giá lương thực tăng",
+      "B. Dân số tăng",
+      "C. Thiếu hụt cơ sở hạ tầng ở nông thôn",
+      "D. Biến đổi khí hậu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Những thực trạng nào ảnh hưởng...",
+    "memory_hook": "💡 Mẹo nhớ: Những thực trạng nào ảnh hưởng..."
+  },
+  {
+    "id": 80,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thuật ngữ nào thuộc sự tiến bộ trong lưu trữ và trao đổi dữ liệu",
+    "answer": "A. Điện toán đám mây",
+    "options": [
+      "A. Điện toán đám mây",
+      "B. Điện toán mega",
+      "C. Điện toán lượng tử",
+      "D. Điện toán bách khoa"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thuật ngữ nào thuộc sự tiến bộ...",
+    "memory_hook": "💡 Mẹo nhớ: Thuật ngữ nào thuộc sự tiến bộ..."
+  },
+  {
+    "id": 81,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Theo World bank (2008), có bao nhiêu phần trăm dân số làm nông nghiệp tại các nước có thu nhập bình quân 400-1800 USD/năm?",
+    "answer": "A. 0.3",
+    "options": [
+      "A. 0.3",
+      "B. 0.4",
+      "C. 0.5",
+      "D. 0.6"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Theo World bank (2008), có bao...",
+    "memory_hook": "💡 Mẹo nhớ: Theo World bank (2008), có bao..."
+  },
+  {
+    "id": 82,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng của ICT cho nông nghiệp",
+    "answer": "A. Dự báo thời tiết",
+    "options": [
+      "A. Dự báo thời tiết",
+      "B. Hệ thống định vị toàn cầu",
+      "C. Cảm biến từ ra",
+      "D. Chuyển phát thư"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Dịch vụ nào KHÔNG THỂ là ứng d...",
+    "memory_hook": "💡 Mẹo nhớ: Dịch vụ nào KHÔNG THỂ là ứng d..."
+  },
+  {
+    "id": 83,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Công nghệ thông tin và truyền thông (ICT) có thể có vai trò gì trong việc giải quyết những thách thức của nông nghiệp",
+    "answer": "A. ICT không liên quan đến nông nghiệp",
+    "options": [
+      "A. ICT không liên quan đến nông nghiệp",
+      "B. ICT có ảnh hưởng nhưng không đáng kể đến nông nghiệp",
+      "C. ICT có thể giải quyết được mọi thách thức",
+      "D. ICT là 1 trong những giải pháp hiệu quả cho những thách thức dài hạn và ngắn hạn"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công nghệ thông tin và truyền ...",
+    "memory_hook": "💡 Mẹo nhớ: Công nghệ thông tin và truyền ..."
+  },
+  {
+    "id": 84,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Hiện tại, thiết bị nào thích hợp nhất cho nông dân ở các nước đang phát triển sử dụng trong việc tiếp nhận các thông tin, tiến bộ kỹ thuật, công nghệ ứng dụng trong nông nghiệp",
+    "answer": "A. Điện thoại thông minh",
+    "options": [
+      "A. Điện thoại thông minh",
+      "B. Máy tinhs bảng",
+      "C. Máy tính để bàn",
+      "D. Máy tính xách tay"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Hiện tại, thiết bị nào thích h...",
+    "memory_hook": "💡 Mẹo nhớ: Hiện tại, thiết bị nào thích h..."
+  },
+  {
+    "id": 85,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Ứng dụng nào của CNTT và truyền thông giúp những người sản xuất nhỏ tăng cơ hội có kiến thức, kỹ năng từ nghiên cứu nông nghiệp?",
+    "answer": "A. Hệ thống truyền thanh",
+    "options": [
+      "A. Hệ thống truyền thanh",
+      "B. Hệ thống truyền hình",
+      "C. Hệ thống elearning",
+      "D. Hệ thống định vị toàn cầu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ứng dụng nào của CNTT và truyề...",
+    "memory_hook": "💡 Mẹo nhớ: Ứng dụng nào của CNTT và truyề..."
+  },
+  {
+    "id": 86,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thách thức đối với vấn đề an ninh lương thực là:",
+    "answer": "A. Thiếu lương thực và thiếu dinh dưỡng",
+    "options": [
+      "A. Thiếu lương thực và thiếu dinh dưỡng",
+      "B. Giá cả tăng",
+      "C. Biến đổi khí hậu",
+      "D. Tát cả các ý trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thách thức đối với vấn đề an n...",
+    "memory_hook": "💡 Mẹo nhớ: Thách thức đối với vấn đề an n..."
+  },
+  {
+    "id": 87,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Nhiệm vụ của các quốc gia để khuyến khích CNTT ứng dụng trong nông nghiệp là gì?",
+    "answer": "A. Hỗ trợ nông dân nghèo các tài sản và dịch vụ ICT",
+    "options": [
+      "A. Hỗ trợ nông dân nghèo các tài sản và dịch vụ ICT",
+      "B. Khai thác ICT một cách hiệu quả",
+      "C. Cân bằng phát triển các dịch vụ công nghiệp, nông nghiệp, du lịch",
+      "D. Đầu tư cơ sở vật chất trang thiết bị cho các doanh nghiệp hoạt động trong lĩnh vực nông nghiệp"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Nhiệm vụ của các quốc gia để k...",
+    "memory_hook": "💡 Mẹo nhớ: Nhiệm vụ của các quốc gia để k..."
+  },
+  {
+    "id": 88,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Các chiến lược để tăng năng suất nông nghiệp của các hộ sản xuất nhỏ là:",
+    "answer": "A. Cải tiến công tác chọn giống, sử dụng giống ngắn ngày thay cho những giống dài ngày",
+    "options": [
+      "A. Cải tiến công tác chọn giống, sử dụng giống ngắn ngày thay cho những giống dài ngày",
+      "B. Quản lý thủy lợi, công nghệ sinh học, quản lý sâu bệnh và đánh giá đất, cải thiện chất dinh dưỡng và quản lý đất đai, cải thiện thị trường và",
+      "C. Sử dụng phân bón, thuốc trừ sâu hữu cơ",
+      "D. Lựa chọn cây trồng cho sản phẩm có giá trị dinh dưỡng cao"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các chiến lược để tăng năng su...",
+    "memory_hook": "💡 Mẹo nhớ: Các chiến lược để tăng năng su..."
+  },
+  {
+    "id": 89,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Ở cấp quốc gia hoặc khu vực các mô hình được tạo ra từ bản đồ đất kỹ thuật số có thể được sử dụng để:",
+    "answer": "A. Cải thiện việc lựa chọn cây trồng và giống",
+    "options": [
+      "A. Cải thiện việc lựa chọn cây trồng và giống",
+      "B. Sử dụng trong các hệ thống cảnh báo sớm, cho phép các nhà hoạch định chính sách có thêm thời gian để phản ứng trước những thiếu hụt ở thị trường trong",
+      "C. Các nhà khí hậu học, nhà thủy văn, nhà hoạch định cây trồng dự đoán chính xác hơn các tác động của biến đổi khí hậu hoặc công nghệ mới đến sản xuất thực",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ở cấp quốc gia hoặc khu vực cá...",
+    "memory_hook": "💡 Mẹo nhớ: Ở cấp quốc gia hoặc khu vực cá..."
+  },
+  {
+    "id": 90,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vai trò của nông nghiệp",
+    "answer": "A. Nông nghiệp là 1 lĩnh vực quan trọng cho sự tăng trưởng bền vững của các nước đang phát triển, đặc biệt là các nước nông nghiệp như ở các nước cận Sahara và Châu Phi",
+    "options": [
+      "A. Nông nghiệp là 1 lĩnh vực quan trọng cho sự tăng trưởng bền vững của các nước đang phát triển, đặc biệt là các nước nông nghiệp như ở các nước cận Sahara và Châu Phi",
+      "B. Nông nghiệp là một lĩnh vực cung cấp cho việc làm cho phần lớn lao động ở nông thôn",
+      "C. Nông nghiệp có vai trò cung cấp nguồn lương thực",
+      "D. Tất cả các ý trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Vai trò của nông nghiệp...",
+    "memory_hook": "💡 Mẹo nhớ: Vai trò của nông nghiệp..."
+  },
+  {
+    "id": 91,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Quản lý nitơ thành công có ý nghĩa ntn?",
+    "answer": "A. Cung cấp đủ nitơ cho cây trồng để tối ưu hóa năng suát và lợi nhuận trong khi giảm thiệt hại cho nước và không khí",
+    "options": [
+      "A. Cung cấp đủ nitơ cho cây trồng để tối ưu hóa năng suát và lợi nhuận trong khi giảm thiệt hại cho nước và không khí",
+      "B. Làm giảm hàm lượng cacbon trong đất",
+      "C. Cả 2 đáp án trên đều đúng",
+      "D. Cả 2 đáp án trên đều sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Quản lý nitơ thành công có ý n...",
+    "memory_hook": "💡 Mẹo nhớ: Quản lý nitơ thành công có ý n..."
+  },
+  {
+    "id": 92,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ý nghĩa của việc quản lý dinh dưỡng tối ưu là:",
+    "answer": "A. Tăng năng suất, cải thiện sức khỏe đất",
+    "options": [
+      "A. Tăng năng suất, cải thiện sức khỏe đất",
+      "B. Làm giảm chi phí đầu tư vào phân bón",
+      "C. Hạn chế sản xuất sinh khối cây trồng và làm giảm hàm lượng cacbon",
+      "D. Cả 2 đáp án A,B đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ý nghĩa của việc quản lý dinh ...",
+    "memory_hook": "💡 Mẹo nhớ: Ý nghĩa của việc quản lý dinh ..."
+  },
+  {
+    "id": 93,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Công nghệ cảm biến nitơ được sử dụng để:",
+    "answer": "A. Quản lý chất dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng",
+    "options": [
+      "A. Quản lý chất dinh dưỡng và ngăn chặn việc lạm dụng hoặc quá ít phân bón ở từng cánh đồng và cây trồng",
+      "B. Quản lý chất dinh dưỡng của cây trồng vật nuôi",
+      "C. Lập bản đồ đất kỹ thuật số",
+      "D. Tất cả các phương án trên đều sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công nghệ cảm biến nitơ được s...",
+    "memory_hook": "💡 Mẹo nhớ: Công nghệ cảm biến nitơ được s..."
+  },
+  {
+    "id": 94,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Hàm lượng cacbon hữu cơ trong đất có liên quan như thế nào với năng suất cây trồng?",
+    "answer": "A. Hàm lượng cacbon hữu cơ trong đất cao là rất quan trọng đối với năng suất nông nghiệp và bảo tồn môi trường",
+    "options": [
+      "A. Hàm lượng cacbon hữu cơ trong đất cao là rất quan trọng đối với năng suất nông nghiệp và bảo tồn môi trường",
+      "B. Hàm lượng cacbon hữu cơ trong đất cao sẽ làm giảm năng suất cây trồng và",
+      "C. Hàm lượng cacbon hữu cơ trong đất thấp sẽ làm giảm năng suất cây trồng",
+      "D. Hàm lượng cacbon hữu cơ trong đất thấp sẽ làm tăng năng suất cây trồng và"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Hàm lượng cacbon hữu cơ trong ...",
+    "memory_hook": "💡 Mẹo nhớ: Hàm lượng cacbon hữu cơ trong ..."
+  },
+  {
+    "id": 95,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Các yếu tố góp phần làm giảm năng suất trong nông nghiệp là:",
+    "answer": "A. Sự xâm nhập của sâu bệnh và các tác nhân gây bệnh, cơ sở hạn tầng nghèo nàn, mất đất và suy thoái, ngập úng và nhiễm mặn, tác dộng của biến đổi khí hậu, thiếu cơ sở lưu trữ và thị trường yếu",
+    "options": [
+      "A. Sự xâm nhập của sâu bệnh và các tác nhân gây bệnh, cơ sở hạn tầng nghèo nàn, mất đất và suy thoái, ngập úng và nhiễm mặn, tác dộng của biến đổi khí hậu, thiếu cơ sở lưu trữ và thị trường yếu",
+      "B. Nhu cầu về lương thực và thịt ngày càng tăng",
+      "C. Nguồn nhân lực làm việc trong lĩnh vực nông nghiệp ngày càng giảm",
+      "D. Thị trường tiêu thụ sản phẩm không ổn định"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các yếu tố góp phần làm giảm n...",
+    "memory_hook": "💡 Mẹo nhớ: Các yếu tố góp phần làm giảm n..."
+  },
+  {
+    "id": 96,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Canh tác chính xác cung cấp những thông tin gì giúp người nông dân đưa ra quyết định quản lý và sản xuất phù hợp",
+    "answer": "A. Thông tin về đất bao gồm: độ sâu, loại đất, quản lý dư lượng và chất hữu cơ",
+    "options": [
+      "A. Thông tin về đất bao gồm: độ sâu, loại đất, quản lý dư lượng và chất hữu cơ",
+      "B. Thông tin về hạt giống và ngày thu hoạch: ngày trồng và luân canh, mật độ và độ sâu trồng, ngày thu",
+      "C. Cả A và B đều đúng",
+      "D. A đúng, B sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Canh tác chính xác cung cấp nh...",
+    "memory_hook": "💡 Mẹo nhớ: Canh tác chính xác cung cấp nh..."
+  },
+  {
+    "id": 97,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Canh tác chính xác có thể được thực hiện",
+    "answer": "A. Mạng cảm biến không dây ( WSN)",
+    "options": [
+      "A. Mạng cảm biến không dây ( WSN)",
+      "B. Công nghệ vệ tinh",
+      "C. Cả 2 đáp án trên đều đúng",
+      "D. Cả 2 đáp án trên đều sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Canh tác chính xác có thể được...",
+    "memory_hook": "💡 Mẹo nhớ: Canh tác chính xác có thể được..."
+  },
+  {
+    "id": 98,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Việc thiết kế và thực hiện WSN đòi hỏi những tính năng quan trọng nào?",
+    "answer": "A. Các nút sẽ hoạt động liên tục không cần bảo dưỡng ít nhất 1 mùa vụ (hoặc 1- 6 tháng)",
+    "options": [
+      "A. Các nút sẽ hoạt động liên tục không cần bảo dưỡng ít nhất 1 mùa vụ (hoặc 1- 6 tháng)",
+      "B. Chịu được điều kiện môi trường khắc nghiệt như gió mùa và cái nóng tột độ",
+      "C. Tự động phát hiện các nút đã xóa hoặc mới đến và điều chỉnh tuyến đường",
+      "D. Tất cả các đáp án trên đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Việc thiết kế và thực hiện WSN...",
+    "memory_hook": "💡 Mẹo nhớ: Việc thiết kế và thực hiện WSN..."
+  },
+  {
+    "id": 99,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Mạng cảm biến không dây (WSN) có thể được ứng dụng vào đâu?",
+    "answer": "A. Kiểm tra chất lượng nước và canh tác chính xác",
+    "options": [
+      "A. Kiểm tra chất lượng nước và canh tác chính xác",
+      "B. Quản lý thiên tai và đánh giá môi trường",
+      "C. Phát hiện hoạt động của núi lửa",
+      "D. Tất cả các phương án trên đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mạng cảm biến không dây (WSN) ...",
+    "memory_hook": "💡 Mẹo nhớ: Mạng cảm biến không dây (WSN) ..."
+  },
+  {
+    "id": 100,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Công nghệ vệ tinh sử dụng những công nghệ nào sau đây:",
+    "answer": "A. GPS",
+    "options": [
+      "A. GPS",
+      "B. GPS, GIS",
+      "C. GIS và công nghệ tỷ lệ biến đổi",
+      "D. GPS, GIS và công nghệ tỷ lệ biến đổi"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công nghệ vệ tinh sử dụng nhữn...",
+    "memory_hook": "💡 Mẹo nhớ: Công nghệ vệ tinh sử dụng nhữn..."
+  },
+  {
+    "id": 101,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Điền vào chỗ trống: hệ thống định vị toàn cầu ( GPS), radio, điện thoại di động, bản đồ đất kỹ thuật số và các loại ICT khác cung cấp cho …. Thông tin để sử dụng công nghệ sinh lý một cách thích hợp.",
+    "answer": "A. Nông dân",
+    "options": [
+      "A. Nông dân",
+      "B. Chính phủ",
+      "C. Đối tác",
+      "D. Nhà nghiên cứu nông nghiệp"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Điền vào chỗ trống: hệ thống đ...",
+    "memory_hook": "💡 Mẹo nhớ: Điền vào chỗ trống: hệ thống đ..."
+  },
+  {
+    "id": 102,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Công cụ thu thập dữ liệu nông nghiệp là:",
+    "answer": "A. Geographical information systems (GIS) và Global positioning system (GPS)",
+    "options": [
+      "A. Geographical information systems (GIS) và Global positioning system (GPS)",
+      "B. Mô hình không gian ( Spatial modeling)",
+      "C. Wifi",
+      "D. Hệ quản lý tri thức ( Knowledge management system)"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ thu thập dữ liệu nông ...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ thu thập dữ liệu nông ..."
+  },
+  {
+    "id": 103,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Công cụ được sử dụng để trong quản lýcô thủy lợi là: SMS a) b) c) d) Geographical information systems ( GIS) Global positioning system (GPS) WIFI và SMS Tất cả phương áo trên",
+    "answer": "A. Máy ảnh GPS",
+    "options": [
+      "A. Máy ảnh GPS",
+      "B. LiDAR",
+      "C. Digital orthophoto quads (DOQ)",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ được sử dụng để trong ...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ được sử dụng để trong ..."
+  },
+  {
+    "id": 104,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Các công nghệ khai thác dữ liệu, các hệ thống hỗ trợ quyết định và phần mềm mô hình hóa giúp cho chính phủ hoặc các đối tác phát triển",
+    "answer": "A. Biết nông dân đang sử dụng các công nghệ tăng cường năng suất nào",
+    "options": [
+      "A. Biết nông dân đang sử dụng các công nghệ tăng cường năng suất nào",
+      "B. Có khả năng hiểu các tác động của những công nghệ tăng cường năng suất mà nông dân",
+      "C. Sử dụng công nghệ sinh lý một cách thích hợp",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các công nghệ khai thác dữ liệ...",
+    "memory_hook": "💡 Mẹo nhớ: Các công nghệ khai thác dữ liệ..."
+  },
+  {
+    "id": 105,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Công cụ phân tích dữ liệu là:",
+    "answer": "A. Laster scanning or light detetion and ranging ( LiDAR)",
+    "options": [
+      "A. Laster scanning or light detetion and ranging ( LiDAR)",
+      "B. Mô hình không gian ( spatial modeling) và khai phá dữ liệu ( data",
+      "C. Geographical information systems ( GIS)",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ phân tích dữ liệu là:...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ phân tích dữ liệu là:..."
+  },
+  {
+    "id": 106,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT có thể giúp ngăn ngừa thiệt hại do dịch và sâu bệnh do: Tất cả các công cụ trên",
+    "answer": "A. dụng trong BVTV ICT giúp nông dân giảm hoặc sử dụng hiệu quả hơn tổng lượng thuốc trừ sâu được sử",
+    "options": [
+      "A. dụng trong BVTV ICT giúp nông dân giảm hoặc sử dụng hiệu quả hơn tổng lượng thuốc trừ sâu được sử",
+      "B. cho động vật bị bệnh hoặc xác định sự bùng phát ICT giúp những người chăn gia súc và ngư dân dành tài nguyên và thời gian để điều trị",
+      "C. bảo vệ cây trồng, động vật và sinh kế của họ tốt hơn ICT giúp các nhà sản xuất có thể xác định, theo dõi và bảo vệ cây trồng, động vật và",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT có thể giúp ngăn ngừa thiệ...",
+    "memory_hook": "💡 Mẹo nhớ: ICT có thể giúp ngăn ngừa thiệ..."
+  },
+  {
+    "id": 107,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT có thể được sử dụng trong thành phấn nào có dưới đây liên quan đến kiến thức nông nghiệp và hệ thống thông tin? Tất cả các phương án trên",
+    "answer": "A. Hệ thống nghiên cứu và chia sẻ kiến thức",
+    "options": [
+      "A. Hệ thống nghiên cứu và chia sẻ kiến thức",
+      "B. Dịch vụ tư vấn",
+      "C. E-learning",
+      "D. Trong cả 3 thành phần trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT có thể được sử dụng trong ...",
+    "memory_hook": "💡 Mẹo nhớ: ICT có thể được sử dụng trong ..."
+  },
+  {
+    "id": 108,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Điền vào chỗ trống: &hellip, &hellip, đã làm cho quá trình nghiên cứu nông nghiệp và các mối quan hệ đối tác được hình thành, duy trì và hướng tới các mục tiêu phát",
+    "answer": "A. Hệ thống nghiên cứu và chia sẻ kiến thức",
+    "options": [
+      "A. Hệ thống nghiên cứu và chia sẻ kiến thức",
+      "B. Dịch vụ tư vấn",
+      "C. E-learning",
+      "D. ICT"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Điền vào chỗ trống: &hellip, &...",
+    "memory_hook": "💡 Mẹo nhớ: Điền vào chỗ trống: &hellip, &..."
+  },
+  {
+    "id": 109,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Nghiên cứu nông nghiệp là 1 hoạt động quan trọng để:",
+    "answer": "A. Cải thiện năng suất và khả năng duy trì của ngành nông nghiệp",
+    "options": [
+      "A. Cải thiện năng suất và khả năng duy trì của ngành nông nghiệp",
+      "B. Thúc đẩy sự phát triển của hoạt động khoa học công nghệ",
+      "C. Làm cho quy mô ngành nông nghiệp trở nên toàn diện hơn",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Nghiên cứu nông nghiệp là 1 ho...",
+    "memory_hook": "💡 Mẹo nhớ: Nghiên cứu nông nghiệp là 1 ho..."
+  },
+  {
+    "id": 110,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vai trò của ICT với nghiên cứu nông nghiệp?",
+    "answer": "A. ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với các bên liên quan và hiểu nhu cầu",
+    "options": [
+      "A. ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với các bên liên quan và hiểu nhu cầu",
+      "B. Thu thập và phân tích dữ liệu nghiên cứu",
+      "C. Là công cụ chia sẻ tri thức trong nghiên cứu",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Vai trò của ICT với nghiên cứu...",
+    "memory_hook": "💡 Mẹo nhớ: Vai trò của ICT với nghiên cứu..."
+  },
+  {
+    "id": 111,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ứng dụng giúp thu thập dữ liệu khảo sát nông thôn là: Phương án A, B",
+    "answer": "A. Hệ quản lý tri thức (Knowledge managenment system)",
+    "options": [
+      "A. Hệ quản lý tri thức (Knowledge managenment system)",
+      "B. iFormBuilder",
+      "C. GenStat",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ứng dụng giúp thu thập dữ liệu...",
+    "memory_hook": "💡 Mẹo nhớ: Ứng dụng giúp thu thập dữ liệu..."
+  },
+  {
+    "id": 112,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Ứng dụng được sử dụng để phân tích dữ liệu VERCON",
+    "answer": "A. GenStat",
+    "options": [
+      "A. GenStat",
+      "B. Wiki",
+      "C. iFormBuilder",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ứng dụng được sử dụng để phân ...",
+    "memory_hook": "💡 Mẹo nhớ: Ứng dụng được sử dụng để phân ..."
+  },
+  {
+    "id": 113,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Một số ứng dụng ICT hiện đại nhất trong phân tích dữ liệu là: Google Driver",
+    "answer": "A. Hệ thống quản lý nội dung và nhắn tin tức thời",
+    "options": [
+      "A. Hệ thống quản lý nội dung và nhắn tin tức thời",
+      "B. Wiki",
+      "C. Mô hình hóa, mô phỏng, trực quan hóa và điện toán",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Một số ứng dụng ICT hiện đại n...",
+    "memory_hook": "💡 Mẹo nhớ: Một số ứng dụng ICT hiện đại n..."
+  },
+  {
+    "id": 114,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Thay vì thực hiện thu thập dữ liệu thu thập bằng tay hoặc khảo sát trên giấy, các nhà nghiên cứu có thể thu thập dữ liệu thông qua:",
+    "answer": "A. SMS hoặc các công cụ thu thập dữ liệu kỹ thuật số di",
+    "options": [
+      "A. SMS hoặc các công cụ thu thập dữ liệu kỹ thuật số di",
+      "B. Thẻ nhận dạng tần số vô tuyến (RFID)",
+      "C. Radio",
+      "D."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thay vì thực hiện thu thập dữ ...",
+    "memory_hook": "💡 Mẹo nhớ: Thay vì thực hiện thu thập dữ ..."
+  },
+  {
+    "id": 115,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Các nhà nghiên cứu sử dụng ICT để mở rộng giao tiếp và chia sẻ tri thức trong giai đoạn nào của quá trình nghiên cứu Blog",
+    "answer": "A. Giai đoạn lập kế hoạch nghiên cứu",
+    "options": [
+      "A. Giai đoạn lập kế hoạch nghiên cứu",
+      "B. Giai đoạn thực hiện nghiên cứu",
+      "C. Giai đoạn phổ biến kết quả nghiên cứu",
+      "D. Trong suốt quá trình nghiên cứu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các nhà nghiên cứu sử dụng ICT...",
+    "memory_hook": "💡 Mẹo nhớ: Các nhà nghiên cứu sử dụng ICT..."
+  },
+  {
+    "id": 116,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Điền vào chỗ trống: Ngoài việc thu thập dữ liệu chính, các nhà nghiên cứu thường dựa vào….để hoàn thành các phân tích của họ",
+    "answer": "A. Các công cụ thu thập dữ liệu",
+    "options": [
+      "A. Các công cụ thu thập dữ liệu",
+      "B. Các công cụ phân tích dữ liệu",
+      "C. Dữ liệu thứ cấp",
+      "D. Mạng nội bộ"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Điền vào chỗ trống: Ngoài việc...",
+    "memory_hook": "💡 Mẹo nhớ: Điền vào chỗ trống: Ngoài việc..."
+  },
+  {
+    "id": 117,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT giúp các tổ chức nghiên cứu dễ dàng liên kết với",
+    "answer": "A. Quản trị viên nghiên cứu và nhà hoạch định chính sách",
+    "options": [
+      "A. Quản trị viên nghiên cứu và nhà hoạch định chính sách",
+      "B. Nhóm sản xuất và chuyên gia kỹ thuật",
+      "C. Nông dân",
+      "D. Nhóm sản xuất, chuyên gia kỹ thuật, khu vực tư nhân, quản trị viên nghiên cứu và nhà hoạch định"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT giúp các tổ chức nghiên cứ...",
+    "memory_hook": "💡 Mẹo nhớ: ICT giúp các tổ chức nghiên cứ..."
+  },
+  {
+    "id": 118,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Điền vào chỗ trống: Công nghệ….khiến việc lưu trữ và chia sẻ dữ liệu và thông tin trở nên ít tốn kém hơn",
+    "answer": "A. Thu thập thông tin",
+    "options": [
+      "A. Thu thập thông tin",
+      "B. Xử lý dữ liệu",
+      "C. Không dây",
+      "D. Lưu trữ đám mây"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Điền vào chỗ trống: Công nghệ…...",
+    "memory_hook": "💡 Mẹo nhớ: Điền vào chỗ trống: Công nghệ…..."
+  },
+  {
+    "id": 119,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Một trong những khoản đầu tư hữu ích nhất mà một tổ chức nghiên cứu nông nghiệp có thể thực hiện là:",
+    "answer": "A. Đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số",
+    "options": [
+      "A. Đầu tư vào việc tổ chức và cung cấp quyền truy cập vào tài nguyên thông tin và dữ liệu số",
+      "B. Đầu tư mua sắm trang thiết bị phục vụ nghiên cứu",
+      "C. Đầu tư vào các công cụ thu thập dữ liệu",
+      "D. Đầu tư vào các công cụ phân tích dữ liệuve"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Một trong những khoản đầu tư h...",
+    "memory_hook": "💡 Mẹo nhớ: Một trong những khoản đầu tư h..."
+  },
+  {
+    "id": 120,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Chức năng của các công nghệ và thiết bị ICT trong dịch vụ tư vấn nông thôn là:",
+    "answer": "A. Phân phối hoặc cung cấp quyền truy cập thông tin: xác định nhu cầu thông tin thích hợp với người dùng nông thôn: định dạng dễ hiểu,",
+    "options": [
+      "A. Phân phối hoặc cung cấp quyền truy cập thông tin: xác định nhu cầu thông tin thích hợp với người dùng nông thôn: định dạng dễ hiểu,",
+      "B. Tổ chức cơ sở tri thức cho các dịch vụ tư vấn và khuyến nông về công nghệ, tài liệu vốn đang phân tán, nhiều định dạng",
+      "C. Kết nối mọi người vào mạng cục bộ, khu vực, toàn cầu để thúc đẩy các phương pháp hợp tác và liên ngành, tăng sức mạnh tiếng nói cho cộng",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chức năng của các công nghệ và...",
+    "memory_hook": "💡 Mẹo nhớ: Chức năng của các công nghệ và..."
+  },
+  {
+    "id": 121,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Vai trò của các ICT với các dịch vụ tư vấn và khuyến nông gồm:",
+    "answer": "A. Thông báo cho đại lý khuyến nông và nhà cung cấp dịch",
+    "options": [
+      "A. Thông báo cho đại lý khuyến nông và nhà cung cấp dịch",
+      "B. Sử dụng radio và video để tiếp cận nông dân",
+      "C. Làm cho thông tin có thể truy cập thông qua điện",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Vai trò của các ICT với các dị...",
+    "memory_hook": "💡 Mẹo nhớ: Vai trò của các ICT với các dị..."
+  },
+  {
+    "id": 122,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chọn phát biểu đúng :",
+    "answer": "A. ICT giúp chia sẻ và khai thác kiến thức địa phương",
+    "options": [
+      "A. ICT giúp chia sẻ và khai thác kiến thức địa phương",
+      "B. ICT giúp huy động và xây dựng tài liệu kiến thức bản địa",
+      "C. ICT giúp bảo tồn và chia sẻ kiến thức của nông dân",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chọn phát biểu đúng :...",
+    "memory_hook": "💡 Mẹo nhớ: Chọn phát biểu đúng :..."
+  },
+  {
+    "id": 123,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT đang tích hợp các dịch vụ tư vấn nông thông qua các kênh:",
+    "answer": "A. Radio. TV, video, bản in, thư viện",
+    "options": [
+      "A. Radio. TV, video, bản in, thư viện",
+      "B. In nhắn văn bản/ video",
+      "C. Internet, mobile",
+      "D. Tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT đang tích hợp các dịch vụ ...",
+    "memory_hook": "💡 Mẹo nhớ: ICT đang tích hợp các dịch vụ ..."
+  },
+  {
+    "id": 124,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Các dịch vụ tư vấn nông thôn truyền thống thường được thực hiện thông qua:",
+    "answer": "A. Radio, TV, video, bản in, thư viện",
+    "options": [
+      "A. Radio, TV, video, bản in, thư viện",
+      "B. Radio, TV, tin nhắn văn bản/ video",
+      "C. TV, thư viện, internet",
+      "D. Internet, mobile"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Các dịch vụ tư vấn nông thôn t...",
+    "memory_hook": "💡 Mẹo nhớ: Các dịch vụ tư vấn nông thôn t..."
+  },
+  {
+    "id": 125,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Điền vào chỗ trống: Nhờ có ICT, dịch vụ tư vấn có thế khai thác phạm vi chuyên môn …và cung cấp lời khuyên….",
+    "answer": "A. Rộng hơn/cụ thể, chính xác hơn",
+    "options": [
+      "A. Rộng hơn/cụ thể, chính xác hơn",
+      "B. Hẹp hơn/ chính xác hơn",
+      "C. Rộng hơn/ tổng quát hơn",
+      "D. Hẹp/ cụ thể hơn"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Điền vào chỗ trống: Nhờ có ICT...",
+    "memory_hook": "💡 Mẹo nhớ: Điền vào chỗ trống: Nhờ có ICT..."
+  },
+  {
+    "id": 126,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "VERCON là gì?",
+    "answer": "A. Mạng truyền thông nghiên cứu và khuyến nông ảo",
+    "options": [
+      "A. Mạng truyền thông nghiên cứu và khuyến nông ảo",
+      "B. Là 1 hệ thống e- learning",
+      "C. Là công cụ phân tích dữ liệu được sử dụng trong nghiên cứu nông",
+      "D. Tất cả sai"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của VERCON là gì?...",
+    "memory_hook": "💡 Mẹo nhớ: VERCON là gì?..."
+  },
+  {
+    "id": 127,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Tăng năng suất nông nghiệp théo cách thông minh thích ứng khí hậu đòi hỏi phải đầu tư liên tục vào…",
+    "answer": "A. Phát triển nguồn nhân lực trong nông nghiệp",
+    "options": [
+      "A. Phát triển nguồn nhân lực trong nông nghiệp",
+      "B. Phát triển nguồn nhân lực ngành công nghệ thông tin",
+      "C. Hệ thống giáo dục chính quy",
+      "D. Hệ thống giáo dục không chính quy"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Tăng năng suất nông nghiệp thé...",
+    "memory_hook": "💡 Mẹo nhớ: Tăng năng suất nông nghiệp thé..."
+  },
+  {
+    "id": 128,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ưu điểm của học tập điện tử (e-learning) là:",
+    "answer": "A. Nội dung có thể được cập nhật nhanh chóng và đáp ứng như càu thay đổi nhanh chóng",
+    "options": [
+      "A. Nội dung có thể được cập nhật nhanh chóng và đáp ứng như càu thay đổi nhanh chóng",
+      "B. Cung cấp các phương pháp mới, tập trung vào người học",
+      "C. Giúp duy trì chất lượng dễ dàng hơn bằng cách hỗ trợ các cơ chế phản hồi và đảm bảo các quy trình kiềm",
+      "D. Tất cả phương án trên đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ưu điểm của học tập điện tử (e...",
+    "memory_hook": "💡 Mẹo nhớ: Ưu điểm của học tập điện tử (e..."
+  },
+  {
+    "id": 129,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "L3F là gì?",
+    "answer": "A. Một hệ thống tư vấn khuyến nông ảo",
+    "options": [
+      "A. Một hệ thống tư vấn khuyến nông ảo",
+      "B. Một ứng dụng học tập từ xa mở, được xây dựng bởi Commonwealth of Learning",
+      "C. Hệ thống quản lý tin tức công nghiệp",
+      "D. Một mạng lưới phân tán, sử dụng thiết bị di động để thu thập và phổ biến thông tin"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của L3F là gì?...",
+    "memory_hook": "💡 Mẹo nhớ: L3F là gì?..."
+  },
+  {
+    "id": 130,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công Cụ dodge took dùng để làm gì?",
+    "answer": "A. A Tạo vết xước",
+    "options": [
+      "A. A Tạo vết xước",
+      "B. B tạo độ sáng",
+      "C. C tạo độ mờ.",
+      "D. D Tạo độ sắc nét cho vùng ảnh"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công Cụ dodge took dùng để làm...",
+    "memory_hook": "💡 Mẹo nhớ: Công Cụ dodge took dùng để làm..."
+  },
+  {
+    "id": 131,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Kiểu tệp nào sau đây không phải là tệp dữ liệu RASTER JPEG",
+    "answer": "A. PNG",
+    "options": [
+      "A. PNG",
+      "B. SHP",
+      "C. BMP"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Kiểu tệp nào sau đây không phả...",
+    "memory_hook": "💡 Mẹo nhớ: Kiểu tệp nào sau đây không phả..."
+  },
+  {
+    "id": 132,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "để bật/tắt tools box ta chọn lệnh?",
+    "answer": "A. tayer\\tool box",
+    "options": [
+      "A. tayer\\tool box",
+      "B. file\\tool box",
+      "C. window\\tool box ( đúng)",
+      "D. view\\tool box"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của để bật/tắt tools box ta chọn l...",
+    "memory_hook": "💡 Mẹo nhớ: để bật/tắt tools box ta chọn l..."
+  },
+  {
+    "id": 133,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Tổ hợp phím tắt ctrl+n trong Photoshop dùng để làm gì?",
+    "answer": "A. Đóng tiệp tin đang mở",
+    "options": [
+      "A. Đóng tiệp tin đang mở",
+      "B. B lưu tệp tin",
+      "C. C Tạo tiệp tin mới",
+      "D. D Mở tệp tin ảnh đã có trong máy tính"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Tổ hợp phím tắt ctrl+n trong P...",
+    "memory_hook": "💡 Mẹo nhớ: Tổ hợp phím tắt ctrl+n trong P..."
+  },
+  {
+    "id": 134,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Mạng cầu bến không dây WSN là gì?",
+    "answer": "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
+    "options": [
+      "A. Là các thiết bị được cắm vào để xác định độ ẩm của đất",
+      "B. Là chương trình Ứng dụng người nông dân đăng ký sử dụng trên điện thoại để biết giá của nông sản hằng ngày",
+      "C. Là một nhóm các thiết bị cảm biến nhỏ hoặc các nút",
+      "D. đáp án dài nhất là khoanh nhé."
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mạng cầu bến không dây WSN là ...",
+    "memory_hook": "💡 Mẹo nhớ: Mạng cầu bến không dây WSN là ..."
+  },
+  {
+    "id": 135,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Mã máu #FFFFFF là mã của màu gì? trong photoshop là:",
+    "answer": "A. White",
+    "options": [
+      "A. White",
+      "B. Black",
+      "C. Green",
+      "D. Blue"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mã máu #FFFFFF là mã của màu g...",
+    "memory_hook": "💡 Mẹo nhớ: Mã máu #FFFFFF là mã của màu g..."
+  },
+  {
+    "id": 136,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Để xóa bỏ vùng ranh giới không cần thiết giữa các vùng liên kề có cùng tính chất, chúng ta sử dụng kĩ thuật phân tích nào? ( A hoặc C- Các em cùng tìm hiểu rồi báo lại anh đáp án nha)",
+    "answer": "A. phép phân tích chia",
+    "options": [
+      "A. phép phân tích chia",
+      "B. phép phân tích hoà tan",
+      "C. phép phân tích loại bỏ",
+      "D. phép phân tích cắt"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Để xóa bỏ vùng ranh giới không...",
+    "memory_hook": "💡 Mẹo nhớ: Để xóa bỏ vùng ranh giới không..."
+  },
+  {
+    "id": 137,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT đang tích hợp vào các dịch vụ tư vấn nông thôn qua các kênh?",
+    "answer": "A. A Tin nhắn văn bản/ video",
+    "options": [
+      "A. A Tin nhắn văn bản/ video",
+      "B. B Internet/ mobile",
+      "C. C radio/ tv/ video/ bản in/ thư viện",
+      "D. D tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT đang tích hợp vào các dịch...",
+    "memory_hook": "💡 Mẹo nhớ: ICT đang tích hợp vào các dịch..."
+  },
+  {
+    "id": 138,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML để chèn âm thanh vào trang Web ta dùng thẻ?",
+    "answer": "A. A <bg-sound>",
+    "options": [
+      "A. A <bg-sound>",
+      "B. B <sound>",
+      "C. C <blackground-sound>",
+      "D. D <bgsound>"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML để chèn âm thanh và...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML để chèn âm thanh và..."
+  },
+  {
+    "id": 139,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "bộ công cụ marquee tool có thể tạo vùng chọn theo:",
+    "answer": "A. A hình chữ nhật",
+    "options": [
+      "A. A hình chữ nhật",
+      "B. B hình vuông",
+      "C. C hình tròn",
+      "D. D tất cả đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của bộ công cụ marquee tool có thể...",
+    "memory_hook": "💡 Mẹo nhớ: bộ công cụ marquee tool có thể..."
+  },
+  {
+    "id": 140,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Menu nào để thao tác với các lớp ảnh",
+    "answer": "A. A View",
+    "options": [
+      "A. A View",
+      "B. B window",
+      "C. C file",
+      "D. D layer"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Menu nào để thao tác với các l...",
+    "memory_hook": "💡 Mẹo nhớ: Menu nào để thao tác với các l..."
+  },
+  {
+    "id": 141,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Với múi chiều 3 độ thì bề mặt trái đất được chia thành bao nhiêu múi ( tìm hiểu thêm cho anh- k chắc chắn)",
+    "answer": "A. 120 múi",
+    "options": [
+      "A. 120 múi",
+      "B. 30 múi",
+      "C. 90 múi",
+      "D. 60 múi"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Với múi chiều 3 độ thì bề mặt ...",
+    "memory_hook": "💡 Mẹo nhớ: Với múi chiều 3 độ thì bề mặt ..."
+  },
+  {
+    "id": 142,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng stroke tạo hiệu ứng gì cho lớp ảnh ?",
+    "answer": "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+    "options": [
+      "A. Tạo hiệu ứng phủ màu theo mẫu hình cho phần ảnh của lớp",
+      "B. Tạo hiệu ứng phủ màu trơn/trăng cho phần ảnh của lớp",
+      "C. Tạo hiệu đường viền cho phần ảnh của lớp",
+      "D. Tạo hiệu ứng phủ màu chuyển cho phần ảnh của lớp"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chức năng stroke tạo hiệu ứng ...",
+    "memory_hook": "💡 Mẹo nhớ: Chức năng stroke tạo hiệu ứng ..."
+  },
+  {
+    "id": 143,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "chúc năng Inner shadow để tạo hiệu ứng gì cho lớp ảnh",
+    "answer": "A. tạo hiệu ứng đổ bóng bên phía ngoài phần ảnh của lớp",
+    "options": [
+      "A. tạo hiệu ứng đổ bóng bên phía ngoài phần ảnh của lớp",
+      "B. Tạo hiệu ứng bóng đổ bên trong phần ảnh của lớp",
+      "C. Tạo hiệu ứng quầng sáng toả ra bên ngoài phần ảnh của lớp",
+      "D. Tạo hiệu ứng phủ màu chuyển cho lớp ảnh"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của chúc năng Inner shadow để tạo ...",
+    "memory_hook": "💡 Mẹo nhớ: chúc năng Inner shadow để tạo ..."
+  },
+  {
+    "id": 144,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "nông nghiệp (haycanh tác) chính xác là gì",
+    "answer": "A. nuôi trồng theo đúng mật độ/ khoảng cách yêu cầu",
+    "options": [
+      "A. nuôi trồng theo đúng mật độ/ khoảng cách yêu cầu",
+      "B. Thông tin vùng đất cụ thể cho phép nhà sản xuất đưa ra quyết định quản lý lĩnh vực riêng biệt về khu vực",
+      "C. Sử dụng phân bón, thuốc bảo vệ thực vật hữu cơ",
+      "D. Gồm tất cả các phương án trên"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của nông nghiệp (haycanh tác) chín...",
+    "memory_hook": "💡 Mẹo nhớ: nông nghiệp (haycanh tác) chín..."
+  },
+  {
+    "id": 145,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "là mã màu của màu gì?",
+    "answer": "A. Green",
+    "options": [
+      "A. Green",
+      "B. Blue",
+      "C. Whrite",
+      "D. Black"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của là mã màu của màu gì?...",
+    "memory_hook": "💡 Mẹo nhớ: là mã màu của màu gì?..."
+  },
+  {
+    "id": 146,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Công cụ Burn tool dùng để làm gì?",
+    "answer": "A. Tạo độ tối",
+    "options": [
+      "A. Tạo độ tối",
+      "B. Tạo độ sắc nét cho vùng ảnh",
+      "C. Tạo viết xước",
+      "D. tạo độ mờ"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Công cụ Burn tool dùng để làm ...",
+    "memory_hook": "💡 Mẹo nhớ: Công cụ Burn tool dùng để làm ..."
+  },
+  {
+    "id": 147,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "ICT rất quan trọng trong việc phổ biến lời khuyên bảo vệ cây trồng một cách nhanh chóng, thông qua",
+    "answer": "A. SMS",
+    "options": [
+      "A. SMS",
+      "B. B Internet, bảng tin trực tuyến, email, SMS",
+      "C. Email",
+      "D. Internet"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ICT rất quan trọng trong việc ...",
+    "memory_hook": "💡 Mẹo nhớ: ICT rất quan trọng trong việc ..."
+  },
+  {
+    "id": 148,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "HTLM có mấy kiểu danh sách liệt kê",
+    "answer": "A. 2",
+    "options": [
+      "A. 2",
+      "B. 3",
+      "C. 4",
+      "D. 5"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của HTLM có mấy kiểu danh sách liệ...",
+    "memory_hook": "💡 Mẹo nhớ: HTLM có mấy kiểu danh sách liệ..."
+  },
+  {
+    "id": 149,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "trong HTML Để tô màu nền cho toàn bộ bảng dữ liệu thì bên trong thẻ tạo bản ta dùng thuộc tính",
+    "answer": "A. color",
+    "options": [
+      "A. color",
+      "B. bgcolor",
+      "C. background-color",
+      "D. bg-color"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của trong HTML Để tô màu nền cho t...",
+    "memory_hook": "💡 Mẹo nhớ: trong HTML Để tô màu nền cho t..."
+  },
+  {
+    "id": 150,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong CSS,để thiết lập kiểu hiển thị của một phần tử ta dùng thuộc tính nào?",
+    "answer": "A. position",
+    "options": [
+      "A. position"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong CSS,để thiết lập kiểu hi...",
+    "memory_hook": "💡 Mẹo nhớ: Trong CSS,để thiết lập kiểu hi..."
+  },
+  {
+    "id": 151,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Menu nào để thao tác lưu tập tin",
+    "answer": "A. Window",
+    "options": [
+      "A. Window",
+      "B. view",
+      "C. layer",
+      "D. File"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Menu nào để thao tác lưu tập t...",
+    "memory_hook": "💡 Mẹo nhớ: Menu nào để thao tác lưu tập t..."
+  },
+  {
+    "id": 152,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong công nghiệp?",
+    "answer": "A. Hệ thống định vị toàn cầu",
+    "options": [
+      "A. Hệ thống định vị toàn cầu"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Dịch vụ nào KHÔNG THỂ là ứng d...",
+    "memory_hook": "💡 Mẹo nhớ: Dịch vụ nào KHÔNG THỂ là ứng d..."
+  },
+  {
+    "id": 153,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Khi truy vấn dữ liệu từ không tan trong ARCVIEW phần mềm sẽ tự động thêm thông tin và dữ liệu không gian",
+    "answer": "A. Chưa có đáp án",
+    "options": [
+      "A. Chưa có đáp án"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Khi truy vấn dữ liệu từ không ...",
+    "memory_hook": "💡 Mẹo nhớ: Khi truy vấn dữ liệu từ không ..."
+  },
+  {
+    "id": 154,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "<u>[https://vnua.edu.vn](https://vnua.edu.vn)</u> được gọi là",
+    "answer": "A. tên miền",
+    "options": [
+      "A. tên miền",
+      "B. tên sever"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của <u>[https://vnua.edu.vn](https...",
+    "memory_hook": "💡 Mẹo nhớ: <u>[https://vnua.edu.vn](https..."
+  },
+  {
+    "id": 155,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Chế độ hiển thị màn hình full screen là chế độ hiển thị như thế nào? ( anh phân vân giữa A và C)",
+    "answer": "A. Tất cả đều đúng",
+    "options": [
+      "A. Tất cả đều đúng"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chế độ hiển thị màn hình full ...",
+    "memory_hook": "💡 Mẹo nhớ: Chế độ hiển thị màn hình full ..."
+  },
+  {
+    "id": 156,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chức năng nào tạo hiệu ứng bóng đổ bên ngoài phần ảnh của lớp**",
+    "answer": "A. Inner shadow",
+    "options": [
+      "A. Inner shadow",
+      "B. Satin",
+      "C. Outer glow",
+      "D. #### Câu 4 : Thao tác vào menu Select/load selection để làm gì ?"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chức năng nào tạo hiệu ứng bón...",
+    "memory_hook": "💡 Mẹo nhớ: Chức năng nào tạo hiệu ứng bón..."
+  },
+  {
+    "id": 157,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML,để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính",
+    "answer": "A. bordercolor",
+    "options": [
+      "A. bordercolor",
+      "B. Tất cả đều sai",
+      "C. ### Đề cương tin đầu ra",
+      "D. #### Câu 1 : Dòng nào tuân theo đúng cú pháp của GSS ?"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong HTML,để tô màu đường viề...",
+    "memory_hook": "💡 Mẹo nhớ: Trong HTML,để tô màu đường viề..."
+  },
+  {
+    "id": 158,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Mặc định số mũ được sử dụng trong phương pháp IDW để tính** **trọng số các điểm mẫu là**",
+    "answer": "A. Tạo vùng đêm (",
+    "options": [
+      "A. Tạo vùng đêm (",
+      "B. Kỹ thuật cắt (",
+      "C. Kỹ thuật trộn (Mege)",
+      "D. Kỹ thuật hòa tan ("
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Mặc định số mũ được sử dụng tr...",
+    "memory_hook": "💡 Mẹo nhớ: Mặc định số mũ được sử dụng tr..."
+  },
+  {
+    "id": 159,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Chọn đán đúng nhất. Các vấn đề của ICT ở vùng nông thôn ?**",
+    "answer": "A. các thiết bị",
+    "options": [
+      "A. các thiết bị",
+      "B. cơ sở hạ tầng",
+      "C. dịch vụ",
+      "D. **Câu 14 : Nông nghiệp ( hay canh tác ) chính xác là gì ?**"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Chọn đán đúng nhất. Các vấn đề...",
+    "memory_hook": "💡 Mẹo nhớ: Chọn đán đúng nhất. Các vấn đề..."
+  },
+  {
+    "id": 160,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "ứng dụng được sử dụng để phân tích dữ liệu**",
+    "answer": "A. Google",
+    "options": [
+      "A. Google",
+      "B. Wiki",
+      "C. iFrom",
+      "D. Genstat** **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của ứng dụng được sử dụng để phân ...",
+    "memory_hook": "💡 Mẹo nhớ: ứng dụng được sử dụng để phân ..."
+  },
+  {
+    "id": 161,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form, tạo 1 nút submit hiện thị trên trang web** **có chữ “Tìm kiếm” ta dùng cú pháp nào sau đây**",
+    "answer": "A. <input type = ‘submit’ string= ‘tìm kiếm’>",
+    "options": [
+      "A. <input type = ‘submit’ string= ‘tìm kiếm’>",
+      "B. <input type = ‘submit’ value = ‘tìm kiếm’>",
+      "C. D<submit name = ‘ tìm kiếm’ >",
+      "D. **Câu 19 : Tăng năng suất nông nghiệp theo cách thông minh thích ứng khí** **hậu đòi hỏi phải đầu tư liên tục**"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Trong khi thiết kế form, tạo 1...",
+    "memory_hook": "💡 Mẹo nhớ: Trong khi thiết kế form, tạo 1..."
+  },
+  {
+    "id": 162,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ngôn ngữ siêu văn bản được viết tắt là**",
+    "answer": "A. URL **",
+    "options": [
+      "A. URL **",
+      "B. HTML**",
+      "C. HTTP",
+      "D. WWW"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Ngôn ngữ siêu văn bản được viế...",
+    "memory_hook": "💡 Mẹo nhớ: Ngôn ngữ siêu văn bản được viế..."
+  },
+  {
+    "id": 163,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "URL bao gồm các thành phần được sắp xếp theo trật tự sau :**",
+    "answer": "A. Giao thức, tên miền, đường dẫn",
+    "options": [
+      "A. Giao thức, tên miền, đường dẫn",
+      "B. Tên miền, đường dẫn",
+      "C. Giao thức, đường dẫn, tên miền",
+      "D. Tên miền, giao thức, đường dẫn"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của URL bao gồm các thành phần đượ...",
+    "memory_hook": "💡 Mẹo nhớ: URL bao gồm các thành phần đượ..."
+  },
+  {
+    "id": 164,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là 1** **ví dụ của phân tích không giang**",
+    "answer": "A. sai",
+    "options": [
+      "A. sai",
+      "B. Đúng** *",
+      "C. *Câu 28 : Để tạo hành lang 20m xung quanh chân đê nhằm tạo danh giới** **bảo vệ đê .Chúng ta sử dụng kĩ thuật phân tích nào ?**",
+      "D. tạo vùng đệm (buffer )**"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Xác định vị trí thích hợp nhất...",
+    "memory_hook": "💡 Mẹo nhớ: Xác định vị trí thích hợp nhất..."
+  },
+  {
+    "id": 165,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Định dạng file chuẩn của photoshop là?** PSD",
+    "answer": "A. **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu? → Text –Transform:Uppercase TEXT TRANFROM CAPITALZE",
+    "options": [
+      "A. **Câu 58 : Làm sao để mỗi từ trong 1 dòng đều viết hoa từ đầu? → Text –Transform:Uppercase TEXT TRANFROM CAPITALZE",
+      "B. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Định dạng file chuẩn của photo...",
+    "memory_hook": "💡 Mẹo nhớ: Định dạng file chuẩn của photo..."
+  },
+  {
+    "id": 166,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSNS là gì?** Mạng cảm biến k dây",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của WSNS là gì?** Mạng cảm biến k ...",
+    "memory_hook": "💡 Mẹo nhớ: WSNS là gì?** Mạng cảm biến k ..."
+  },
+  {
+    "id": 167,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính:** Tranh sơn dầu",
+    "answer": "A. **Câu 56 : Mã màu #FFFFF là mà màu gì trong photoshop ?** Màu trắng **",
+    "options": [
+      "A. **Câu 56 : Mã màu #FFFFF là mà màu gì trong photoshop ?** Màu trắng **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Sản phẩm nào không phải là sản...",
+    "memory_hook": "💡 Mẹo nhớ: Sản phẩm nào không phải là sản..."
+  },
+  {
+    "id": 168,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ html định dạng tiêu đề nhỏ nhất** <h6>",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của Thẻ html định dạng tiêu đề nhỏ...",
+    "memory_hook": "💡 Mẹo nhớ: Thẻ html định dạng tiêu đề nhỏ..."
+  },
+  {
+    "id": 169,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào** Số nhị phân",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của dữ liệu GIS được lưu giữ trong...",
+    "memory_hook": "💡 Mẹo nhớ: dữ liệu GIS được lưu giữ trong..."
+  },
+  {
+    "id": 170,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "hai mô hình dữ liệu chính được sử dụng tromg GIS là vector và** **raster. Chọn phương án đúng cho vector** Thích hợp cho các sự vật hiện tượng biến đổi liên tục",
+    "answer": "A. **",
+    "options": [
+      "A. **"
+    ],
+    "type": "multiple_choice",
+    "explanation": "Bản chất kỹ thuật của hai mô hình dữ liệu chính được...",
+    "memory_hook": "💡 Mẹo nhớ: hai mô hình dữ liệu chính được..."
+  }
+]

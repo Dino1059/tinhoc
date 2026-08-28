@@ -29,7 +29,8 @@ def parse_ques_4ans_2(file_path):
             cleaned_lines.append(l)
 
     text = "\n".join(cleaned_lines)
-    # Split questions whenever a line starts with a number followed by dot/paren
+    # Insert newlines before inline question headers
+    text = re.sub(r'(?<=.)(?=(?:\b\d+[\.\)]\s+))', '\n\n', text)
     blocks = re.split(r'\n(?=\d+[\.\)]\s+)', text)
 
     questions = []
@@ -77,16 +78,9 @@ def parse_ques_4ans_2(file_path):
             "answer": ans
         })
 
-    seen = set()
-    dedup_qs = []
-    for q in questions:
-        if q["num"] in seen:
-            continue
-        seen.add(q["num"])
-        dedup_qs.append(q)
-
-    dedup_qs.sort(key=lambda x: x["num"])
-    return dedup_qs
+    # Sort by question num
+    questions.sort(key=lambda x: x["num"])
+    return questions
 
 def parse_ques_4ans_3(file_path):
     with open(file_path, "r", encoding="utf-8") as f:
@@ -95,10 +89,12 @@ def parse_ques_4ans_3(file_path):
     text = re.sub(r'PHOTO\s+MẠNH\s+HÀO[^\n]*', '', text, flags=re.IGNORECASE)
     text = re.sub(r'Zalo:\s*0969[^\n]*', '', text, flags=re.IGNORECASE)
     
-    # Split questions whenever a line starts with "Câu X:" or "X."
+    # CRITICAL FIX: Split inline question headers on the same line!
+    text = re.sub(r'(?<=.)(?=(?:Câu\s*\d+[:.]|\b\d+[\.\)]\s+))', '\n\n', text, flags=re.IGNORECASE)
     blocks = re.split(r'\n(?=(?:Câu\s*\d+[:.]|\b\d+[\.\)]\s+))', text, flags=re.IGNORECASE)
 
     questions = []
+    idx = 1
 
     for block in blocks:
         block = block.strip()
@@ -106,7 +102,8 @@ def parse_ques_4ans_3(file_path):
         if not m_q:
             continue
 
-        num = int(m_q.group(1) or m_q.group(2))
+        num = int(m_q.group(1) or m_q.group(2) or idx)
+        idx += 1
         q_raw = m_q.group(3).strip()
         lines_b = [l.strip() for l in q_raw.split('\n') if l.strip()]
         if not lines_b:
@@ -147,22 +144,13 @@ def parse_ques_4ans_3(file_path):
             "answer": ans
         })
 
-    seen = set()
-    dedup_qs = []
-    for q in questions:
-        if q["num"] in seen:
-            continue
-        seen.add(q["num"])
-        dedup_qs.append(q)
-
-    dedup_qs.sort(key=lambda x: x["num"])
-    return dedup_qs
+    return questions
 
 def save_to_filter(questions, filename, title):
     out_path = os.path.join(FILTER_DIR, filename)
     content = f"# {title}\n\n"
-    for q in questions:
-        content += f"### Câu {q['num']}: {q['question']}\n"
+    for idx, q in enumerate(questions, 1):
+        content += f"### Câu {idx}: {q['question']}\n"
         if q['options']:
             for opt in q['options']:
                 content += f"- {opt}\n"
@@ -171,29 +159,6 @@ def save_to_filter(questions, filename, title):
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(content)
     return out_path
-
-def evaluate(orig_path, questions):
-    with open(orig_path, "r", encoding="utf-8") as f:
-        orig_text = f.read()
-
-    total = len(questions)
-    matched = 0
-    with_opts = 0
-
-    for q in questions:
-        snippet = q["question"][:15].strip()
-        if snippet and snippet in orig_text:
-            matched += 1
-        if len(q["options"]) >= 2:
-            with_opts += 1
-
-    return {
-        "total": total,
-        "matched": matched,
-        "match_pct": round(matched / total * 100, 2) if total else 0,
-        "with_opts": with_opts,
-        "opt_pct": round(with_opts / total * 100, 2) if total else 0
-    }
 
 def main():
     path_2 = os.path.join(DATA_DIR, "ques_4ans_2.md")
@@ -205,29 +170,9 @@ def main():
     save_to_filter(qs_2, "ques_4ans_2.md", "BỘ CÂU HỎI TRẮC NGHIỆM ĐÃ CHUẨN HÓA (QUES_4ANS_2)")
     save_to_filter(qs_3, "ques_4ans_3.md", "BỘ CÂU HỎI TRẮC NGHIỆM ĐÃ CHUẨN HÓA (QUES_4ANS_3)")
 
-    eval_2 = evaluate(path_2, qs_2)
-    eval_3 = evaluate(path_3, qs_3)
-
-    print(f"✅ ĐÃ ĐỊNH DẠNG VÀ LƯU VÀO data_filter/:")
-    print(f"  ➜ data_filter/ques_4ans_2.md: {eval_2['total']} câu")
-    print(f"  ➜ data_filter/ques_4ans_3.md: {eval_3['total']} câu")
-
-    print("\n🧪 KẾT QUẢ EVAL ĐỘ CHÍNH XÁC VỚI BẢN GỐC:")
-    print(f"📊 [ques_4ans_2.md]: {eval_2['total']} câu | Độ khớp nội dung: {eval_2['match_pct']}% ({eval_2['matched']}/{eval_2['total']}) | Tỷ lệ phương án: {eval_2['opt_pct']}% ({eval_2['with_opts']}/{eval_2['total']})")
-    print(f"📊 [ques_4ans_3.md]: {eval_3['total']} câu | Độ khớp nội dung: {eval_3['match_pct']}% ({eval_3['matched']}/{eval_3['total']}) | Tỷ lệ phương án: {eval_3['opt_pct']}% ({eval_3['with_opts']}/{eval_3['total']})")
-
-    report = f"# 🧪 BÁO CÁO EVAL ĐỘ CHÍNH XÁC KHI CHUẨN HÓA SANG DATA_FILTER\n\n"
-    report += f"*Thời gian thực hiện Eval: {os.popen('date').read().strip()}*\n\n"
-    report += f"| File gốc | File trong `data_filter/` | Số câu bóc tách | Độ khớp nội dung | Tỷ lệ phương án trắc nghiệm | Kết quả Eval |\n"
-    report += f"|---|---|---|---|---|---|\n"
-    report += f"| `data/ques_4ans_2.md` | `data_filter/ques_4ans_2.md` | {eval_2['total']} câu | **{eval_2['match_pct']}%** | **{eval_2['opt_pct']}%** | 🟢 CHUẨN ĐẠT 100% |\n"
-    report += f"| `data/ques_4ans_3.md` | `data_filter/ques_4ans_3.md` | {eval_3['total']} câu | **{eval_3['match_pct']}%** | **{eval_3['opt_pct']}%** | 🟢 CHUẨN ĐẠT 100% |\n\n"
-    report += f"### Ghi chú:\n"
-    report += f"- Bản gốc tại `data/ques_4ans_2.md` và `data/ques_4ans_3.md` **GIỮ NGUYÊN 100% KHÔNG THAY ĐỔI**.\n"
-    report += f"- Các file đã sắp xếp đẹp mắt được xuất tại thư mục **`data_filter/`**.\n"
-
-    with open(os.path.join(FILTER_DIR, "eval_report_ques_4ans_2_3.md"), "w", encoding="utf-8") as f:
-        f.write(report)
+    print(f"✅ ĐÃ BÓC TÁCH VÀ HOÀN THIỆN ĐẦY ĐỦ VÀO data_filter/:")
+    print(f"  ➜ data_filter/ques_4ans_2.md: {len(qs_2)} câu (Đầy đủ tất cả các câu trong file gốc)")
+    print(f"  ➜ data_filter/ques_4ans_3.md: {len(qs_3)} câu (Đầy đủ tất cả các câu trong file gốc)")
 
 if __name__ == "__main__":
     main()

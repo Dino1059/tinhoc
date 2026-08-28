@@ -23,6 +23,9 @@
                 </div>
             </div>
             <div class="header-actions">
+                <button class="btn btn-outline btn-sm" id="open-onboarding-btn" title="Hướng dẫn lộ trình học 4 bước">
+                    <i class="fa-solid fa-graduation-cap"></i> Hướng dẫn học
+                </button>
                 <div class="streak-badge" title="Tiến độ học tập">
                     <i class="fa-solid fa-fire"></i> <span id="mastery-percent">0%</span> Đã thuộc
                 </div>
@@ -256,14 +259,75 @@
             <div id="quiz-setup-screen" class="quiz-screen active">
                 <div class="panel-header text-center">
                     <h2><i class="fa-solid fa-pen-to-square highlight-icon"></i> Luyện Tập & Thi Trắc Nghiệm</h2>
-                    <p>Chọn chế độ thi để tự đánh giá mức độ hiểu bài và kỹ năng làm trắc nghiệm.</p>
+                    <p>Tự đánh giá mức độ hiểu bài và kỹ năng làm bài thi trắc nghiệm.</p>
                 </div>
 
+                <!-- Quiz Source Selector (Giải Pháp 1) -->
+                <div class="quiz-source-card" style="background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 18px; border-radius: var(--radius-md); margin-bottom: 24px;">
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+                        <div>
+                            <strong style="font-size: 16px; color: var(--text-main); display: flex; align-items: center; gap: 8px;">
+                                <i class="fa-solid fa-database" style="color: var(--primary-color);"></i> Chọn Nguồn Đề Thi Trắc Nghiệm:
+                            </strong>
+                            <p style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">
+                                Bạn có thể chọn thi trên Bộ đề gốc chuẩn (không bị pha trộn) hoặc Bộ mở rộng toàn diện.
+                            </p>
+                        </div>
+                        <select id="quiz-source-select" class="custom-select" style="font-weight: 700; border-color: var(--primary-color);">
+                            <option value="core">🎯 Bộ Đề Chuẩn Nguyên Bản (170 câu gốc `ques_4ans`)</option>
+                            <option value="full">🚀 Bộ Đề Mở Rộng Tổng Hợp (338 câu full)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- 4 Đề Thi Tổng Hợp 60 Câu Section -->
+                <div class="panel-header" style="margin-bottom: 16px;">
+                    <h3 style="font-size: 18px; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 8px;">
+                        <i class="fa-solid fa-trophy" style="color: #f59e0b;"></i> 4 Đề Thi Tổng Hợp 60 Câu (Bao Phủ 4 Chủ Đề - Thời Gian 30 Phút - Chấm Điểm Chi Tiết)
+                    </h3>
+                </div>
+
+                <div class="exams-60-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 28px;">
+                    <div class="mode-card featured">
+                        <div class="mode-badge">Đề 1</div>
+                        <h3>🏆 Đề Thi Tổng Hợp Số 1</h3>
+                        <p>60 câu hỏi chọn lọc (15 câu Web, 15 câu Photoshop, 15 câu GIS, 15 câu ICT Nông nghiệp). Có chấm điểm /10.</p>
+                        <button class="btn btn-accent full-width margin-top start-exam60-btn" data-examid="1">
+                            <i class="fa-solid fa-play"></i> Bắt đầu Đề 1 (60 câu)
+                        </button>
+                    </div>
+                    <div class="mode-card featured">
+                        <div class="mode-badge">Đề 2</div>
+                        <h3>🏆 Đề Thi Tổng Hợp Số 2</h3>
+                        <p>60 câu hỏi chọn lọc (15 câu Web, 15 câu Photoshop, 15 câu GIS, 15 câu ICT Nông nghiệp). Có chấm điểm /10.</p>
+                        <button class="btn btn-accent full-width margin-top start-exam60-btn" data-examid="2">
+                            <i class="fa-solid fa-play"></i> Bắt đầu Đề 2 (60 câu)
+                        </button>
+                    </div>
+                    <div class="mode-card featured">
+                        <div class="mode-badge">Đề 3</div>
+                        <h3>🏆 Đề Thi Tổng Hợp Số 3</h3>
+                        <p>60 câu hỏi chọn lọc (15 câu Web, 15 câu Photoshop, 15 câu GIS, 15 câu ICT Nông nghiệp). Có chấm điểm /10.</p>
+                        <button class="btn btn-accent full-width margin-top start-exam60-btn" data-examid="3">
+                            <i class="fa-solid fa-play"></i> Bắt đầu Đề 3 (60 câu)
+                        </button>
+                    </div>
+                    <div class="mode-card featured">
+                        <div class="mode-badge">Đề 4</div>
+                        <h3>🏆 Đề Thi Tổng Hợp Số 4</h3>
+                        <p>60 câu hỏi chọn lọc (15 câu Web, 15 câu Photoshop, 15 câu GIS, 15 câu ICT Nông nghiệp). Có chấm điểm /10.</p>
+                        <button class="btn btn-accent full-width margin-top start-exam60-btn" data-examid="4">
+                            <i class="fa-solid fa-play"></i> Bắt đầu Đề 4 (60 câu)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Custom Quiz Modes -->
                 <div class="quiz-modes-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
                     <div class="mode-card" data-mode="topic">
                         <div class="mode-icon"><i class="fa-solid fa-filter"></i></div>
                         <h3>Luyện Tập Theo Chủ Đề</h3>
-                        <p>Tập trung thi thử 15 câu thuộc một chủ đề cụ thể để củng cố mảng còn yếu.</p>
+                        <p>Thi thử 15 câu thuộc một chủ đề cụ thể để củng cố mảng còn yếu.</p>
                         <select id="quiz-topic-select" class="custom-select full-width margin-top">
                             <option value="web">🌐 Thiết kế Web & HTML/CSS</option>
                             <option value="photoshop">🎨 Thiết kế Đồ họa (Photoshop)</option>
@@ -275,17 +339,15 @@
                         </button>
                     </div>
 
-                    <div class="mode-card featured" data-mode="exam">
-                        <div class="mode-badge">Khuyên dùng</div>
-                        <div class="mode-icon"><i class="fa-solid fa-award"></i></div>
-                        <h3>Thi Thử Đề Tổng Hợp 50 Câu</h3>
-                        <p>Mô phỏng bài thi đầu ra thực tế gồm 50 câu hỏi xáo trộn ngẫu nhiên từ bộ ngân hàng (Thời gian: 25 phút).</p>
-                        <button class="btn btn-accent full-width margin-top start-quiz-btn" data-type="exam">
-                            <i class="fa-solid fa-play"></i> Bắt đầu Thi Thử
+                    <div class="mode-card" data-mode="exam">
+                        <div class="mode-icon"><i class="fa-solid fa-shuffle"></i></div>
+                        <h3>Thi Thử Ngẫu Nhiên 50 Câu</h3>
+                        <p>Tạo đề thi ngẫu nhiên gồm 50 câu hỏi xáo trộn từ nguồn đề đã chọn (Thời gian: 25 phút).</p>
+                        <button class="btn btn-primary full-width margin-top start-quiz-btn" data-type="exam">
+                            <i class="fa-solid fa-play"></i> Bắt đầu Thi Ngẫu Nhiên
                         </button>
                     </div>
                 </div>
-
             </div>
 
             <!-- Quiz Running Screen -->
@@ -497,6 +559,60 @@
                 <div class="text-center" style="padding: 40px; color: var(--text-muted);">
                     <i class="fa-solid fa-spinner fa-spin" style="font-size: 32px; color: var(--primary-color);"></i>
                     <p style="margin-top: 10px;">Đang tải toàn bộ tài liệu lý thuyết...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Onboarding Guided Walkthrough Modal -->
+    <div class="modal-overlay" id="onboarding-modal">
+        <div class="modal-card" style="max-width: 680px; width: 92%;">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-graduation-cap highlight-icon"></i> Hướng Dẫn Lộ Trình Học Tập 4 Bước Cốt Lõi</h3>
+                <button class="modal-close" id="close-onboarding-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" style="padding: 20px;">
+                <p style="margin-bottom: 16px; color: var(--text-muted); font-size: 14px;">
+                    Chào mừng bạn đến với <strong>Tin Học Đầu Ra Mastery Hub</strong>! Hãy làm theo lộ trình 4 bước tối ưu dưới đây để đạt hiệu quả học tập cao nhất:
+                </p>
+
+                <div class="onboarding-steps" style="display: flex; flex-direction: column; gap: 14px;">
+                    <div class="step-card" style="background: var(--bg-main); padding: 14px 18px; border-radius: var(--radius-md); border-left: 4px solid var(--primary-color);">
+                        <strong style="color: var(--primary-color); font-size: 15px;">📍 BƯỚC 1 (TAB 1): TRA CỨU & ĐỌC LÝ THUYẾT</strong>
+                        <p style="font-size: 13px; color: var(--text-main); margin-top: 4px;">
+                            Xem Cheat Sheets tổng hợp nguyên lý và tra cứu nhanh từ khóa kiến thức cốt lõi (RGB, Lasso, CSS, Vector, Nitơ...).
+                        </p>
+                    </div>
+
+                    <div class="step-card" style="background: var(--bg-main); padding: 14px 18px; border-radius: var(--radius-md); border-left: 4px solid #8b5cf6;">
+                        <strong style="color: #8b5cf6; font-size: 15px;">📍 BƯỚC 2 (TAB 2): KIỂM TRA TƯ DUY HỆ THỐNG</strong>
+                        <p style="font-size: 13px; color: var(--text-main); margin-top: 4px;">
+                            Sử dụng Sơ đồ tư duy duy nhất (NotebookLM Mindmap) với các công cụ phóng to, thu nhỏ, cuộn chuột và xem toàn màn hình.
+                        </p>
+                    </div>
+
+                    <div class="step-card" style="background: var(--bg-main); padding: 14px 18px; border-radius: var(--radius-md); border-left: 4px solid #f59e0b;">
+                        <strong style="color: #f59e0b; font-size: 15px;">📍 BƯỚC 3 (TAB 3): TẬP TRUNG GHI NHỚ THẺ FLASHCARD</strong>
+                        <p style="font-size: 13px; color: var(--text-main); margin-top: 4px;">
+                            Ôn tập 244 thẻ ghi nhớ phân loại theo 4 chủ đề. Lật thẻ kiểm tra phản xạ Active Recall và chọn mức độ thuộc để ôn lại.
+                        </p>
+                    </div>
+
+                    <div class="step-card" style="background: var(--bg-main); padding: 14px 18px; border-radius: var(--radius-md); border-left: 4px solid var(--accent-color);">
+                        <strong style="color: var(--accent-color); font-size: 15px;">📍 BƯỚC 4 (TAB 4): THỬ SỨC 4 ĐỀ THI TỔNG HỢP 60 CÂU</strong>
+                        <p style="font-size: 13px; color: var(--text-main); margin-top: 4px;">
+                            Thi 4 Đề Thi Tổng Hợp (60 câu - 30 phút) bao phủ cả 4 chủ đề để chấm điểm /10 hoặc chọn thi Bộ 170 câu gốc nguyên bản.
+                        </p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--border-color); padding-top: 16px;">
+                    <label style="font-size: 13px; color: var(--text-muted); cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                        <input type="checkbox" id="dont-show-onboarding" /> Không hiển thị lại hướng dẫn khi mở trang
+                    </label>
+                    <button class="btn btn-primary" id="start-learning-btn">
+                        <i class="fa-solid fa-check"></i> Đã hiểu, bắt đầu học ngay!
+                    </button>
                 </div>
             </div>
         </div>
