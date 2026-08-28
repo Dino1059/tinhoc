@@ -5324,6 +5324,226 @@ const KNOWLEDGE_DATA = [
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của câu hỏi: Chỉ ra đâu không phải là 1 lý do để ứng dụng công nghệ thông tin trong nông nghiệp",
     "memory_hook": "💡 Ghi nhớ từ khóa: Chỉ ra đâu không phải là 1 lý ..."
+  },
+  {
+    "id": 334,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong nông nghiệp?",
+    "options": [
+      "A. Cảm biến từ xa",
+      "B. Dự báo thời tiết",
+      "C. Chuyển phát thư",
+      "D. Hệ thống định vị toàn cầu"
+    ],
+    "answer": "C. Chuyển phát thư",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 335,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Khi truy vấn dữ liệu từ thuộc tính trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian tương ứng. Đúng hay Sai?",
+    "options": [
+      "A. Đúng",
+      "B. Sai"
+    ],
+    "answer": "A. Đúng",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 336,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chế độ hiển thị màn hình Full Screen là chế độ hiển thị như thế nào?",
+    "options": [
+      "A. Chế độ hiển thị toàn màn hình kèm theo hiển thị menu",
+      "B. Chế độ hiển thị thông thường",
+      "C. Chế độ hiển thị toàn màn hình",
+      "D. Tất cả đều đúng"
+    ],
+    "answer": "C. Chế độ hiển thị toàn màn hình",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 337,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
+    "options": [
+      "A. bordercolor",
+      "B. color",
+      "C. border-color",
+      "D. Tất cả đều sai"
+    ],
+    "answer": "A. bordercolor",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 338,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Mặc định số mũ được sử dụng trong phương pháp IDW để tính trọng số các điểm mẫu là bao nhiêu?",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4"
+    ],
+    "answer": "B. 2",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 339,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Chọn đáp án đúng nhất. Các vấn đề của ICT ở vùng nông thôn?",
+    "options": [
+      "A. Các thiết bị",
+      "B. Dịch vụ",
+      "C. Cơ sở hạ tầng",
+      "D. Cả 3 đáp án trên"
+    ],
+    "answer": "D. Cả 3 đáp án trên",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 340,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Ứng dụng nào được sử dụng để phân tích dữ liệu?",
+    "options": [
+      "A. Google Drive",
+      "B. iFromBuilder",
+      "C. Wiki",
+      "D. Genstat"
+    ],
+    "answer": "D. Genstat",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 341,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form, tạo 1 nút submit hiển thị trên trang web có chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
+    "options": [
+      "A. <input type='submit' string='tìm kiếm'>",
+      "B. <input type='submit' value='tìm kiếm'>",
+      "C. <input type='submit' string='tìm kiếm'>",
+      "D. <submit name='tìm kiếm'>"
+    ],
+    "answer": "B. <input type='submit' value='tìm kiếm'>",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 342,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ngôn ngữ siêu văn bản được viết tắt là gì?",
+    "options": [
+      "A. URL",
+      "B. HTTP",
+      "C. HTML",
+      "D. WWW"
+    ],
+    "answer": "C. HTML",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 343,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là một ví dụ của phân tích không gian. Đúng hay Sai?",
+    "options": [
+      "A. Sai",
+      "B. Đúng"
+    ],
+    "answer": "B. Đúng",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 344,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Định dạng file chuẩn của Photoshop là gì?",
+    "options": [
+      "A. PSD",
+      "B. JPEG",
+      "C. PNG",
+      "D. TIFF"
+    ],
+    "answer": "A. PSD",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 345,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSN (Wireless Sensor Network) là gì?",
+    "options": [
+      "A. Mạng cảm biến không dây",
+      "B. Hệ thống định vị vệ tinh",
+      "C. Mạng máy tính cục bộ",
+      "D. Hệ thống truyền thông di động"
+    ],
+    "answer": "A. Mạng cảm biến không dây",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 346,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?",
+    "options": [
+      "A. Poster quảng cáo",
+      "B. Logo thương hiệu",
+      "C. Tranh sơn dầu",
+      "D. Banner website"
+    ],
+    "answer": "C. Tranh sơn dầu",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 347,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào định dạng tiêu đề nhỏ nhất?",
+    "options": [
+      "A. <h1>",
+      "B. <h4>",
+      "C. <h5>",
+      "D. <h6>"
+    ],
+    "answer": "D. <h6>",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 348,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào?",
+    "options": [
+      "A. Số nhị phân",
+      "B. Số thập phân",
+      "C. Ký tự ASCII",
+      "D. Số La Mã"
+    ],
+    "answer": "A. Số nhị phân",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 349,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Hai mô hình dữ liệu chính được sử dụng trong GIS là Vector và Raster. Chọn phương án đúng cho Vector?",
+    "options": [
+      "A. Thích hợp cho các sự vật hiện tượng biến đổi liên tục",
+      "B. Biểu diễn bằng điểm, đường, vùng",
+      "C. Lưu trữ dưới dạng ma trận pixel",
+      "D. Chỉ dùng cho ảnh vệ tinh"
+    ],
+    "answer": "B. Biểu diễn bằng điểm, đường, vùng",
+    "type": "multiple_choice"
   }
 ];
 const CORE_183_DATA = [
@@ -7788,6 +8008,226 @@ const CORE_183_DATA = [
     "type": "multiple_choice",
     "explanation": "Bản chất kỹ thuật của URL bao gồm các thành phần đượ...",
     "memory_hook": "💡 Mẹo nhớ: URL bao gồm các thành phần đượ..."
+  },
+  {
+    "id": 334,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Dịch vụ nào KHÔNG THỂ là ứng dụng ICT trong nông nghiệp?",
+    "options": [
+      "A. Cảm biến từ xa",
+      "B. Dự báo thời tiết",
+      "C. Chuyển phát thư",
+      "D. Hệ thống định vị toàn cầu"
+    ],
+    "answer": "C. Chuyển phát thư",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 335,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Khi truy vấn dữ liệu từ thuộc tính trong ArcView, phần mềm sẽ tự động thêm thông tin và dữ liệu không gian tương ứng. Đúng hay Sai?",
+    "options": [
+      "A. Đúng",
+      "B. Sai"
+    ],
+    "answer": "A. Đúng",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 336,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Chế độ hiển thị màn hình Full Screen là chế độ hiển thị như thế nào?",
+    "options": [
+      "A. Chế độ hiển thị toàn màn hình kèm theo hiển thị menu",
+      "B. Chế độ hiển thị thông thường",
+      "C. Chế độ hiển thị toàn màn hình",
+      "D. Tất cả đều đúng"
+    ],
+    "answer": "C. Chế độ hiển thị toàn màn hình",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 337,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong HTML, để tô màu đường viền bao quanh bảng dữ liệu thì bên trong thẻ tạo bảng ta dùng thuộc tính nào?",
+    "options": [
+      "A. bordercolor",
+      "B. color",
+      "C. border-color",
+      "D. Tất cả đều sai"
+    ],
+    "answer": "A. bordercolor",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 338,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Mặc định số mũ được sử dụng trong phương pháp IDW để tính trọng số các điểm mẫu là bao nhiêu?",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4"
+    ],
+    "answer": "B. 2",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 339,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Chọn đáp án đúng nhất. Các vấn đề của ICT ở vùng nông thôn?",
+    "options": [
+      "A. Các thiết bị",
+      "B. Dịch vụ",
+      "C. Cơ sở hạ tầng",
+      "D. Cả 3 đáp án trên"
+    ],
+    "answer": "D. Cả 3 đáp án trên",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 340,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "Ứng dụng nào được sử dụng để phân tích dữ liệu?",
+    "options": [
+      "A. Google Drive",
+      "B. iFromBuilder",
+      "C. Wiki",
+      "D. Genstat"
+    ],
+    "answer": "D. Genstat",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 341,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Trong khi thiết kế form, tạo 1 nút submit hiển thị trên trang web có chữ \"Tìm kiếm\" ta dùng cú pháp nào?",
+    "options": [
+      "A. <input type='submit' string='tìm kiếm'>",
+      "B. <input type='submit' value='tìm kiếm'>",
+      "C. <input type='submit' string='tìm kiếm'>",
+      "D. <submit name='tìm kiếm'>"
+    ],
+    "answer": "B. <input type='submit' value='tìm kiếm'>",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 342,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Ngôn ngữ siêu văn bản được viết tắt là gì?",
+    "options": [
+      "A. URL",
+      "B. HTTP",
+      "C. HTML",
+      "D. WWW"
+    ],
+    "answer": "C. HTML",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 343,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Xác định vị trí thích hợp nhất cho việc xây dựng bệnh viện mới là một ví dụ của phân tích không gian. Đúng hay Sai?",
+    "options": [
+      "A. Sai",
+      "B. Đúng"
+    ],
+    "answer": "B. Đúng",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 344,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Định dạng file chuẩn của Photoshop là gì?",
+    "options": [
+      "A. PSD",
+      "B. JPEG",
+      "C. PNG",
+      "D. TIFF"
+    ],
+    "answer": "A. PSD",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 345,
+    "category": "ict_agri",
+    "category_title": "🌾 ICT trong Nông nghiệp",
+    "question": "WSN (Wireless Sensor Network) là gì?",
+    "options": [
+      "A. Mạng cảm biến không dây",
+      "B. Hệ thống định vị vệ tinh",
+      "C. Mạng máy tính cục bộ",
+      "D. Hệ thống truyền thông di động"
+    ],
+    "answer": "A. Mạng cảm biến không dây",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 346,
+    "category": "photoshop",
+    "category_title": "🎨 Thiết kế Đồ họa (Photoshop)",
+    "question": "Sản phẩm nào không phải là sản phẩm của thiết kế đồ họa máy tính?",
+    "options": [
+      "A. Poster quảng cáo",
+      "B. Logo thương hiệu",
+      "C. Tranh sơn dầu",
+      "D. Banner website"
+    ],
+    "answer": "C. Tranh sơn dầu",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 347,
+    "category": "web",
+    "category_title": "🌐 Thiết kế Web & HTML/CSS",
+    "question": "Thẻ HTML nào định dạng tiêu đề nhỏ nhất?",
+    "options": [
+      "A. <h1>",
+      "B. <h4>",
+      "C. <h5>",
+      "D. <h6>"
+    ],
+    "answer": "D. <h6>",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 348,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Dữ liệu GIS được lưu giữ trong máy tính dưới dạng nào?",
+    "options": [
+      "A. Số nhị phân",
+      "B. Số thập phân",
+      "C. Ký tự ASCII",
+      "D. Số La Mã"
+    ],
+    "answer": "A. Số nhị phân",
+    "type": "multiple_choice"
+  },
+  {
+    "id": 349,
+    "category": "gis",
+    "category_title": "🗺️ Hệ thống Thông tin Địa lý (GIS)",
+    "question": "Hai mô hình dữ liệu chính được sử dụng trong GIS là Vector và Raster. Chọn phương án đúng cho Vector?",
+    "options": [
+      "A. Thích hợp cho các sự vật hiện tượng biến đổi liên tục",
+      "B. Biểu diễn bằng điểm, đường, vùng",
+      "C. Lưu trữ dưới dạng ma trận pixel",
+      "D. Chỉ dùng cho ảnh vệ tinh"
+    ],
+    "answer": "B. Biểu diễn bằng điểm, đường, vùng",
+    "type": "multiple_choice"
   }
 ];
 const EXAMS_60_DATA = [
